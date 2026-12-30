@@ -1,3 +1,4 @@
+import { MapPin } from "lucide-react";
 import type { Milestone } from "@/lib/types";
 import type { Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
@@ -34,7 +35,15 @@ export function Journey({ items, locale }: { items: Milestone[]; locale: Locale 
                   }`}
                 />
                 <Reveal>
-                  <p className={`display text-5xl sm:text-7xl ${i === last ? "text-leaf" : "text-mist/90"}`}>{m.year}</p>
+                  <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
+                    <p className={`display text-5xl sm:text-7xl ${i === last ? "text-leaf" : "text-mist/90"}`}>{m.year}</p>
+                    {/* only where the story changes city, so the move stands out */}
+                    {m.place && m.place !== items[i - 1]?.place && (
+                      <p className="inline-flex items-center gap-1.5 font-mono text-xs text-mint">
+                        <MapPin size={13} aria-hidden /> {m.place}
+                      </p>
+                    )}
+                  </div>
                   <h3 className="mt-2 text-xl font-semibold sm:text-2xl">{m.title}</h3>
                   {m.text && <p className="mt-2 max-w-2xl leading-relaxed text-mist/65">{m.text}</p>}
                 </Reveal>

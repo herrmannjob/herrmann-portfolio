@@ -30,3 +30,6 @@ Thumbs.db
 
 # Junction to the shared Projetos agent-config layer
 .agents-global/
+
+# Python
+__pycache__/

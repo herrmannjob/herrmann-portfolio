@@ -143,8 +143,10 @@ export type Work = z.infer<typeof WorkSchema>;
 export const MilestoneSchema = z.object({
   /** "2014", "2020–2023"… */
   year: z.string().min(1).max(12),
+  /** City, when the story moves ("São Paulo, SP") */
+  place: z.string().max(60).default(""),
   title: z.string().min(1).max(80),
-  text: z.string().max(320).default(""),
+  text: z.string().max(480).default(""),
 });
 export type Milestone = z.infer<typeof MilestoneSchema>;
 

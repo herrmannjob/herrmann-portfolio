@@ -62,10 +62,11 @@ export function Stack({ settings, locale }: { settings: Settings; locale: Locale
               </div>
             </Reveal>
           ))}
-          <Reveal delay={0.3} className="bg-moss">
+          {/* takes whatever is left of the last row, so the grid never ends in a hole */}
+          <Reveal delay={0.3} className={`bg-moss ${settings.skills.length % 2 === 0 ? "sm:col-span-2" : ""} ${["lg:col-span-3", "lg:col-span-2", "lg:col-span-1"][settings.skills.length % 3]}`}>
             <div className="flex h-full flex-col justify-between gap-8 p-6 sm:p-8">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-leaf">{t.languages}</p>
-              <ul className="space-y-2">
+              <ul className={settings.skills.length % 3 === 0 ? "grid gap-x-12 gap-y-2 lg:grid-cols-3" : "space-y-2"}>
                 {settings.languages.map((l) => (
                   <li key={l.name} className="flex items-baseline justify-between border-b border-mist/20 pb-2">
                     <span className="font-display text-3xl font-extrabold uppercase">{l.name}</span>

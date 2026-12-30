@@ -14,6 +14,10 @@ ELEVENLABS_VOICE_ID); keys are only read from the environment, never written.
 
 The music is synthesized from scratch with numpy (nothing to license).
 
+Without PyTorch (or without access to Hugging Face), point KOKORO_ONNX_DIR at a
+folder holding model.onnx and voices.bin — the same Kokoro v1.0 weights, published
+at github.com/thewh1teagle/kokoro-onnx — and install `kokoro-onnx misaki[zh]`.
+
 Setup (once):  python -m pip install -r scripts/studio/requirements.txt
 Run:           npm run studio:audio            (all)
                npm run studio:audio -- pt en   (some locales)
@@ -42,6 +46,7 @@ SR = 24_000  # voice sample rate
 MSR = 44_100  # music sample rate
 
 PROVIDER = os.environ.get("STUDIO_TTS", "kokoro").lower()
+ONNX_DIR = os.environ.get("KOKORO_ONNX_DIR")
 
 # Summary: first person ("I'm Herrmann") → male presenter voices.
 SUMMARY_VOICES = {
@@ -90,7 +95,12 @@ SPELL = {
     "PJ": {"en": "P J", "pt": "P J", "es": "P J", "zh": "PJ"},
     "SaaS": {"en": "sass", "pt": "sass", "es": "sass", "zh": "SaaS"},
     "CI/CD": {"en": "C I C D", "pt": "C I C D", "es": "C I C D", "zh": "CI/CD"},
-    "AI": {"en": "A I", "pt": "A I", "es": "A I", "zh": "AI"},
+    "QA": {"en": "cue ay", "pt": "quê á", "es": "quiu ei", "zh": "cue ay"},
+    # Names, spelled so each language lands on the right sound.
+    "Herrmann": {"en": "Herman", "pt": "Rérman", "es": "Jérman", "zh": "Herman"},
+    "Grecchi": {"en": "Grecky", "pt": "Gréqui", "es": "Grequi", "zh": "Grecky"},
+    "INSS": {"en": "I N S S", "pt": "I N S S", "es": "I N S S", "zh": "I N S S"},
+    "AI": {"en": "ay eye", "pt": "A I", "es": "A I", "zh": "AI"},
 }
 
 
@@ -109,7 +119,8 @@ def speakable(text: str, locale: str) -> str:
 
 
 def split_sentences(text: str) -> list[str]:
-    parts = re.findall(r"[^.!?。！？\n]+[.!?。！？]*[\"”»]?", text)
+    # Mirrors splitSentences() in src/lib/summary.ts: ".NET", "1.8" and e-mails stay whole.
+    parts = re.findall(r"(?:[^.!?。！？\n]|[.!?]+(?![.!?]|[\"”»]?(?:\s|$)))+(?:[.!?]+|[。！？]+)?[\"”»]?", text)
     return [p.strip() for p in parts if p.strip()] or [text]
 
 
@@ -131,6 +142,62 @@ def kokoro(text: str, cfg: dict) -> np.ndarray:
         if a is not None
     ]
     return np.concatenate(parts) if parts else np.zeros(int(SR * 0.2), np.float32)
+
+
+ESPEAK = {"a": "en-us", "p": "pt-br", "e": "es"}
+# Brazilian names keep their own pronunciation whatever the narrator's language.
+BR_NAMES = re.compile(r"(São Paulo|São Leopoldo|Novo Hamburgo|Porto Alegre|Tecnosinos)")
+# English terms inside Portuguese and Spanish, said the way developers there say them.
+EN_TERMS = re.compile(
+    r"\b(Lead A I Engineer|(?:Tech|Technical) Lead|Zero-Defect(?: Test House)?|[Mm]icro ?[Ff]rontends?|[Ff]ront-?[Ee]nd|[Bb]ack-?[Ee]nd|[Ff]ull-?[Ss]tack"
+    r"|dot net|Python|Node(?:\.js)?|Next\.js|Nuxt|Flutter|Tailwind(?: CSS)?|React(?: Native)?|TypeScript|JavaScript|C sharp|Design Systems?|Claude Code"
+    r"|Fine-tuning|Prompt engineering|Machine Learning|enterprise|[Ff]reelancer?|guardrails|workflows?|jobs)\b"
+)
+
+
+def onnx_phonemes(text: str, cfg: dict) -> str:
+    """espeak-ng (bundled with kokoro-onnx) for the phonemes, misaki for Chinese."""
+    if "onnx" not in _pipelines:
+        from kokoro_onnx import Kokoro
+
+        _pipelines["onnx"] = Kokoro(f"{ONNX_DIR}/model.onnx", f"{ONNX_DIR}/voices.bin")
+    say = _pipelines["onnx"].tokenizer.phonemize
+    out: list[str] = []
+    if cfg["lang"] == "z":
+        import cn2an
+
+        if "zh" not in _pipelines:
+            from misaki import zh
+
+            _pipelines["zh"] = zh.ZHG2P()
+        text = cn2an.transform(re.sub(r"\s+", " ", text), "an2cn")  # numbers and years, read out
+        text = text.translate(str.maketrans("，。！？；：、（）", ",.!?;:,()"))
+        for run in re.findall(r"[A-Za-z][A-Za-z0-9 .'#+-]*|[\u4e00-\u9fff]+|[^A-Za-z\u4e00-\u9fff]+", text):
+            if re.match(r"[A-Za-z]", run):
+                out.append(f" {say(run, 'en-us')} ")
+            elif "\u4e00" <= run[0] <= "\u9fff":
+                ph = _pipelines["zh"](run)
+                out.append(ph[0] if isinstance(ph, tuple) else ph)
+            else:
+                out.append(run)
+    else:
+        lang = ESPEAK[cfg["lang"]]
+        for i, part in enumerate(BR_NAMES.split(text)):
+            if i % 2:  # a Brazilian name
+                out.append(say(part, "pt-br"))
+                continue
+            for k, piece in enumerate([part] if lang == "en-us" else EN_TERMS.split(part)):
+                if piece.strip():
+                    ph = say(piece, "en-us" if k % 2 else lang)
+                    out.append(re.match(r"\s*", piece)[0] + ph.strip() + re.search(r"\s*$", piece)[0])
+                else:
+                    out.append(piece)
+    return re.sub(r"\s+", " ", "".join(out)).strip()
+
+
+def kokoro_onnx(phonemes: str, cfg: dict) -> np.ndarray:
+    wav, _ = _pipelines["onnx"].create(phonemes, voice=cfg["voice"], speed=cfg["speed"], is_phonemes=True)
+    return np.asarray(wav, dtype=np.float32)
 
 
 def elevenlabs(text: str) -> np.ndarray:
@@ -156,13 +223,17 @@ def synth(text: str, locale: str, cfg: dict) -> np.ndarray:
     spoken = speakable(text, locale)
     if PROVIDER == "elevenlabs":
         ident = f"v3|{locale}|elevenlabs:{os.environ.get('ELEVENLABS_VOICE_ID', 'default')}|{spoken}"
+    elif ONNX_DIR:
+        spoken = onnx_phonemes(spoken, cfg)
+        ident = f"onnx|{cfg['voice']}|{cfg['speed']}|{spoken}"
     else:
         ident = f"v2|{locale}|{cfg['voice']}|{cfg['speed']}|{spoken}"
     key = hashlib.sha1(ident.encode()).hexdigest()
     f = CACHE / locale / f"{key}.npy"
     if f.exists():
         return np.load(f)
-    wav = trim(elevenlabs(spoken) if PROVIDER == "elevenlabs" else kokoro(spoken, cfg))
+    local = kokoro_onnx if ONNX_DIR else kokoro
+    wav = trim(elevenlabs(spoken) if PROVIDER == "elevenlabs" else local(spoken, cfg))
     f.parent.mkdir(parents=True, exist_ok=True)
     np.save(f, wav)
     return wav
@@ -300,6 +371,16 @@ def impact(sr: int) -> np.ndarray:
     return norm(np.tanh((boom + crash) * 1.4))
 
 
+def swoosh(sr: int) -> np.ndarray:
+    rng = np.random.default_rng(6)
+    n = int(0.9 * sr)
+    t = np.arange(n) / n
+    x = rng.standard_normal(n)
+    low, high = fft_filter(x, sr, 250, 1200), fft_filter(x, sr, 1200, 7000)
+    peak = np.exp(-(((t - 0.6) / 0.16) ** 2))
+    return norm((norm(low) * (1 - t) + norm(high) * t) * peak)
+
+
 def pluck(f: float, sr: int, dur: float = 0.7) -> np.ndarray:
     t = np.arange(int(dur * sr)) / sr
     return (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) + 0.12 * np.sin(6 * np.pi * f * t)) * np.exp(-t / 0.22)
@@ -325,7 +406,7 @@ def compose_commercial(total: float, beats: list[dict]) -> np.ndarray:
     reveal = start_of["reveal"]
 
     def section(bar: int) -> str:
-        if bar < start_of["scale"]:
+        if bar < start_of["move"]:
             return "intro"
         if bar < start_of["range"]:
             return "build"
@@ -381,7 +462,7 @@ def compose_commercial(total: float, beats: list[dict]) -> np.ndarray:
             # clap on 2 & 4
             if sec in ("full", "drop") and s in (4, 12):
                 place(drums, CL, ts, sr, 0.55)
-            if sec == "build" and bar >= start_of["apps"] and s in (4, 12):
+            if sec == "build" and bar >= start_of["quality"] and s in (4, 12):
                 place(drums, CL, ts, sr, 0.4)
             # hats
             if sec in ("intro", "break") and s % 4 == 2:
@@ -408,6 +489,12 @@ def compose_commercial(total: float, beats: list[dict]) -> np.ndarray:
 
         if sec == "riser":
             place(fx, riser(sr, BAR), t0, sr, 0.8)
+    # air between scenes: a short swoosh lands on every cut, a deeper hit where the story turns
+    for b in beats[1:]:
+        if b["id"] != "reveal":
+            place(fx, swoosh(sr), b["bar"] * BAR - 0.55, sr, 0.3)
+    for turn in ("move", "scale", "ai"):
+        place(fx, impact(sr), start_of[turn] * BAR, sr, 0.4)
     # big moments
     place(fx, impact(sr), reveal * BAR, sr, 1.0)
     place(fx, impact(sr), end_bar * BAR, sr, 0.7)

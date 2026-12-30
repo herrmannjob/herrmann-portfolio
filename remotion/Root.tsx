@@ -7,7 +7,21 @@ import { FPS, HEIGHT, WIDTH } from "./types";
 const placeholder = {
   data: {
     locale: "en",
-    copy: { hook: "", appsTitle: "", rangeTitle: "", peopleTitle: "", roles: ["", ""], rolesSub: ["", ""], cta: "", today: "", proof: ["", ""] },
+    copy: {
+      hook: "",
+      age: "",
+      distance: "",
+      jobs: [],
+      parallel: "",
+      remote: "",
+      merged: "",
+      appsTitle: "",
+      rangeTitle: "",
+      ai: { title: "", since: "", input: "", orchestrator: "", agents: ["", "", ""], gates: ["", "", ""], out: "", punch: "" },
+      peopleTitle: "",
+      cta: "",
+      proof: ["", ""],
+    },
     lines: [],
     displayName: "Herrmann",
     fullName: "Gabriel Herrmann Grecchi",

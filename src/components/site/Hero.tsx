@@ -10,7 +10,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 
 export function Hero({ settings, photo, commit, locale }: { settings: Settings; photo?: Media; commit: string; locale: Locale }) {
-  const since = 2014;
+  const since = 2013;
   const t = getDictionary(locale).hero;
   return (
     <section id="top" className="grain relative isolate min-h-[100svh] overflow-hidden pt-16">

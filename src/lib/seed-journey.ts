@@ -1,21 +1,24 @@
 import type { Milestone } from "./types";
 
 /**
- * Career timeline (oldest first), from Gabriel's CVs. Every entry is a fact
- * stated there; the wording is the only thing written for the site.
+ * Career timeline (oldest first), from Herrmann's own account, his CVs and his
+ * LinkedIn profile. Every entry is a fact stated there; the wording is the only
+ * thing written for the site.
  */
-type Entry = { year: string; en: [string, string]; pt: [string, string]; es: [string, string]; zh: [string, string] };
+type Entry = { year: string; place?: string; en: [string, string]; pt: [string, string]; es: [string, string]; zh: [string, string] };
 
 const ENTRIES: Entry[] = [
   {
     year: "2013",
-    en: ["Herrmann IT is born", "I open my own consultancy — the company I still work through today, for clients in Brazil and abroad."],
-    pt: ["Nasce a Herrmann IT", "Abro minha própria consultoria — a mesma empresa pela qual atendo, até hoje, clientes no Brasil e no exterior."],
-    es: ["Nace Herrmann IT", "Abro mi propia consultora — la misma empresa con la que atiendo, hasta hoy, a clientes en Brasil y en el exterior."],
-    zh: ["Herrmann IT 成立", "我创办了自己的技术咨询公司——至今仍通过它服务巴西及海外客户。"],
+    place: "São Paulo, SP",
+    en: ["First clients, at 15", "In São Paulo, where I was born, I start taking freelance work — informally, straight from home. It is the seed of Herrmann IT, the consultancy I still run today."],
+    pt: ["Primeiros clientes, aos 15", "Em São Paulo, onde nasci, começo a pegar trabalhos como freelancer — de maneira informal, direto de casa. É a semente da Herrmann IT, a consultoria que toco até hoje."],
+    es: ["Primeros clientes, a los 15", "En São Paulo, donde nací, empiezo a aceptar trabajos freelance — de manera informal, desde casa. Es la semilla de Herrmann IT, la consultora que dirijo hasta hoy."],
+    zh: ["15 岁，第一批客户", "在我出生的城市圣保罗，我开始以自由职业的方式接活——非正式的，就在家里做。这便是我至今仍在经营的咨询公司 Herrmann IT 的起点。"],
   },
   {
     year: "2014",
+    place: "São Paulo, SP",
     en: ["Fullstack, end to end", "Frontend and backend in the same hands: interfaces, APIs, integrations and databases."],
     pt: ["Fullstack, de ponta a ponta", "Frontend e backend nas mesmas mãos: interfaces, APIs, integrações e bancos de dados."],
     es: ["Fullstack, de punta a punta", "Frontend y backend en las mismas manos: interfaces, APIs, integraciones y bases de datos."],
@@ -23,10 +26,27 @@ const ENTRIES: Entry[] = [
   },
   {
     year: "2017",
-    en: ["Into mobile", "Native-feeling apps for iOS and Android — the path that later led to the Lebes, Grupo Madero and gym-chain apps."],
-    pt: ["Chegada ao mobile", "Apps para iOS e Android — o caminho que depois levou aos apps da Lebes, do Grupo Madero e das redes de academias."],
-    es: ["Llegada al móvil", "Apps para iOS y Android — el camino que luego llevó a las apps de Lebes, Grupo Madero y las cadenas de gimnasios."],
-    zh: ["进军移动端", "开始开发 iOS 与 Android 应用——这条路后来通向 Lebes、Grupo Madero 以及连锁健身房的应用。"],
+    place: "Novo Hamburgo, RS",
+    en: ["A new home in the south", "I move from São Paulo to Novo Hamburgo and get into mobile. Work is still the way it had always been: freelance, informal and remote."],
+    pt: ["Casa nova no Sul", "Troco São Paulo por Novo Hamburgo e chego ao mobile. O trabalho segue como sempre foi até ali: freelance, informal e remoto."],
+    es: ["Nuevo hogar en el sur", "Me mudo de São Paulo a Novo Hamburgo y llego al desarrollo móvil. El trabajo sigue como siempre había sido: freelance, informal y remoto."],
+    zh: ["在南方安家", "我从圣保罗搬到新汉堡，并开始涉足移动端。工作方式一如既往：自由职业、非正式、远程。"],
+  },
+  {
+    year: "2018",
+    place: "Porto Alegre, RS",
+    en: ["First on-site jobs", "My first job outside home: IT support intern at the Porto Alegre Executive Office of INSS, Brazil's social security agency. Then I join Zero-Defect Test House as a software tester — APIs, databases and interfaces, with test automation in C# — for clients such as Honda, Vivo and Banco Safra."],
+    pt: ["Os primeiros presenciais", "Meu primeiro trabalho fora de casa: estagiário de informática na Gerência Executiva do INSS, em Porto Alegre. Em seguida entro na Zero-Defect Test House como testador de software — APIs, bancos de dados e interfaces, com automação de testes em C# — para clientes como Honda, Vivo e Banco Safra."],
+    es: ["Los primeros presenciales", "Mi primer trabajo fuera de casa: pasante de informática en la Gerencia Ejecutiva del INSS, la seguridad social brasileña, en Porto Alegre. Después entro en Zero-Defect Test House como tester de software — APIs, bases de datos e interfaces, con automatización de pruebas en C# — para clientes como Honda, Vivo y Banco Safra."],
+    zh: ["最初的线下工作", "第一份在家以外的工作：在阿雷格里港的巴西社会保障局（INSS）执行管理处担任 IT 支持实习生。随后加入 Zero-Defect Test House 担任软件测试员——测试 API、数据库与界面，并用 C# 实现自动化测试，服务 Honda、Vivo、Banco Safra 等客户。"],
+  },
+  {
+    year: "2019",
+    place: "Tecnosinos · São Leopoldo, RS",
+    en: ["Teaching others to test, and back to remote", "Test analyst at Meta, a Brazilian IT consultancy in the Tecnosinos tech park: I automate web, mobile and API tests and travel between its offices training teams. Still there, for family reasons and with the company's full support, I go back to working remotely, before the pandemic, and never stop. In parallel, I keep developing."],
+    pt: ["Ensinando a testar, de volta ao remoto", "Analista de testes na Meta, consultoria brasileira de TI, dentro do Tecnosinos: automatizo testes web, mobile e de API e viajo entre as sedes treinando equipes. Ainda lá, por motivos de família e com todo o suporte da empresa, volto a trabalhar remoto, antes da pandemia, e nunca mais paro. Em paralelo, sigo desenvolvendo."],
+    es: ["Enseñando a probar, de vuelta al remoto", "Analista de pruebas en Meta, consultora brasileña de TI, dentro del parque Tecnosinos: automatizo pruebas web, móviles y de API y viajo entre sus sedes capacitando equipos. Todavía allí, por motivos familiares y con todo el apoyo de la empresa, vuelvo al trabajo remoto, antes de la pandemia, y nunca más paro. En paralelo, sigo desarrollando."],
+    zh: ["教别人做测试，重回远程", "在 Tecnosinos 科技园内的巴西 IT 咨询公司 Meta 担任测试分析师：实现 Web、移动端与 API 自动化测试，并往返各办公室培训团队。仍在 Meta 期间，因家庭原因并在公司的全力支持下，我在疫情之前就重新开始远程工作，从此再未中断。与此同时，我一直在做开发。"],
   },
   {
     year: "2020",
@@ -58,17 +78,18 @@ const ENTRIES: Entry[] = [
   },
   {
     year: "Now",
-    en: ["AI engineering", "LLMs, RAG, agents and evals on top of twelve years of production software — available for Lead AI Engineer and Tech Lead roles."],
-    pt: ["Engenharia de IA", "LLMs, RAG, agentes e evals sobre doze anos de software em produção — disponível para posições de Lead AI Engineer e Tech Lead."],
-    es: ["Ingeniería de IA", "LLMs, RAG, agentes y evals sobre doce años de software en producción — disponible para roles de Lead AI Engineer y Tech Lead."],
-    zh: ["AI 工程", "在十二年生产级软件经验之上，专注 LLM、RAG、智能体与评测——正在寻找 Lead AI Engineer 与技术负责人职位。"],
+    place: "Novo Hamburgo, RS",
+    en: ["AI engineering", "Agent orchestration, RAG and evals, with execution limits and tests around them: twelve years of production software and a tester's eye. Available for Lead AI Engineer and Tech Lead roles."],
+    pt: ["Engenharia de IA", "Orquestração de agentes, RAG e evals, com limites de execução e testes em volta: doze anos de software em produção e olhar de testador. Disponível para posições de Lead AI Engineer e Tech Lead."],
+    es: ["Ingeniería de IA", "Orquestación de agentes, RAG y evals, con límites de ejecución y pruebas alrededor: doce años de software en producción y ojo de tester. Disponible para roles de Lead AI Engineer y Tech Lead."],
+    zh: ["AI 工程", "智能体编排、RAG 与评测，并配以执行限制和测试：十二年生产级软件经验，加上测试员的眼光。正在寻找 Lead AI Engineer 与技术负责人职位。"],
   },
 ];
 
 const NOW: Record<"pt" | "es" | "zh", string> = { pt: "Hoje", es: "Hoy", zh: "现在" };
 
 const build = (l: "en" | "pt" | "es" | "zh"): Milestone[] =>
-  ENTRIES.map((e) => ({ year: e.year === "Now" && l !== "en" ? NOW[l] : e.year, title: e[l][0], text: e[l][1] }));
+  ENTRIES.map((e) => ({ year: e.year === "Now" && l !== "en" ? NOW[l] : e.year, place: e.place ?? "", title: e[l][0], text: e[l][1] }));
 
 export const JOURNEY = build("en");
 export const JOURNEY_I18N = { pt: build("pt"), es: build("es"), zh: build("zh") };

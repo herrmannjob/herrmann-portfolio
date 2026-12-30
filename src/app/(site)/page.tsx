@@ -45,6 +45,7 @@ export default async function Home() {
     email: site.settings.email ? `mailto:${site.settings.email}` : undefined,
     address: { "@type": "PostalAddress", addressLocality: site.settings.location },
     sameAs: Object.values(site.settings.links).filter(Boolean),
+    knowsAbout: site.settings.skills.flatMap((g) => g.items).slice(0, 24),
     worksFor: { "@type": "Organization", name: site.settings.company.name },
   };
   return (

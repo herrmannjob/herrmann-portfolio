@@ -48,7 +48,7 @@ const en = {
   journey: {
     eyebrow: "05 — Journey",
     title: "The path",
-    lead: "From founding my consultancy in 2013 to AI engineering today — every step shipped to production.",
+    lead: "From the first freelance job, at 15 in São Paulo, to AI engineering today — with a stretch in software testing that shaped how I build.",
   },
   archive: {
     eyebrow: "03 — Archive",
@@ -229,7 +229,7 @@ const pt: Dictionary = {
   journey: {
     eyebrow: "05 — Trajetória",
     title: "O caminho",
-    lead: "Da fundação da minha consultoria, em 2013, à engenharia de IA de hoje — cada etapa entregue em produção.",
+    lead: "Do primeiro trabalho como freelancer, aos 15 anos em São Paulo, à engenharia de IA de hoje — passando pelos testes de software, que moldaram meu jeito de construir.",
   },
   archive: {
     eyebrow: "03 — Arquivo",
@@ -409,7 +409,7 @@ const es: Dictionary = {
   journey: {
     eyebrow: "05 — Trayectoria",
     title: "El camino",
-    lead: "De fundar mi consultora en 2013 a la ingeniería de IA de hoy — cada etapa entregada en producción.",
+    lead: "Del primer trabajo freelance, a los 15 años en São Paulo, a la ingeniería de IA de hoy — pasando por las pruebas de software, que moldearon mi forma de construir.",
   },
   archive: {
     eyebrow: "03 — Archivo",
@@ -589,7 +589,7 @@ const zh: Dictionary = {
   journey: {
     eyebrow: "05 — 历程",
     title: "成长之路",
-    lead: "从 2013 年创办咨询公司，到如今的 AI 工程——每一步都交付到了生产环境。",
+    lead: "从 15 岁在圣保罗接下第一单自由职业，到如今的 AI 工程——中间那段软件测试经历，塑造了我做产品的方式。",
   },
   archive: {
     eyebrow: "03 — 履历",

@@ -28,7 +28,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${work.company}${work.title ? ` — ${work.title}` : ""}`,
     description: work.summary,
-    openGraph: work.cover?.src.startsWith("http") ? { images: [work.cover.src] } : undefined,
+    openGraph: { title: work.company, description: work.summary, ...(work.cover ? { images: [work.cover.src] } : {}) },
+    twitter: { card: "summary_large_image", title: work.company, description: work.summary, ...(work.cover ? { images: [work.cover.src] } : {}) },
   };
 }
 
