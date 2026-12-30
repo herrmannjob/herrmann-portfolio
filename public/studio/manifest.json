@@ -657,7 +657,7 @@
       "scene": 7,
       "text": "Guardrails: execution controls per organization, failure handling and audit trails.",
       "start": 358.862,
-      "end": 365.0
+      "end": 365
      },
      {
       "scene": 7,
@@ -2408,7 +2408,7 @@
      {
       "scene": 11,
       "text": "Frontend: Angular, React, Vue.js, Next.js, Nuxt.",
-      "start": 402.0,
+      "start": 402,
       "end": 405.363
      },
      {
@@ -2457,7 +2457,7 @@
       "scene": 12,
       "text": "— Lucas Assumpção de Oliveira.",
       "start": 440.129,
-      "end": 442.0
+      "end": 442
      },
      {
       "scene": 13,
@@ -3223,7 +3223,7 @@
   "pt": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 120.0,
+   "duration": 120,
    "voice": "/studio/pt/commercial-voice.mp3",
    "music": "/studio/pt/commercial-music.mp3",
    "narrator": "pf_dora",
@@ -3262,22 +3262,22 @@
      "start": 28.8,
      "voiceStart": 29.1,
      "voiceEnd": 47.462,
-     "end": 48.0
+     "end": 48
     },
     {
      "id": "scale",
      "bar": 20,
      "endBar": 25,
-     "start": 48.0,
+     "start": 48,
      "voiceStart": 48.3,
      "voiceEnd": 57.264,
-     "end": 60.0
+     "end": 60
     },
     {
      "id": "apps",
      "bar": 25,
      "endBar": 28,
-     "start": 60.0,
+     "start": 60,
      "voiceStart": 60.3,
      "voiceEnd": 65.839,
      "end": 67.2
@@ -3516,13 +3516,13 @@
      "start": 50.4,
      "voiceStart": 50.7,
      "voiceEnd": 57.827,
-     "end": 60.0
+     "end": 60
     },
     {
      "id": "apps",
      "bar": 25,
      "endBar": 28,
-     "start": 60.0,
+     "start": 60,
      "voiceStart": 60.3,
      "voiceEnd": 64.741,
      "end": 67.2
@@ -3713,7 +3713,7 @@
   "es": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 120.0,
+   "duration": 120,
    "voice": "/studio/es/commercial-voice.mp3",
    "music": "/studio/es/commercial-music.mp3",
    "narrator": "ef_dora",
@@ -3725,13 +3725,13 @@
      "start": 2.4,
      "voiceStart": 2.7,
      "voiceEnd": 9.135,
-     "end": 12.0
+     "end": 12
     },
     {
      "id": "origin",
      "bar": 5,
      "endBar": 9,
-     "start": 12.0,
+     "start": 12,
      "voiceStart": 12.3,
      "voiceEnd": 20.969,
      "end": 21.6
@@ -3761,13 +3761,13 @@
      "start": 50.4,
      "voiceStart": 50.7,
      "voiceEnd": 59.456,
-     "end": 60.0
+     "end": 60
     },
     {
      "id": "apps",
      "bar": 25,
      "endBar": 28,
-     "start": 60.0,
+     "start": 60,
      "voiceStart": 60.3,
      "voiceEnd": 65.327,
      "end": 67.2

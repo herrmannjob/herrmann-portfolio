@@ -478,6 +478,9 @@ function ExitFlash({ dur }: { dur: number }) {
   return <AbsoluteFill style={{ background: C.leaf, opacity: o, mixBlendMode: "screen" }} />;
 }
 
+/** In Chinese only the Latin words take spaces, never before punctuation. */
+const latinGap = (a: string, b: string) => (/[\w.%+]$/.test(a) && !/^[，。：；、！？]/.test(b)) || (/^[\w.%+]/.test(b) && !/[，。：；、！？]$/.test(a));
+
 /** Minimal captions, low on the frame, for viewers watching without sound. */
 function Captions({ timing, cjk }: { timing: CommercialTiming; cjk: boolean }) {
   const frame = useCurrentFrame();
@@ -507,7 +510,7 @@ function Captions({ timing, cjk }: { timing: CommercialTiming; cjk: boolean }) {
         {shown.map((w, i) => (
           <span key={i} style={{ color: i <= now ? C.mist : "rgba(232,254,246,0.45)" }}>
             {w}
-            {!cjk && i < shown.length - 1 ? " " : ""}
+            {i < shown.length - 1 && (!cjk || latinGap(w, shown[i + 1]!)) ? " " : ""}
           </span>
         ))}
       </div>

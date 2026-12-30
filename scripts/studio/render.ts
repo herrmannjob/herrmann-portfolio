@@ -5,7 +5,7 @@
  *   public/studio/<locale>/commercial.mp4   1080p H.264 + AAC
  *   public/studio/<locale>/commercial.jpg   poster (the name reveal)
  *
- * Run: npm run studio:render [-- pt en]
+ * Run: npm run studio:render [-- pt en] [--posters]   (--posters: only the .jpg)
  * A Chrome that is already installed can be used instead of the one Remotion
  * downloads: REMOTION_BROWSER=/path/to/chrome npm run studio:render
  * (Also runs on GitHub Actions — see .github/workflows/studio-render.yml.)
@@ -28,6 +28,7 @@ const browser: { browserExecutable?: string; chromeMode?: ChromeMode } = process
 // Own port, so a running `next dev` on :3000 does not get in the way.
 const RENDER_PORT = 3123;
 const only = process.argv.slice(2).filter((a): a is Locale => (LOCALES as readonly string[]).includes(a));
+const postersOnly = process.argv.includes("--posters");
 const targets = only.length ? only : [...LOCALES];
 
 async function main() {
@@ -44,7 +45,7 @@ async function main() {
     const dir = path.join(root, "public", "studio", locale);
     const out = path.join(dir, "commercial.mp4");
     const t0 = Date.now();
-    await renderMedia({
+    if (!postersOnly) await renderMedia({
       ...browser,
       serveUrl,
       port: RENDER_PORT,
@@ -65,16 +66,17 @@ async function main() {
       ...browser,
       serveUrl,
       port: RENDER_PORT,
-      composition,
-      inputProps,
-      frame: Math.round(((reveal?.start ?? 4) + 2.6) * composition.fps),
+      // Also the share card: name, full name and role on screen, no caption.
+      composition: { ...composition, props: { ...composition.props, captions: false } },
+      inputProps: { ...inputProps, captions: false },
+      frame: Math.round(((reveal?.start ?? 4) + 5) * composition.fps),
       output: path.join(dir, "commercial.jpg"),
       imageFormat: "jpeg",
       jpegQuality: 84,
       timeoutInMilliseconds: 180_000,
     });
     const mb = (statSync(out).size / 1e6).toFixed(1);
-    console.log(`\r${locale}: commercial.mp4 ${mb} MB in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    console.log(`\r${locale}: ${postersOnly ? "commercial.jpg, video kept," : "commercial.mp4"} ${mb} MB in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
     manifest.commercial[locale] = { ...timing, video: `/studio/${locale}/commercial.mp4`, poster: `/studio/${locale}/commercial.jpg` };
   }
 
