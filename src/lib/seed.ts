@@ -5,7 +5,7 @@ import { DEFAULT_LOCATION, SECTORS as I18N_SECTORS, SETTINGS as I18N_SETTINGS, W
 import MANIFEST from "./media-manifest.json";
 
 /**
- * Initial content, built from Gabriel's CVs (PT/EN, 2026), his GitHub profile
+ * Initial content, built from Gabriel's CVs (PT/EN, 2026), his LinkedIn and GitHub profiles
  * and the public pages, app-store listings and YouTube channels of the
  * companies he worked for (researched 2026-10-14).
  *
@@ -352,22 +352,25 @@ const works: Work[] = [
     kind: "role",
     company: "Herrmann IT Consultoria",
     title: "Founder · Software Engineer · Frontend Specialist",
-    products: ["Consulting", "Frontend engineering", "Fullstack", "Tech leadership"],
+    products: ["AI engineering", "Frontend engineering", "Fullstack", "Tech leadership"],
     summary:
-      "My own consultancy, since 2013. Through it I have shipped for PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas, Milvus and more — as Frontend Engineer, Fullstack Engineer or Tech Lead, whatever the project needs.",
+      "My own consultancy, grown from the freelance work I started in 2013, at 15. Today it is AI engineering — agent orchestration, RAG and evals with real guardrails — on top of deliveries for PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas and Milvus.",
     description:
-      "Herrmann IT Consultoria is how I work with clients directly, in Brazil and abroad. Each engagement starts with the same question — what does this product need from engineering right now? — and I step in as Frontend Engineer, Fullstack Engineer or Tech Lead accordingly.\n\nThe work is mostly medium and large strategic projects: enterprise systems, mission-critical flows and high-traffic consumer products. The constants are code quality, performance, scalability, security and a frontend architecture the client's own team can keep evolving after I leave.\n\nSelected clients: PicPay (via Sciensa), the Grupo Madero and Lojas Lebes apps, Pacto Soluções (Engenharia do Corpo and Usina do Corpo), upLexis (upMiner and upLink), Pernambucanas (via Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) and Inform / Ekantika — every one of them is in the archive below.",
+      "Herrmann IT Consultoria is how I work with clients directly, in Brazil and abroad. Each engagement starts with the same question — what does this product need from engineering right now? — and I step in as Frontend Engineer, Fullstack Engineer or Tech Lead accordingly.\n\nSince 2020 that includes AI. I design how agents run — workflows, jobs and subagent calls — and the controls around them: a disabled agent must not execute, a failure must not lose its context, each organization sets its own limits, and everything leaves an audit trail. Python services on one side, Angular and TypeScript interfaces on the other, and automated and regression tests over the API contracts and the agent runs. My first years in tech were spent in software testing, and it shows here: I don't trust a model's output until something has checked it.\n\nThe rest is mostly medium and large strategic projects: enterprise systems, mission-critical flows and high-traffic consumer products. The constants are code quality, performance, scalability, security and a frontend architecture the client's own team can keep evolving after I leave.\n\nSelected clients: PicPay (via Sciensa), the Grupo Madero and Lojas Lebes apps, Pacto Soluções (Engenharia do Corpo and Usina do Corpo), upLexis (upMiner and upLink), Pernambucanas (via Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) and Inform / Ekantika — every one of them is in the archive below.",
     start: "2013-12",
     end: "",
-    sectors: ["Banking", "Healthcare", "SaaS"],
+    sectors: ["AI", "Banking", "Healthcare", "SaaS"],
     highlights: [
+      "AI agent orchestration: workflows, jobs and subagent calls",
+      "Guardrails: execution controls per organization, failure handling and audit trails",
+      "Automated and regression tests for API contracts, agent runs and integrations",
       "Consultant (PJ) on medium and large strategic projects",
       "Frontend Engineer, Fullstack Engineer or Tech Lead as each client needs",
       "Consumer apps live on the App Store and Google Play",
       "Enterprise, mission-critical and high-traffic products",
       "Clients in banking, fintech, retail, restaurants, fitness, compliance and SaaS",
     ],
-    tech: ["Angular", "React", "Vue.js", "Nuxt", "Node.js", "NestJS", "Python", "C#", ".NET", "Flutter", "Tailwind CSS"],
+    tech: ["LLMs", "RAG", "AI agents", "Evals", "Python", "Angular", "TypeScript", "React", "Vue.js", "Nuxt", "Node.js", "NestJS", "C#", ".NET", "Flutter"],
     coverId: hitCover,
     accent: "#A8D965",
     featured: true,
@@ -690,6 +693,84 @@ const works: Work[] = [
     links: [{ label: "dollardonationclub.com", url: "https://dollardonationclub.com/" }],
   }),
 
+  w({
+    slug: "cadastra-labs",
+    kind: "client",
+    company: "Cadastra Labs",
+    title: "AI Developer",
+    summary: "Development and integration of AI-powered capabilities for digital applications and products.",
+    sectors: ["AI"],
+    tech: ["LLMs", "AI integration"],
+    accent: "#58AE8D",
+  }),
+
+  /* ---------------- Where it started: support and QA ---------------- */
+  w({
+    slug: "meta-tecnosinos",
+    kind: "role",
+    company: "Meta (Tecnosinos)",
+    title: "Test Analyst",
+    products: ["Test automation", "In-house training"],
+    summary:
+      "Test automation for web, mobile and APIs at Meta, a Brazilian IT consultancy in the Tecnosinos tech park (no relation to Facebook's parent company) — and the workshops that taught its teams to do the same.",
+    description:
+      "Meta is a Brazilian IT consultancy; I worked inside Tecnosinos, the technology park in São Leopoldo.\n\nI analyzed, tested and tracked bugs on web and mobile products, exploratory and automated, and mapped test scenarios in TFS alongside the agile teams' planning. The projects included Rede Globo, 4all, Auttar, Volvo and Tigre.\n\nThe other half of the job was teaching. I ran workshops on web, mobile and API test automation and traveled between Meta's offices to train people from development, QA and the internship program. Outside working hours I kept building software for my own clients.",
+    start: "2019-03",
+    end: "2020-05",
+    location: "São Leopoldo, RS",
+    sectors: ["Quality"],
+    highlights: [
+      "Automated tests for web, mobile and APIs",
+      "Workshops on test automation for development, QA and internship teams",
+      "Traveled between the company's offices as an instructor",
+      "Test scenarios mapped in TFS, inside agile planning",
+      "Projects for Rede Globo, 4all, Auttar, Volvo and Tigre",
+    ],
+    tech: ["Selenium", "Appium", "Cucumber", "SpecFlow", "Jasmine", "BDD", "C#", "Java", "Python", "Ruby", "Node.js"],
+    accent: "#EACE43",
+  }),
+  w({
+    slug: "zero-defect-test-house",
+    kind: "role",
+    company: "Zero-Defect Test House",
+    title: "Software Tester",
+    products: ["Functional testing", "Test automation"],
+    summary: "My way into software quality: testing APIs, databases and interfaces for banks, telecom and automotive clients, with automation in C#.",
+    description:
+      "Zero-Defect is a software testing house in Porto Alegre, and it is where I learned to look at software from the side of whoever will break it.\n\nI tested applications in development, staging and production — API, database and interface — reported the results straight to each client, and automated tests with SpecFlow, BDD and NUnit in C#. Clients included 4all, Honda, Vivo, RCI, Banco Safra and Banco Topázio.",
+    start: "2018-10",
+    end: "2019-03",
+    location: "Porto Alegre, RS",
+    sectors: ["Quality"],
+    highlights: [
+      "API, database and interface testing",
+      "Test automation with SpecFlow, BDD and NUnit in C#",
+      "Direct contact with clients to validate projects and demands",
+      "Clients: 4all, Honda, Vivo, RCI, Banco Safra and Banco Topázio",
+    ],
+    tech: ["C#", "SpecFlow", "NUnit", "BDD", "SQL", "API testing"],
+    accent: "#EACE43",
+  }),
+  w({
+    slug: "inss-porto-alegre",
+    kind: "role",
+    company: "INSS",
+    title: "IT Support Intern",
+    products: ["Executive Office · Porto Alegre"],
+    summary: "My first on-site job: keeping the computers and the network running at the Porto Alegre Executive Office of INSS, Brazil's social security agency.",
+    description:
+      "After years of freelancing from home, this was my first job with a desk and a badge: IT support intern at the Executive Office of INSS in Porto Alegre.\n\nI answered support tickets from INSS branches, remotely over VNC or in person, looked after the building's infrastructure and network cabling, monitored the network and repaired computers, printers and scanners.",
+    location: "Porto Alegre, RS",
+    sectors: ["Public sector"],
+    highlights: [
+      "Support for INSS branches, remotely and on site",
+      "Building infrastructure, cabling and network monitoring",
+      "Repair of computers, printers, scanners and tablets",
+    ],
+    tech: ["IT support", "Networking", "Hardware"],
+    accent: "#EACE43",
+  }),
+
   /* ---------------- Projects ---------------- */
   w({
     slug: "projeto-dev",
@@ -766,7 +847,8 @@ export function buildSeed(): Content {
       intro:
         "I build mission-critical platforms for banking, healthcare and tech — enterprise frontend architecture, scalable backends and, since 2020, AI and LLM-powered products.",
       bio: [
-        "I go by Herrmann — Gabriel Herrmann Grecchi on paper. Fullstack developer since 2014, mobile since 2017, Web3 and AI since 2020. Most of my work has been on mission-critical platforms in banking and finance, healthcare and pharma, and SaaS — products with millions of users, strict security and no room for downtime — plus consumer apps for retail, restaurants and gyms.",
+        "I go by Herrmann — Gabriel Herrmann Grecchi on paper. I was born in São Paulo and started freelancing there at 15. In 2017 I moved to Novo Hamburgo, in the south of Brazil, and my first on-site jobs were in Porto Alegre and São Leopoldo: IT support at INSS, then software testing at Zero-Defect and Meta, a Brazilian IT consultancy. I kept developing in parallel, and testing taught me to doubt my own code.",
+        "Fullstack since 2014, mobile since 2017, Web3 and AI since 2020. Most of my work has been on mission-critical platforms in banking and finance, healthcare and pharma, and SaaS — products with millions of users, strict security and no room for downtime — plus consumer apps for retail, restaurants and gyms.",
         "My specialty is frontend engineering at enterprise scale: Angular architecture, Micro Frontends, design systems, performance and accessibility. I am just as comfortable on the backend with Python, C#/.NET, Node.js and Kotlin integrations, and I lead teams as a Tech Lead when the project needs it.",
         "Today I focus on AI engineering — LLMs, RAG, agentic patterns, evals and fine-tuning — through my own consultancy, Herrmann IT Consultoria. In 2020 I founded Projeto Dev, a social project that helps people get their first job in tech.",
       ],
@@ -787,7 +869,7 @@ export function buildSeed(): Content {
       },
       photoId: photo,
       stats: [
-        { value: "12+", label: "years shipping software (since 2014)" },
+        { value: "12+", label: "years building software, since I was 15" },
         { value: "1M+", label: "users on the banking super app I worked on" },
         { value: "−50%", label: "load time via caching (Pharmalink)" },
         { value: "20+", label: "companies and products delivered" },
@@ -798,6 +880,7 @@ export function buildSeed(): Content {
         { group: "Backend", items: ["Python", "FastAPI", "Django", "C# / .NET", "Node.js", "NestJS", "Java / Spring", "Go"] },
         { group: "Mobile", items: ["Flutter", "Dart", "Kotlin", "React Native", "Ionic"] },
         { group: "Data & Infra", items: ["PostgreSQL", "SQL Server", "MongoDB", "Redis", "Docker", "Kubernetes", "RabbitMQ", "Kafka", "AWS", "Azure DevOps", "GCP"] },
+        { group: "Quality", items: ["Test automation", "Selenium", "Appium", "Cucumber", "SpecFlow", "NUnit", "Jasmine", "BDD", "API testing"] },
       ],
       education: [
         { period: "2023", title: "Postgraduate — Biotechnology", school: "Faculdade Metropolitana do Estado de São Paulo" },

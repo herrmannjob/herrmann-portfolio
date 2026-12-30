@@ -194,9 +194,13 @@ export function buildScenes(d: StudioData, length: SummaryLength): Scene[] {
   return scenes;
 }
 
-/** Splits narration into sentence-sized chunks (speech, captions, timing). */
+/**
+ * Splits narration into sentence-sized chunks (speech, captions, timing).
+ * A Latin full stop only ends a sentence before a space or the end, so ".NET",
+ * "1.8" and e-mail addresses stay whole. Mirrored in scripts/studio/tts.py.
+ */
 export function splitSentences(text: string): string[] {
-  return (text.match(/[^.!?。！？\n]+[.!?。！？]*["”»]?/g) ?? [text]).map((s) => s.trim()).filter(Boolean);
+  return (text.match(/(?:[^.!?。！？\n]|[.!?]+(?![.!?]|["”»]?(?:\s|$)))+(?:[.!?]+|[。！？]+)?["”»]?/g) ?? [text]).map((s) => s.trim()).filter(Boolean);
 }
 
 /**

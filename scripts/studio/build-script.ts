@@ -19,6 +19,7 @@ mkdirSync(out, { recursive: true });
 
 const content = buildSeed();
 const src = new Map(content.media.map((m) => [m.id, m.src]));
+const iconIds = new Set(content.media.filter((m) => m.width && m.width === m.height).map((m) => m.id));
 const works = content.works
   .filter((w) => w.published)
   .sort((a, b) => a.order - b.order)
@@ -26,6 +27,7 @@ const works = content.works
     slug: w.slug,
     company: w.company,
     logo: src.get(w.logoId),
+    logoIsIcon: iconIds.has(w.logoId),
     cover: src.get(w.coverId),
     images: w.gallery.map((id) => src.get(id)).filter((x): x is string => Boolean(x)),
     apps: w.apps.map((a) => ({

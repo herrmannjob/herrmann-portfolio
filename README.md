@@ -125,7 +125,7 @@ tests/e2e.mjs                teste ponta a ponta do admin + site
 4. **Apps** (`No seu bolso`) — os apps publicados (Grupo Madero, Engenharia do Corpo, Lojas Lebes, TaqTaq) com as telas reais das lojas em leque, sobre a cor da marca, e links para App Store e Google Play.
 5. **Archive** (`git log --all`) — todas as experiências, clientes e projetos com filtro por tipo e setor, ordenação e prévia da capa seguindo o cursor.
 6. **Stack** (`package.json`) e idiomas.
-7. **Trajetória** (`O caminho`) — linha do tempo de 2013 até hoje, nos 4 idiomas (`src/lib/seed-journey.ts`; editável como `settings.journey`).
+7. **Trajetória** (`O caminho`) — linha do tempo de 2013 (primeiros trabalhos como freelancer, aos 15 anos, em São Paulo) até hoje, nos 4 idiomas (`src/lib/seed-journey.ts`; editável como `settings.journey`). Cada marco pode ter um `place`, mostrado quando a história muda de cidade.
 8. **About** — bio, nome completo, números, formação e certificações.
 9. **Recomendações** — as 12 recomendações do LinkedIn no idioma original, com tradução rotulada e botão "ver original".
 10. **Contact** — tela verde cheia com e-mail e links.
@@ -143,13 +143,13 @@ Botão de fone no menu e no hero. Gera no navegador do visitante, a partir do co
 O site toca áudios e um **comercial** gerados offline:
 
 - **Resumo narrado** (primeira pessoa) — gerado do mesmo conteúdo do site, em três tamanhos.
-- **Comercial** (~90 s, narrador em terceira pessoa) — roteiro escrito à mão em `src/lib/commercial.ts` nos quatro idiomas: gancho → origem (2014, Novo Hamburgo) → escala (super app bancário, −50% no tempo de carregamento) → apps do dia a dia → repertório e IA → o que dizem os colegas → líder e executor → revelação do nome → chamada. Cada fala entra no início de um compasso de uma trilha original (100 BPM, com bateria, sidechain, riser e impacto na revelação) e as animações pulsam no tempo da música.
+- **Comercial** (~115 s, narrador em terceira pessoa) — roteiro escrito à mão em `src/lib/commercial.ts` nos quatro idiomas: gancho → São Paulo, 2013 (freelancer aos 15) → mudança para Novo Hamburgo em 2017 (mapa real, contornos do Natural Earth em `remotion/map.ts`) → INSS, Zero-Defect e Meta/Tecnosinos como um grafo de git, com o desenvolvimento em paralelo na `main` → escala (super app bancário, até −50% no tempo de carregamento) → apps do dia a dia → repertório → engenharia de IA com guardrails → o que dizem os colegas → revelação do nome → chamada. As cenas reagem a cada **frase** (`cues`), então os quatro idiomas precisam manter o mesmo número de frases por bloco. Cada fala entra no início de um compasso de uma trilha original (100 BPM, com bateria, sidechain, riser e impacto na revelação) e as animações pulsam no tempo da música.
 
 | Passo | Comando | Gera |
 |---|---|---|
 | 1. Roteiro | `npm run studio:script` | `.studio/script.json` — resumos frase a frase + dados do comercial nos 4 idiomas |
 | 2. Vozes + trilha | `npm run studio:audio` | `public/studio/<idioma>/{short,medium,full}.mp3`, `commercial-voice.mp3`, `commercial-music.mp3` e `manifest.json` com o tempo de cada frase e de cada bloco. Vozes **Kokoro-82M** (IA open-source, Apache-2.0, local, sem chave); música sintetizada em numpy, sem nada a licenciar |
-| 3. Vídeo | `npm run studio:render` | `public/studio/<idioma>/commercial.mp4` (1080p) + `commercial.jpg`, renderizados com **Remotion** (`remotion/Commercial.tsx`) |
+| 3. Vídeo | `npm run studio:render` | `public/studio/<idioma>/commercial.mp4` (1080p) + `commercial.jpg`, renderizados com **Remotion** (`remotion/Commercial.tsx` e `remotion/scenes-story.tsx`). `REMOTION_BROWSER=/caminho/do/chrome` usa um Chrome já instalado |
 
 Voz de estúdio opcional: com `STUDIO_TTS=elevenlabs` e `ELEVENLABS_API_KEY` (opcionalmente `ELEVENLABS_VOICE_ID`) no ambiente, o passo 2 usa a ElevenLabs no lugar do Kokoro. A chave é lida só da variável de ambiente e nunca é gravada.
 
@@ -157,7 +157,7 @@ Tudo de uma vez: `npm run studio`. Para ajustar o vídeo ao vivo: `npm run studi
 
 O passo 3 também roda no GitHub Actions (`.github/workflows/studio-render.yml`): ao enviar novas narrações (`public/studio/**/*.mp3`) ou mudar `remotion/`, o workflow renderiza os quatro vídeos em Linux e faz commit dos MP4 — útil em máquinas Windows com Smart App Control, que bloqueia o ffmpeg do Remotion. Também dá para disparar manualmente em *Actions → Render presentation videos*.
 
-Requisitos do passo 2 (só para gerar, não para rodar o site): Python 3.12 e `python -m pip install -r scripts/studio/requirements.txt` (GPU NVIDIA opcional — instale o `torch` com CUDA antes). Cada frase fica em cache em `.studio/cache`, então regerar após editar um texto só sintetiza o que mudou.
+Requisitos do passo 2 (só para gerar, não para rodar o site): Python 3.12 e `python -m pip install -r scripts/studio/requirements.txt` (GPU NVIDIA opcional — instale o `torch` com CUDA antes). Sem PyTorch ou sem acesso ao Hugging Face, `KOKORO_ONNX_DIR=<pasta>` usa os mesmos pesos em ONNX (`model.onnx` e `voices.bin`, de github.com/thewh1teagle/kokoro-onnx, com `pip install kokoro-onnx "misaki[zh]" lameenc`). Cada frase fica em cache em `.studio/cache`, então regerar após editar um texto só sintetiza o que mudou.
 
 O manifesto guarda um hash da narração: se o conteúdo for editado no admin e os áudios não forem regerados, o site percebe a diferença e volta a usar a voz do navegador — nunca toca uma gravação desatualizada. Remotion é gratuito para pessoas físicas e empresas de até 3 pessoas ([licença](https://www.remotion.dev/license)).
 

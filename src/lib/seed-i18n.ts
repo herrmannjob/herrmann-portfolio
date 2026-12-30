@@ -39,6 +39,8 @@ export const SECTORS: Record<string, Tri<string>> = {
   Education: { pt: "Educação", es: "Educación", zh: "教育" },
   "Open source": { pt: "Open source", es: "Código abierto", zh: "开源" },
   AI: { pt: "IA", es: "IA", zh: "人工智能" },
+  Quality: { pt: "Qualidade", es: "Calidad", zh: "质量保障" },
+  "Public sector": { pt: "Setor público", es: "Sector público", zh: "公共部门" },
 };
 
 const FE_DEV: Tri<WorkI18n> = {
@@ -299,12 +301,15 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
   "herrmann-it-consultoria": {
     pt: {
       title: "Fundador · Engenheiro de Software · Especialista Frontend",
-      products: ["Consultoria", "Engenharia frontend", "Fullstack", "Liderança técnica"],
+      products: ["Engenharia de IA", "Engenharia frontend", "Fullstack", "Liderança técnica"],
       summary:
-        "Minha própria consultoria, desde 2013. Por ela entreguei para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas, Milvus e outros — como Engenheiro Frontend, Engenheiro Fullstack ou Tech Lead, conforme o projeto precisa.",
+        "Minha própria consultoria, nascida dos trabalhos como freelancer que comecei em 2013, aos 15 anos. Hoje é engenharia de IA — orquestração de agentes, RAG e evals com limites de verdade — somada a entregas para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas e Milvus.",
       description:
-        "A Herrmann IT Consultoria é como trabalho diretamente com clientes, no Brasil e no exterior. Todo projeto começa com a mesma pergunta — do que este produto precisa da engenharia agora? — e eu entro como Engenheiro Frontend, Engenheiro Fullstack ou Tech Lead de acordo com a resposta.\n\nO trabalho é, em sua maioria, em projetos estratégicos de médio e grande porte: sistemas enterprise, fluxos de missão crítica e produtos de consumo com alto tráfego. As constantes são qualidade de código, performance, escalabilidade, segurança e uma arquitetura frontend que o próprio time do cliente consiga continuar evoluindo depois que eu saio.\n\nClientes selecionados: PicPay (via Sciensa), os apps do Grupo Madero e da Lojas Lebes, Pacto Soluções (Engenharia do Corpo e Usina do Corpo), upLexis (upMiner e upLink), Pernambucanas (via Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) e Inform / Ekantika — todos estão no arquivo abaixo.",
+        "A Herrmann IT Consultoria é como trabalho diretamente com clientes, no Brasil e no exterior. Todo projeto começa com a mesma pergunta — do que este produto precisa da engenharia agora? — e eu entro como Engenheiro Frontend, Engenheiro Fullstack ou Tech Lead de acordo com a resposta.\n\nDesde 2020 isso inclui IA. Eu desenho como os agentes rodam — workflows, jobs e chamadas de subagentes — e os controles em volta deles: um agente desativado não pode executar, uma falha não pode perder o contexto, cada organização define seus próprios limites e tudo deixa rastro de auditoria. Serviços em Python de um lado, interfaces em Angular e TypeScript do outro, e testes automatizados e de regressão sobre os contratos de API e as execuções dos agentes. Comecei a carreira presencial testando software, e isso aparece aqui: não confio na saída de um modelo até que algo a tenha verificado.\n\nO restante é, em sua maioria, em projetos estratégicos de médio e grande porte: sistemas enterprise, fluxos de missão crítica e produtos de consumo com alto tráfego. As constantes são qualidade de código, performance, escalabilidade, segurança e uma arquitetura frontend que o próprio time do cliente consiga continuar evoluindo depois que eu saio.\n\nClientes selecionados: PicPay (via Sciensa), os apps do Grupo Madero e da Lojas Lebes, Pacto Soluções (Engenharia do Corpo e Usina do Corpo), upLexis (upMiner e upLink), Pernambucanas (via Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) e Inform / Ekantika — todos estão no arquivo abaixo.",
       highlights: [
+        "Orquestração de agentes de IA: workflows, jobs e chamadas de subagentes",
+        "Guardrails: controles de execução por organização, tratamento de falhas e trilha de auditoria",
+        "Testes automatizados e de regressão para contratos de API, execuções de agentes e integrações",
         "Consultor (PJ) em projetos estratégicos de médio e grande porte",
         "Engenheiro Frontend, Engenheiro Fullstack ou Tech Lead conforme a necessidade de cada cliente",
         "Apps de consumo publicados na App Store e no Google Play",
@@ -314,12 +319,15 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
     },
     es: {
       title: "Fundador · Ingeniero de Software · Especialista Frontend",
-      products: ["Consultoría", "Ingeniería frontend", "Fullstack", "Liderazgo técnico"],
+      products: ["Ingeniería de IA", "Ingeniería frontend", "Fullstack", "Liderazgo técnico"],
       summary:
-        "Mi propia consultora, desde 2013. A través de ella he entregado para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas, Milvus y más — como Ingeniero Frontend, Ingeniero Fullstack o Tech Lead, según lo que pida el proyecto.",
+        "Mi propia consultora, nacida de los trabajos freelance que empecé en 2013, a los 15 años. Hoy es ingeniería de IA — orquestación de agentes, RAG y evals con límites de verdad — sumada a entregas para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas y Milvus.",
       description:
-        "Herrmann IT Consultoria es la forma en que trabajo directamente con clientes, en Brasil y en el exterior. Cada proyecto empieza con la misma pregunta — ¿qué necesita este producto de la ingeniería ahora? — y entro como Ingeniero Frontend, Ingeniero Fullstack o Tech Lead según la respuesta.\n\nEl trabajo es, en su mayoría, en proyectos estratégicos medianos y grandes: sistemas empresariales, flujos de misión crítica y productos de consumo con mucho tráfico. Las constantes son calidad de código, rendimiento, escalabilidad, seguridad y una arquitectura frontend que el propio equipo del cliente pueda seguir evolucionando cuando me voy.\n\nClientes seleccionados: PicPay (vía Sciensa), las apps de Grupo Madero y Lojas Lebes, Pacto Soluções (Engenharia do Corpo y Usina do Corpo), upLexis (upMiner y upLink), Pernambucanas (vía Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) e Inform / Ekantika — todos están en el archivo más abajo.",
+        "Herrmann IT Consultoria es la forma en que trabajo directamente con clientes, en Brasil y en el exterior. Cada proyecto empieza con la misma pregunta — ¿qué necesita este producto de la ingeniería ahora? — y entro como Ingeniero Frontend, Ingeniero Fullstack o Tech Lead según la respuesta.\n\nDesde 2020 eso incluye IA. Diseño cómo se ejecutan los agentes — workflows, jobs y llamadas a subagentes — y los controles a su alrededor: un agente desactivado no puede ejecutarse, un fallo no puede perder el contexto, cada organización define sus propios límites y todo deja un registro de auditoría. Servicios en Python de un lado, interfaces en Angular y TypeScript del otro, y pruebas automatizadas y de regresión sobre los contratos de API y las ejecuciones de los agentes. Mis primeros años presenciales fueron probando software, y aquí se nota: no confío en la salida de un modelo hasta que algo la haya verificado.\n\nEl resto es, en su mayoría, en proyectos estratégicos medianos y grandes: sistemas empresariales, flujos de misión crítica y productos de consumo con mucho tráfico. Las constantes son calidad de código, rendimiento, escalabilidad, seguridad y una arquitectura frontend que el propio equipo del cliente pueda seguir evolucionando cuando me voy.\n\nClientes seleccionados: PicPay (vía Sciensa), las apps de Grupo Madero y Lojas Lebes, Pacto Soluções (Engenharia do Corpo y Usina do Corpo), upLexis (upMiner y upLink), Pernambucanas (vía Cliqx), Milvus, Maxxidata, Facepass, UDS (Broadcast OTC) e Inform / Ekantika — todos están en el archivo más abajo.",
       highlights: [
+        "Orquestación de agentes de IA: workflows, jobs y llamadas a subagentes",
+        "Guardrails: controles de ejecución por organización, manejo de fallos y registro de auditoría",
+        "Pruebas automatizadas y de regresión para contratos de API, ejecuciones de agentes e integraciones",
         "Consultor independiente en proyectos estratégicos medianos y grandes",
         "Ingeniero Frontend, Ingeniero Fullstack o Tech Lead según lo que necesite cada cliente",
         "Apps de consumo publicadas en App Store y Google Play",
@@ -329,11 +337,14 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
     },
     zh: {
       title: "创始人 · 软件工程师 · 前端专家",
-      products: ["咨询", "前端工程", "全栈", "技术领导"],
-      summary: "我自 2013 年创办的咨询公司。通过它，我为 PicPay、Grupo Madero、Lojas Lebes、Pacto、upLexis、Pernambucanas、Milvus 等客户交付项目——根据项目需要担任前端工程师、全栈工程师或技术负责人。",
+      products: ["AI 工程", "前端工程", "全栈", "技术领导"],
+      summary: "我自己的咨询公司，源于 2013 年我 15 岁时开始的自由职业。如今专注 AI 工程——智能体编排、RAG 与评测，并配有切实的执行约束——同时为 PicPay、Grupo Madero、Lojas Lebes、Pacto、upLexis、Pernambucanas、Milvus 等客户交付项目。",
       description:
-        "Herrmann IT Consultoria 是我直接服务巴西及海外客户的方式。每个项目都从同一个问题开始——这个产品此刻最需要工程上的什么？——然后我以前端工程师、全栈工程师或技术负责人的身份投入其中。\n\n工作主要集中在中大型战略项目：企业级系统、关键业务流程和高流量的消费级产品。始终不变的是代码质量、性能、可扩展性、安全性，以及一套在我离开后客户团队仍能持续演进的前端架构。\n\n部分客户：PicPay（经由 Sciensa）、Grupo Madero 与 Lojas Lebes 的应用、Pacto Soluções（Engenharia do Corpo 和 Usina do Corpo）、upLexis（upMiner 与 upLink）、Pernambucanas（经由 Cliqx）、Milvus、Maxxidata、Facepass、UDS（Broadcast OTC）以及 Inform / Ekantika——详见下方履历。",
+        "Herrmann IT Consultoria 是我直接服务巴西及海外客户的方式。每个项目都从同一个问题开始——这个产品此刻最需要工程上的什么？——然后我以前端工程师、全栈工程师或技术负责人的身份投入其中。\n\n自 2020 年起，这也包括 AI。我设计智能体的运行方式——工作流、任务与子智能体调用——以及围绕它们的控制机制：被停用的智能体不得执行，失败时不能丢失上下文，每个组织可设定自己的限制，一切都留有审计记录。一端是 Python 服务，另一端是 Angular 与 TypeScript 界面，并以自动化测试和回归测试覆盖 API 契约与智能体运行。我最初几年的线下工作是软件测试，这一点在这里很明显：在经过验证之前，我不会相信模型的输出。\n\n其余工作主要集中在中大型战略项目：企业级系统、关键业务流程和高流量的消费级产品。始终不变的是代码质量、性能、可扩展性、安全性，以及一套在我离开后客户团队仍能持续演进的前端架构。\n\n部分客户：PicPay（经由 Sciensa）、Grupo Madero 与 Lojas Lebes 的应用、Pacto Soluções（Engenharia do Corpo 和 Usina do Corpo）、upLexis（upMiner 与 upLink）、Pernambucanas（经由 Cliqx）、Milvus、Maxxidata、Facepass、UDS（Broadcast OTC）以及 Inform / Ekantika——详见下方履历。",
       highlights: [
+        "AI 智能体编排：工作流、任务与子智能体调用",
+        "安全护栏：按组织设定的执行控制、故障处理与审计记录",
+        "针对 API 契约、智能体运行与集成的自动化及回归测试",
         "以独立顾问身份参与中大型战略项目",
         "根据客户需要担任前端工程师、全栈工程师或技术负责人",
         "已在 App Store 与 Google Play 上线的消费级应用",
@@ -628,6 +639,135 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
     zh: { products: ["机构官网"], summary: "Dollar Donation Club 官网——每月 1 美元，与成千上万会员一起汇聚，捐给经过审核的慈善机构。" },
   }),
 
+  "cadastra-labs": {
+    pt: { title: "Desenvolvedor de IA", summary: "Desenvolvimento e integração de recursos com IA para aplicações e produtos digitais." },
+    es: { title: "Desarrollador de IA", summary: "Desarrollo e integración de capacidades con IA para aplicaciones y productos digitales." },
+    zh: { title: "AI 开发工程师", summary: "为数字应用与产品开发并集成 AI 能力。" },
+  },
+
+  /* ---------------- Where it started: support and QA ---------------- */
+  "meta-tecnosinos": {
+    pt: {
+      title: "Analista de Testes",
+      products: ["Automação de testes", "Treinamento interno"],
+      summary:
+        "Automação de testes web, mobile e de API na Meta, consultoria brasileira de TI dentro do Tecnosinos (sem relação com a dona do Facebook) — e os workshops que ensinaram as equipes a fazer o mesmo.",
+      description:
+        "A Meta é uma consultoria brasileira de TI; eu trabalhava dentro do Tecnosinos, o parque tecnológico de São Leopoldo.\n\nAnalisei, testei e acompanhei bugs em produtos web e mobile, com testes exploratórios e automatizados, e mapeei cenários de teste no TFS junto ao planning dos times ágeis. Entre os projetos estavam Rede Globo, 4all, Auttar, Volvo e Tigre.\n\nA outra metade do trabalho era ensinar. Dei workshops de automação de testes web, mobile e via API e viajei entre as sedes da Meta para treinar pessoas de desenvolvimento, QA e estágio. Fora do expediente, seguia desenvolvendo para os meus próprios clientes.",
+      highlights: [
+        "Testes automatizados para web, mobile e APIs",
+        "Workshops de automação de testes para desenvolvimento, QA e estágio",
+        "Viagens entre as sedes da empresa como instrutor",
+        "Cenários de teste mapeados no TFS, dentro do planejamento ágil",
+        "Projetos para Rede Globo, 4all, Auttar, Volvo e Tigre",
+      ],
+    },
+    es: {
+      title: "Analista de Pruebas",
+      products: ["Automatización de pruebas", "Capacitación interna"],
+      summary:
+        "Automatización de pruebas web, móviles y de API en Meta, consultora brasileña de TI dentro del parque Tecnosinos (sin relación con la dueña de Facebook) — y los talleres que enseñaron a sus equipos a hacer lo mismo.",
+      description:
+        "Meta es una consultora brasileña de TI; yo trabajaba dentro de Tecnosinos, el parque tecnológico de São Leopoldo.\n\nAnalicé, probé y di seguimiento a bugs en productos web y móviles, con pruebas exploratorias y automatizadas, y mapeé escenarios de prueba en TFS junto al planning de los equipos ágiles. Entre los proyectos estaban Rede Globo, 4all, Auttar, Volvo y Tigre.\n\nLa otra mitad del trabajo era enseñar. Impartí talleres de automatización de pruebas web, móviles y de API y viajé entre las sedes de Meta para capacitar a personas de desarrollo, QA y pasantías. Fuera del horario laboral, seguía desarrollando para mis propios clientes.",
+      highlights: [
+        "Pruebas automatizadas para web, móvil y APIs",
+        "Talleres de automatización de pruebas para desarrollo, QA y pasantías",
+        "Viajes entre las sedes de la empresa como instructor",
+        "Escenarios de prueba mapeados en TFS, dentro de la planificación ágil",
+        "Proyectos para Rede Globo, 4all, Auttar, Volvo y Tigre",
+      ],
+    },
+    zh: {
+      title: "测试分析师",
+      products: ["测试自动化", "内部培训"],
+      summary: "在 Tecnosinos 科技园内的巴西 IT 咨询公司 Meta（与 Facebook 母公司无关）负责 Web、移动端与 API 的测试自动化，并开设工作坊教团队掌握同样的方法。",
+      description:
+        "Meta 是一家巴西 IT 咨询公司；我的工作地点在圣莱奥波尔杜的 Tecnosinos 科技园。\n\n我对 Web 与移动产品进行分析、测试和缺陷跟踪，涵盖探索性测试与自动化测试，并结合敏捷团队的计划在 TFS 中梳理测试场景。项目包括 Rede Globo、4all、Auttar、Volvo 和 Tigre。\n\n工作的另一半是教学。我开设 Web、移动端和 API 测试自动化工作坊，并往返 Meta 各办公室，为开发、QA 和实习生团队做培训。工作时间之外，我继续为自己的客户开发软件。",
+      highlights: [
+        "Web、移动端与 API 自动化测试",
+        "面向开发、QA 与实习生团队的测试自动化工作坊",
+        "作为讲师往返公司各办公室",
+        "在敏捷计划中用 TFS 梳理测试场景",
+        "项目包括 Rede Globo、4all、Auttar、Volvo 和 Tigre",
+      ],
+    },
+  },
+  "zero-defect-test-house": {
+    pt: {
+      title: "Testador de Software",
+      products: ["Testes funcionais", "Automação de testes"],
+      summary: "Minha entrada na qualidade de software: testes de APIs, bancos de dados e interfaces para clientes de bancos, telecom e automotivo, com automação em C#.",
+      description:
+        "A Zero-Defect é uma casa de testes de software em Porto Alegre, e foi onde aprendi a olhar o software pelo lado de quem vai quebrá-lo.\n\nTestei aplicações em desenvolvimento, homologação e produção — API, banco de dados e interface —, reportei os resultados direto a cada cliente e automatizei testes com SpecFlow, BDD e NUnit em C#. Entre os clientes estavam 4all, Honda, Vivo, RCI, Banco Safra e Banco Topázio.",
+      highlights: [
+        "Testes de API, banco de dados e interface",
+        "Automação de testes com SpecFlow, BDD e NUnit em C#",
+        "Contato direto com os clientes para validar projetos e demandas",
+        "Clientes: 4all, Honda, Vivo, RCI, Banco Safra e Banco Topázio",
+      ],
+    },
+    es: {
+      title: "Tester de Software",
+      products: ["Pruebas funcionales", "Automatización de pruebas"],
+      summary: "Mi entrada en la calidad de software: pruebas de APIs, bases de datos e interfaces para clientes de banca, telecomunicaciones y automoción, con automatización en C#.",
+      description:
+        "Zero-Defect es una casa de pruebas de software en Porto Alegre, y fue donde aprendí a mirar el software desde el lado de quien lo va a romper.\n\nProbé aplicaciones en desarrollo, homologación y producción — API, base de datos e interfaz —, reporté los resultados directamente a cada cliente y automaticé pruebas con SpecFlow, BDD y NUnit en C#. Entre los clientes estaban 4all, Honda, Vivo, RCI, Banco Safra y Banco Topázio.",
+      highlights: [
+        "Pruebas de API, base de datos e interfaz",
+        "Automatización de pruebas con SpecFlow, BDD y NUnit en C#",
+        "Contacto directo con los clientes para validar proyectos y demandas",
+        "Clientes: 4all, Honda, Vivo, RCI, Banco Safra y Banco Topázio",
+      ],
+    },
+    zh: {
+      title: "软件测试员",
+      products: ["功能测试", "测试自动化"],
+      summary: "我进入软件质量领域的起点：为银行、电信和汽车行业客户测试 API、数据库与界面，并用 C# 实现自动化。",
+      description:
+        "Zero-Defect 是阿雷格里港的一家软件测试公司，在那里我学会了从“会把软件弄坏的人”的角度看软件。\n\n我在开发、预发布和生产环境中测试应用——API、数据库与界面——直接向各客户汇报结果，并用 C# 配合 SpecFlow、BDD 与 NUnit 实现自动化测试。客户包括 4all、Honda、Vivo、RCI、Banco Safra 和 Banco Topázio。",
+      highlights: [
+        "API、数据库与界面测试",
+        "使用 SpecFlow、BDD 与 NUnit（C#）实现测试自动化",
+        "与客户直接沟通，确认项目与需求",
+        "客户：4all、Honda、Vivo、RCI、Banco Safra、Banco Topázio",
+      ],
+    },
+  },
+  "inss-porto-alegre": {
+    pt: {
+      title: "Estagiário de Informática",
+      products: ["Gerência Executiva · Porto Alegre"],
+      summary: "Minha primeira oportunidade presencial: manter computadores e rede funcionando na Gerência Executiva do INSS em Porto Alegre.",
+      description:
+        "Depois de anos como freelancer em casa, este foi meu primeiro trabalho com mesa e crachá: estagiário de suporte de informática na Gerência Executiva do INSS em Porto Alegre.\n\nAtendi chamados das sedes do INSS, remotamente via VNC ou presencialmente, cuidei da infraestrutura e do cabeamento de rede do prédio, monitorei a rede e consertei computadores, impressoras e scanners.",
+      highlights: [
+        "Suporte às sedes do INSS, remoto e presencial",
+        "Infraestrutura do prédio, cabeamento e monitoramento de rede",
+        "Conserto de computadores, impressoras, scanners e tablets",
+      ],
+    },
+    es: {
+      title: "Pasante de Informática",
+      products: ["Gerencia Ejecutiva · Porto Alegre"],
+      summary: "Mi primer trabajo presencial: mantener en marcha los equipos y la red de la Gerencia Ejecutiva del INSS, la seguridad social brasileña, en Porto Alegre.",
+      description:
+        "Después de años como freelance desde casa, este fue mi primer trabajo con escritorio y credencial: pasante de soporte informático en la Gerencia Ejecutiva del INSS en Porto Alegre.\n\nAtendí solicitudes de las sedes del INSS, en remoto por VNC o en persona, cuidé la infraestructura y el cableado de red del edificio, monitoreé la red y reparé computadoras, impresoras y escáneres.",
+      highlights: [
+        "Soporte a las sedes del INSS, remoto y presencial",
+        "Infraestructura del edificio, cableado y monitoreo de red",
+        "Reparación de computadoras, impresoras, escáneres y tabletas",
+      ],
+    },
+    zh: {
+      title: "IT 支持实习生",
+      products: ["阿雷格里港执行管理处"],
+      summary: "我的第一份线下工作：在巴西社会保障局（INSS）阿雷格里港执行管理处，保障电脑与网络正常运行。",
+      description:
+        "在家做了多年自由职业之后，这是我第一份有工位、有工牌的工作：在 INSS 阿雷格里港执行管理处担任 IT 支持实习生。\n\n我通过 VNC 远程或亲临现场处理 INSS 各网点的支持请求，维护大楼的基础设施与网络布线，监控网络，并维修电脑、打印机和扫描仪。",
+      highlights: ["为 INSS 各网点提供远程与现场支持", "大楼基础设施、布线与网络监控", "维修电脑、打印机、扫描仪和平板"],
+    },
+  },
+
   /* ---------------- Projects ---------------- */
   "projeto-dev": {
     pt: {
@@ -709,7 +849,8 @@ export const SETTINGS: Tri<SettingsI18n> = {
     intro:
       "Construo plataformas de missão crítica para bancos, saúde e tecnologia — arquitetura frontend enterprise, backends escaláveis e, desde 2020, produtos com IA e LLMs.",
     bio: [
-      "Pode me chamar de Herrmann — no papel, Gabriel Herrmann Grecchi. Desenvolvedor fullstack desde 2014, mobile desde 2017, Web3 e IA desde 2020. A maior parte do meu trabalho foi em plataformas de missão crítica em bancos e finanças, saúde e farmacêutico, e SaaS — produtos com milhões de usuários, segurança rigorosa e nenhuma margem para indisponibilidade — além de apps de consumo para varejo, restaurantes e academias.",
+      "Pode me chamar de Herrmann — no papel, Gabriel Herrmann Grecchi. Nasci em São Paulo e comecei lá como freelancer, aos 15 anos. Em 2017 me mudei para Novo Hamburgo, no Rio Grande do Sul, e minhas primeiras oportunidades presenciais foram em Porto Alegre e São Leopoldo: suporte de informática no INSS e depois testes de software na Zero-Defect e na Meta, consultoria brasileira de TI. Em paralelo segui desenvolvendo, e testar me ensinou a duvidar do meu próprio código.",
+      "Fullstack desde 2014, mobile desde 2017, Web3 e IA desde 2020. A maior parte do meu trabalho foi em plataformas de missão crítica em bancos e finanças, saúde e farmacêutico, e SaaS — produtos com milhões de usuários, segurança rigorosa e nenhuma margem para indisponibilidade — além de apps de consumo para varejo, restaurantes e academias.",
       "Minha especialidade é engenharia frontend em escala enterprise: arquitetura Angular, Micro Frontends, design systems, performance e acessibilidade. Sou igualmente confortável no backend com Python, C#/.NET, Node.js e integrações em Kotlin, e lidero times como Tech Lead quando o projeto pede.",
       "Hoje meu foco é engenharia de IA — LLMs, RAG, padrões agênticos, evals e fine-tuning — pela minha própria consultoria, a Herrmann IT Consultoria. Em 2020 fundei o Projeto Dev, um projeto social que ajuda pessoas a conseguirem o primeiro emprego em tecnologia.",
     ],
@@ -717,12 +858,12 @@ export const SETTINGS: Tri<SettingsI18n> = {
     availabilityText: "Aberto a oportunidades como Lead AI Engineer e Tech Lead — remoto, Brasil e exterior.",
     companyTagline: "Engenharia frontend, desenvolvimento fullstack e arquitetura de aplicações.",
     stats: [
-      { value: "12+", label: "anos entregando software (desde 2014)" },
+      { value: "12+", label: "anos criando software, desde os meus 15" },
       { value: "1M+", label: "usuários no super app bancário em que trabalhei" },
       { value: "−50%", label: "no tempo de carregamento com cache (Pharmalink)" },
       { value: "20+", label: "empresas e produtos entregues" },
     ],
-    skillGroups: ["IA & LLM", "Frontend", "Backend", "Mobile", "Dados & Infra"],
+    skillGroups: ["IA & LLM", "Frontend", "Backend", "Mobile", "Dados & Infra", "Qualidade"],
     education: [
       { period: "2023", title: "Pós-graduação — Biotecnologia", school: "Faculdade Metropolitana do Estado de São Paulo" },
       { period: "2022", title: "Pós-graduação — Segurança da Informação", school: "CENES" },
@@ -748,7 +889,8 @@ export const SETTINGS: Tri<SettingsI18n> = {
     intro:
       "Construyo plataformas de misión crítica para banca, salud y tecnología — arquitectura frontend empresarial, backends escalables y, desde 2020, productos con IA y LLMs.",
     bio: [
-      "Puedes llamarme Herrmann — en los papeles, Gabriel Herrmann Grecchi. Desarrollador fullstack desde 2014, móvil desde 2017, Web3 e IA desde 2020. La mayor parte de mi trabajo ha sido en plataformas de misión crítica en banca y finanzas, salud y farmacéutica, y SaaS — productos con millones de usuarios, seguridad estricta y ningún margen para caídas — además de apps de consumo para retail, restaurantes y gimnasios.",
+      "Puedes llamarme Herrmann — en los papeles, Gabriel Herrmann Grecchi. Nací en São Paulo y empecé allí como freelance, a los 15 años. En 2017 me mudé a Novo Hamburgo, en el sur de Brasil, y mis primeros trabajos presenciales fueron en Porto Alegre y São Leopoldo: soporte informático en el INSS y luego pruebas de software en Zero-Defect y en Meta, consultora brasileña de TI. En paralelo seguí desarrollando, y probar software me enseñó a dudar de mi propio código.",
+      "Fullstack desde 2014, móvil desde 2017, Web3 e IA desde 2020. La mayor parte de mi trabajo ha sido en plataformas de misión crítica en banca y finanzas, salud y farmacéutica, y SaaS — productos con millones de usuarios, seguridad estricta y ningún margen para caídas — además de apps de consumo para retail, restaurantes y gimnasios.",
       "Mi especialidad es la ingeniería frontend a escala empresarial: arquitectura Angular, Micro Frontends, design systems, rendimiento y accesibilidad. Me desenvuelvo igual de bien en el backend con Python, C#/.NET, Node.js e integraciones en Kotlin, y lidero equipos como Tech Lead cuando el proyecto lo requiere.",
       "Hoy me enfoco en ingeniería de IA — LLMs, RAG, patrones agénticos, evals y fine-tuning — a través de mi propia consultora, Herrmann IT Consultoria. En 2020 fundé Projeto Dev, un proyecto social que ayuda a personas a conseguir su primer empleo en tecnología.",
     ],
@@ -756,12 +898,12 @@ export const SETTINGS: Tri<SettingsI18n> = {
     availabilityText: "Abierto a oportunidades como Lead AI Engineer y Tech Lead — remoto, Brasil e internacional.",
     companyTagline: "Ingeniería frontend, desarrollo fullstack y arquitectura de aplicaciones.",
     stats: [
-      { value: "12+", label: "años entregando software (desde 2014)" },
+      { value: "12+", label: "años creando software, desde mis 15" },
       { value: "1M+", label: "usuarios en la super app bancaria en la que trabajé" },
       { value: "−50%", label: "en tiempo de carga gracias al caché (Pharmalink)" },
       { value: "20+", label: "empresas y productos entregados" },
     ],
-    skillGroups: ["IA & LLM", "Frontend", "Backend", "Móvil", "Datos & Infra"],
+    skillGroups: ["IA & LLM", "Frontend", "Backend", "Móvil", "Datos & Infra", "Calidad"],
     education: [
       { period: "2023", title: "Posgrado — Biotecnología", school: "Faculdade Metropolitana do Estado de São Paulo" },
       { period: "2022", title: "Posgrado — Seguridad de la Información", school: "CENES" },
@@ -786,7 +928,8 @@ export const SETTINGS: Tri<SettingsI18n> = {
     roles: ["首席 AI 工程师", "前端专家", "全栈工程师", "技术负责人"],
     intro: "我为银行、医疗和科技行业打造关键业务平台——企业级前端架构、可扩展的后端，以及自 2020 年起的 AI 与大语言模型产品。",
     bio: [
-      "叫我 Herrmann 就好——正式全名是 Gabriel Herrmann Grecchi。我从 2014 年开始做全栈开发，2017 年开始做移动端，2020 年起涉足 Web3 与 AI。我的大部分工作集中在银行与金融、医疗与制药以及 SaaS 领域的关键业务平台——拥有数百万用户、安全要求严格、不允许宕机的产品——此外还有面向零售、餐饮和健身行业的消费级应用。",
+      "叫我 Herrmann 就好——正式全名是 Gabriel Herrmann Grecchi。我出生在圣保罗，15 岁在那里开始做自由职业。2017 年我搬到巴西南部的新汉堡，最初的线下工作在阿雷格里港和圣莱奥波尔杜：先在 INSS 做 IT 支持，随后在 Zero-Defect 和巴西 IT 咨询公司 Meta 做软件测试。与此同时我一直在开发，而测试教会了我怀疑自己的代码。",
+      "我从 2014 年开始做全栈开发，2017 年开始做移动端，2020 年起涉足 Web3 与 AI。我的大部分工作集中在银行与金融、医疗与制药以及 SaaS 领域的关键业务平台——拥有数百万用户、安全要求严格、不允许宕机的产品——此外还有面向零售、餐饮和健身行业的消费级应用。",
       "我的专长是企业级规模的前端工程：Angular 架构、微前端、设计系统、性能与无障碍。我在后端同样得心应手，熟悉 Python、C#/.NET、Node.js 以及 Kotlin 集成；项目需要时，我也会以技术负责人的身份带领团队。",
       "如今我专注于 AI 工程——大语言模型、RAG、智能体模式、评测与微调——通过我自己的咨询公司 Herrmann IT Consultoria 开展工作。2020 年，我创立了 Projeto Dev，一个帮助人们获得第一份科技工作的公益项目。",
     ],
@@ -794,12 +937,12 @@ export const SETTINGS: Tri<SettingsI18n> = {
     availabilityText: "正在寻找首席 AI 工程师和技术负责人机会——远程，巴西及海外均可。",
     companyTagline: "前端工程、全栈开发与应用架构。",
     stats: [
-      { value: "12+", label: "年软件交付经验（始于 2014 年）" },
+      { value: "12+", label: "年软件开发经验，始于 15 岁" },
       { value: "1M+", label: "我参与的银行超级应用的用户数" },
       { value: "−50%", label: "通过缓存缩短的加载时间（Pharmalink）" },
       { value: "20+", label: "家已交付的公司与产品" },
     ],
-    skillGroups: ["AI 与大语言模型", "前端", "后端", "移动端", "数据与基础设施"],
+    skillGroups: ["AI 与大语言模型", "前端", "后端", "移动端", "数据与基础设施", "质量保障"],
     education: [
       { period: "2023", title: "研究生课程 — 生物技术", school: "Faculdade Metropolitana do Estado de São Paulo" },
       { period: "2022", title: "研究生课程 — 信息安全", school: "CENES" },
