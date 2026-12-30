@@ -203,6 +203,8 @@ export function Quality({ d, voiceAt, cues }: SceneProps) {
   const main = ramp(frame, 0, Math.max(60, c2 + 20), Easing.linear);
   const lit = ramp(frame, c2, c2 + 12);
   const merged = pop(frame, c2 + 24, 11);
+  const c3 = cues[3] ?? c2 + 80;
+  const remote = pop(frame, c3 + 6, 12);
   return (
     <AbsoluteFill>
       <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
@@ -239,6 +241,14 @@ export function Quality({ d, voiceAt, cues }: SceneProps) {
         );
       })}
       <div style={{ position: "absolute", right: 80, top: 195, padding: "14px 30px", borderRadius: 999, background: C.leaf, color: C.ink, fontFamily: F.mono, fontWeight: 700, fontSize: 36, opacity: merged, transform: `scale(${0.6 + 0.4 * merged})`, boxShadow: `0 0 60px ${C.leaf}88` }}>⎇ {d.copy.merged}</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 878, display: "flex", justifyContent: "center", opacity: remote, transform: `translateY(${(1 - remote) * 60}px)` }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 26, padding: "14px 40px", borderRadius: 18, border: `2px solid ${C.leaf}`, background: C.ink, fontFamily: F.display, fontWeight: 900, fontSize: 50, lineHeight: 1.1, textTransform: "uppercase", color: C.leaf, boxShadow: `0 0 60px ${C.leaf}44` }}>
+          <svg width={46} height={46} viewBox="0 0 24 24" fill="none" stroke={C.leaf} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round">
+            <path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" />
+          </svg>
+          {d.copy.remote}
+        </div>
+      </div>
       <AbsoluteFill style={{ background: C.leaf, opacity: interpolate(frame, [c2 + 24, c2 + 27, c2 + 40], [0, 0.12, 0], clamp), mixBlendMode: "screen" }} />
     </AbsoluteFill>
   );

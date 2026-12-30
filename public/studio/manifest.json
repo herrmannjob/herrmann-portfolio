@@ -291,9 +291,9 @@
     ]
    },
    "full": {
-    "hash": "5onm5c",
+    "hash": "1hrtrar",
     "src": "/studio/en/full.mp3",
-    "duration": 541.818,
+    "duration": 549.299,
     "scenes": [
      {
       "kind": "intro",
@@ -303,77 +303,77 @@
      {
       "kind": "text",
       "start": 11.727,
-      "end": 113.332
+      "end": 120.814
      },
      {
       "kind": "work",
-      "start": 113.332,
-      "end": 152.921
+      "start": 120.814,
+      "end": 160.402
      },
      {
       "kind": "work",
-      "start": 152.921,
-      "end": 187.708
+      "start": 160.402,
+      "end": 195.19
      },
      {
       "kind": "work",
-      "start": 187.708,
-      "end": 224.827
+      "start": 195.19,
+      "end": 232.308
      },
      {
       "kind": "work",
-      "start": 224.827,
-      "end": 267.713
+      "start": 232.308,
+      "end": 275.195
      },
      {
       "kind": "work",
-      "start": 267.713,
-      "end": 315.617
+      "start": 275.195,
+      "end": 323.098
      },
      {
       "kind": "work",
-      "start": 315.617,
-      "end": 364.41
+      "start": 323.098,
+      "end": 371.892
      },
      {
       "kind": "work",
-      "start": 364.41,
-      "end": 400.394
+      "start": 371.892,
+      "end": 407.875
      },
      {
       "kind": "text",
-      "start": 400.394,
-      "end": 419.256
+      "start": 407.875,
+      "end": 426.737
      },
      {
       "kind": "stats",
-      "start": 419.256,
-      "end": 436.007
+      "start": 426.737,
+      "end": 443.488
      },
      {
       "kind": "stack",
-      "start": 436.007,
-      "end": 467.939
+      "start": 443.488,
+      "end": 475.42
      },
      {
       "kind": "quote",
-      "start": 467.939,
-      "end": 489.882
+      "start": 475.42,
+      "end": 497.364
      },
      {
       "kind": "quote",
-      "start": 489.882,
-      "end": 506.273
+      "start": 497.364,
+      "end": 513.754
      },
      {
       "kind": "quote",
-      "start": 506.273,
-      "end": 528.911
+      "start": 513.754,
+      "end": 536.392
      },
      {
       "kind": "outro",
-      "start": 528.911,
-      "end": 541.218
+      "start": 536.392,
+      "end": 548.699
      }
     ],
     "sentences": [
@@ -403,435 +403,441 @@
      },
      {
       "scene": 1,
-      "text": "In 2017 I moved to Novo Hamburgo, in the south of Brazil, and my first on-site jobs were in Porto Alegre and São Leopoldo: IT support at INSS, then software testing at Zero-Defect and Meta, a Brazilian IT consultancy.",
+      "text": "In 2017 I moved to Novo Hamburgo, in the south of Brazil, and from 2018 I had my first on-site jobs, in Porto Alegre and São Leopoldo: IT support at INSS, then software testing at Zero-Defect and Meta, a Brazilian IT consultancy.",
       "start": 19.829,
-      "end": 38.671
+      "end": 40.396
      },
      {
       "scene": 1,
       "text": "I kept developing in parallel, and testing taught me to doubt my own code.",
-      "start": 38.991,
-      "end": 43.601
+      "start": 40.716,
+      "end": 45.326
+     },
+     {
+      "scene": 1,
+      "text": "While still at Meta, before the pandemic, I went back to working remotely, and never stopped.",
+      "start": 45.646,
+      "end": 51.083
      },
      {
       "scene": 1,
       "text": "Fullstack since 2014, mobile since 2017, Web3 and AI since 2020.",
-      "start": 43.921,
-      "end": 51.952
+      "start": 51.403,
+      "end": 59.434
      },
      {
       "scene": 1,
       "text": "Most of my work has been on mission-critical platforms in banking and finance, healthcare and pharma, and SaaS — products with millions of users, strict security and no room for downtime — plus consumer apps for retail, restaurants and gyms.",
-      "start": 52.272,
-      "end": 68.516
+      "start": 59.754,
+      "end": 75.997
      },
      {
       "scene": 1,
       "text": "My specialty is frontend engineering at enterprise scale: Angular architecture, Micro Frontends, design systems, performance and accessibility.",
-      "start": 68.836,
-      "end": 79.382
+      "start": 76.317,
+      "end": 86.863
      },
      {
       "scene": 1,
       "text": "I am just as comfortable on the backend with Python, C#/.NET, Node.js and Kotlin integrations, and I lead teams as a Tech Lead when the project needs it.",
-      "start": 79.701,
-      "end": 92.037
+      "start": 87.183,
+      "end": 99.519
      },
      {
       "scene": 1,
       "text": "Today I focus on AI engineering — LLMs, RAG, agentic patterns, evals and fine-tuning — through my own consultancy, Herrmann IT Consultoria.",
-      "start": 92.357,
-      "end": 104.482
+      "start": 99.839,
+      "end": 111.964
      },
      {
       "scene": 1,
       "text": "In 2020 I founded Projeto Dev, a social project that helps people get their first job in tech.",
-      "start": 104.802,
-      "end": 112.582
+      "start": 112.284,
+      "end": 120.064
      },
      {
       "scene": 2,
       "text": "Zup Innovation, as Fullstack Developer · Frontend Specialist (May 2025 — Nov 2025).",
-      "start": 113.332,
-      "end": 121.575
+      "start": 120.814,
+      "end": 129.057
      },
      {
       "scene": 2,
       "text": "Frontend specialist on a banking super app used by millions of people — corporate treasury and an investment broker, where every screen moves real money and security, performance and reliability are not negotiable.",
-      "start": 121.895,
-      "end": 136.274
+      "start": 129.377,
+      "end": 143.755
      },
      {
       "scene": 2,
       "text": "Banking super app used by millions of customers.",
-      "start": 136.594,
-      "end": 139.905
+      "start": 144.075,
+      "end": 147.386
      },
      {
       "scene": 2,
       "text": "Corporate treasury (PJ) and investment-broker platforms.",
-      "start": 140.225,
-      "end": 144.165
+      "start": 147.706,
+      "end": 151.647
      },
      {
       "scene": 2,
       "text": "Enterprise Angular on a proprietary design system with Angular Material, Tailwind CSS and BEM.",
-      "start": 144.485,
-      "end": 152.171
+      "start": 151.967,
+      "end": 159.652
      },
      {
       "scene": 3,
       "text": "Deal, as Fullstack Developer · Frontend Specialist (Aug 2024 — Dec 2024).",
-      "start": 152.921,
-      "end": 160.501
+      "start": 160.402,
+      "end": 167.983
      },
      {
       "scene": 3,
       "text": "Internet banking for two financial institutions on a Micro Frontend architecture — I was the frontend reference that set the code and architecture standards both products were built on.",
-      "start": 160.821,
-      "end": 172.731
+      "start": 168.303,
+      "end": 180.212
      },
      {
       "scene": 3,
       "text": "Internet banking platforms for two financial-sector clients.",
-      "start": 173.051,
-      "end": 176.981
+      "start": 180.532,
+      "end": 184.462
      },
      {
       "scene": 3,
       "text": "Micro Frontend architecture: isolated domains, independent deploys.",
-      "start": 177.301,
-      "end": 182.536
+      "start": 184.782,
+      "end": 190.018
      },
      {
       "scene": 3,
       "text": "Frontend technical reference — code and architecture standards.",
-      "start": 182.856,
-      "end": 186.958
+      "start": 190.338,
+      "end": 194.44
      },
      {
       "scene": 4,
       "text": "TaqTaq, as Tech Lead (Jul 2024 — Oct 2024).",
-      "start": 187.708,
-      "end": 193.341
+      "start": 195.19,
+      "end": 200.822
      },
      {
       "scene": 4,
       "text": "Tech Lead of TaqTaq's new cross-platform app — digital business cards shared by QR, NFC and proximity — from concept to the App Store and Google Play, on time and on budget.",
-      "start": 193.661,
-      "end": 206.238
+      "start": 201.142,
+      "end": 213.72
      },
      {
       "scene": 4,
       "text": "Result: +20% — project completion rate after agile adoption.",
-      "start": 206.558,
-      "end": 211.639
+      "start": 214.04,
+      "end": 219.12
      },
      {
       "scene": 4,
       "text": "Led a new multi-platform app from concept to production.",
-      "start": 211.959,
-      "end": 215.554
+      "start": 219.44,
+      "end": 223.035
      },
      {
       "scene": 4,
       "text": "Owned architecture, technical planning and prioritization.",
-      "start": 215.874,
-      "end": 219.629
+      "start": 223.355,
+      "end": 227.11
      },
      {
       "scene": 4,
       "text": "Hands-on Flutter (Dart) development for iOS and Android.",
-      "start": 219.949,
-      "end": 224.077
+      "start": 227.43,
+      "end": 231.558
      },
      {
       "scene": 5,
       "text": "CI&T, as Fullstack Developer (Dec 2023 — Aug 2024).",
-      "start": 224.827,
-      "end": 231.461
+      "start": 232.308,
+      "end": 238.943
      },
      {
       "scene": 5,
       "text": "International projects for large financial and corporate clients — real-estate credit applications in Angular, C#/.NET and Python, and technical leadership on cloud projects that raised engagement by 30% and cut load time by 20%.",
-      "start": 231.781,
-      "end": 249.857
+      "start": 239.263,
+      "end": 257.339
      },
      {
       "scene": 5,
       "text": "Result: +30% — user engagement.",
-      "start": 250.177,
-      "end": 253.034
+      "start": 257.659,
+      "end": 260.516
      },
      {
       "scene": 5,
       "text": "International projects for large financial and corporate companies.",
-      "start": 253.354,
-      "end": 257.535
+      "start": 260.836,
+      "end": 265.016
      },
      {
       "scene": 5,
       "text": "Real-estate credit applications (Angular, C#/.NET, Python).",
-      "start": 257.855,
-      "end": 262.753
+      "start": 265.336,
+      "end": 270.235
      },
      {
       "scene": 5,
       "text": "CI/CD pipelines, testing and quality practices.",
-      "start": 263.073,
-      "end": 266.963
+      "start": 270.555,
+      "end": 274.445
      },
      {
       "scene": 6,
       "text": "Pharmalink, as Fullstack Developer · Frontend Lead (Jun 2020 — Oct 2023).",
-      "start": 267.713,
-      "end": 274.898
+      "start": 275.195,
+      "end": 282.379
      },
      {
       "scene": 6,
       "text": "Technical owner of Pharmalink Online, the hub that connects Brazil's pharmaceutical industry to distributors and pharmacies.",
-      "start": 275.218,
-      "end": 283.621
+      "start": 282.699,
+      "end": 291.103
      },
      {
       "scene": 6,
       "text": "I led its full migration from AngularJS 1.8 to Angular 14 and cut load times by up to 50%.",
-      "start": 283.941,
-      "end": 292.813
+      "start": 291.423,
+      "end": 300.294
      },
      {
       "scene": 6,
       "text": "Result: −50% — load time with caching strategies.",
-      "start": 293.133,
-      "end": 297.498
+      "start": 300.614,
+      "end": 304.979
      },
      {
       "scene": 6,
       "text": "Technical owner of Pharmalink Online, the pharma industry's commercial hub.",
-      "start": 297.818,
-      "end": 302.849
+      "start": 305.299,
+      "end": 310.33
      },
      {
       "scene": 6,
       "text": "Led the full AngularJS 1.8.2 → Angular 14 migration on a live platform.",
-      "start": 303.169,
-      "end": 310.361
+      "start": 310.65,
+      "end": 317.843
      },
      {
       "scene": 6,
       "text": "Direct contribution to the Financial Cycle calculation engine.",
-      "start": 310.681,
-      "end": 314.867
+      "start": 318.163,
+      "end": 322.348
      },
      {
       "scene": 7,
       "text": "Herrmann IT Consultoria, as Founder · Software Engineer · Frontend Specialist (Dec 2013 — Present).",
-      "start": 315.617,
-      "end": 323.472
+      "start": 323.098,
+      "end": 330.953
      },
      {
       "scene": 7,
       "text": "My own consultancy, grown from the freelance work I started in 2013, at 15.",
-      "start": 323.792,
-      "end": 330.162
+      "start": 331.273,
+      "end": 337.644
      },
      {
       "scene": 7,
       "text": "Today it is AI engineering — agent orchestration, RAG and evals with real guardrails — on top of deliveries for PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas and Milvus.",
-      "start": 330.482,
-      "end": 345.85
+      "start": 337.964,
+      "end": 353.331
      },
      {
       "scene": 7,
       "text": "AI agent orchestration: workflows, jobs and subagent calls.",
-      "start": 346.17,
-      "end": 351.061
+      "start": 353.651,
+      "end": 358.542
      },
      {
       "scene": 7,
       "text": "Guardrails: execution controls per organization, failure handling and audit trails.",
-      "start": 351.381,
-      "end": 357.519
+      "start": 358.862,
+      "end": 365.0
      },
      {
       "scene": 7,
       "text": "Automated and regression tests for API contracts, agent runs and integrations.",
-      "start": 357.839,
-      "end": 363.66
+      "start": 365.32,
+      "end": 371.142
      },
      {
       "scene": 8,
       "text": "Pacto Soluções, as Frontend Engineer.",
-      "start": 364.41,
-      "end": 367.263
+      "start": 371.892,
+      "end": 374.744
      },
      {
       "scene": 8,
       "text": "Frontend for Pacto's fitness platform — the member apps of two of southern Brazil's biggest gym chains, Engenharia do Corpo and Usina do Corpo, their hotsites, Pacto's own sales hotsite and the ZW management system.",
-      "start": 367.583,
-      "end": 383.644
+      "start": 375.064,
+      "end": 391.126
      },
      {
       "scene": 8,
       "text": "Member apps for Engenharia do Corpo (EC PRO) and Usina do Corpo.",
-      "start": 383.964,
-      "end": 389.491
+      "start": 391.446,
+      "end": 396.973
      },
      {
       "scene": 8,
       "text": "Workouts with loads and reps, assessments, class booking, check-in and contracts.",
-      "start": 389.811,
-      "end": 394.958
+      "start": 397.293,
+      "end": 402.439
      },
      {
       "scene": 8,
       "text": "Hotsites for the gym chains: plans, units and online sign-up.",
-      "start": 395.278,
-      "end": 399.644
+      "start": 402.759,
+      "end": 407.125
      },
      {
       "scene": 9,
       "text": "I've also delivered for Lojas Lebes, Grupo Madero, PicPay, upLexis, Milvus, UDS, Facepass, Pernambucanas, Maxxidata, Inform / Ekantika, Scale, Pevepas, Relevo Lab, SoftWrap, Tríade Social, Dollar Donation Club and Cadastra Labs.",
-      "start": 400.394,
-      "end": 418.506
+      "start": 407.875,
+      "end": 425.987
      },
      {
       "scene": 10,
       "text": "12+: years building software, since I was 15.",
-      "start": 419.256,
-      "end": 423.127
+      "start": 426.737,
+      "end": 430.608
      },
      {
       "scene": 10,
       "text": "1M+: users on the banking super app I worked on.",
-      "start": 423.447,
-      "end": 427.369
+      "start": 430.928,
+      "end": 434.851
      },
      {
       "scene": 10,
       "text": "−50%: load time via caching (Pharmalink).",
-      "start": 427.689,
-      "end": 431.66
+      "start": 435.171,
+      "end": 439.141
      },
      {
       "scene": 10,
       "text": "20+: companies and products delivered.",
-      "start": 431.98,
-      "end": 435.257
+      "start": 439.461,
+      "end": 442.738
      },
      {
       "scene": 11,
       "text": "AI & LLM: LLMs, RAG, Agentic patterns, Evals, Fine-tuning.",
-      "start": 436.007,
-      "end": 442.034
+      "start": 443.488,
+      "end": 449.515
      },
      {
       "scene": 11,
       "text": "Frontend: Angular, React, Vue.js, Next.js, Nuxt.",
-      "start": 442.354,
-      "end": 446.333
+      "start": 449.835,
+      "end": 453.815
      },
      {
       "scene": 11,
       "text": "Backend: Python, FastAPI, Django, C# / .NET, Node.js.",
-      "start": 446.653,
-      "end": 452.369
+      "start": 454.135,
+      "end": 459.85
      },
      {
       "scene": 11,
       "text": "Mobile: Flutter, Dart, Kotlin, React Native, Ionic.",
-      "start": 452.689,
-      "end": 456.402
+      "start": 460.17,
+      "end": 463.883
      },
      {
       "scene": 11,
       "text": "Data & Infra: PostgreSQL, SQL Server, MongoDB, Redis, Docker.",
-      "start": 456.722,
-      "end": 462.537
+      "start": 464.203,
+      "end": 470.018
      },
      {
       "scene": 11,
       "text": "Quality: Test automation, Selenium, Appium, Cucumber, SpecFlow.",
-      "start": 462.857,
-      "end": 467.189
+      "start": 470.338,
+      "end": 474.67
      },
      {
       "scene": 12,
       "text": "“Gabriel is a hard-working, committed and very talented professional!",
-      "start": 467.939,
-      "end": 472.343
+      "start": 475.42,
+      "end": 479.824
      },
      {
       "scene": 12,
       "text": "Always open to dialogue, he takes criticism well and always strives to deliver the best possible quality.",
-      "start": 472.663,
-      "end": 480.025
+      "start": 480.144,
+      "end": 487.507
      },
      {
       "scene": 12,
       "text": "Having him on your team means having someone hard-working, sincere and with a great sense of humor!”",
-      "start": 480.345,
-      "end": 486.794
+      "start": 487.827,
+      "end": 494.276
      },
      {
       "scene": 12,
       "text": "— Lucas Assumpção de Oliveira.",
-      "start": 487.114,
-      "end": 489.132
+      "start": 494.596,
+      "end": 496.614
      },
      {
       "scene": 13,
       "text": "“Gabriel is a very capable and committed professional, always studying and willing to learn — proposing improvements, new practices and technologies, and thinking about the whole picture to make the products better.”",
-      "start": 489.882,
-      "end": 503.535
+      "start": 497.364,
+      "end": 511.016
      },
      {
       "scene": 13,
       "text": "— Aaron Pierre Glienke Nunez.",
-      "start": 503.855,
-      "end": 505.523
+      "start": 511.336,
+      "end": 513.004
      },
      {
       "scene": 14,
       "text": "“Gabriel is a great programmer and coworker!",
-      "start": 506.273,
-      "end": 508.958
+      "start": 513.754,
+      "end": 516.44
      },
      {
       "scene": 14,
       "text": "Always willing to learn and to teach, and he cares about the deliveries and the quality of the whole system.",
-      "start": 509.278,
-      "end": 515.574
+      "start": 516.76,
+      "end": 523.056
      },
      {
       "scene": 14,
       "text": "His technical knowledge of many front-end JS frameworks and how easily he communicates and helps others make working with him really fun and rewarding!”",
-      "start": 515.894,
-      "end": 525.971
+      "start": 523.376,
+      "end": 533.452
      },
      {
       "scene": 14,
       "text": "— Gabriel Romero de Souza.",
-      "start": 526.291,
-      "end": 528.161
+      "start": 533.772,
+      "end": 535.642
      },
      {
       "scene": 15,
       "text": "Open to Lead AI Engineer and Tech Lead opportunities — remote, Brazil & international.",
-      "start": 528.911,
-      "end": 535.342
+      "start": 536.392,
+      "end": 542.824
      },
      {
       "scene": 15,
       "text": "Write to me at herrmannjob@gmail.com.",
-      "start": 535.662,
-      "end": 538.949
+      "start": 543.144,
+      "end": 546.43
      },
      {
       "scene": 15,
       "text": "Thanks for watching.",
-      "start": 539.269,
-      "end": 540.468
+      "start": 546.75,
+      "end": 547.949
      }
     ]
    }
@@ -1119,9 +1125,9 @@
     ]
    },
    "full": {
-    "hash": "2yxp0n",
+    "hash": "7ld707",
     "src": "/studio/pt/full.mp3",
-    "duration": 492.726,
+    "duration": 499.094,
     "scenes": [
      {
       "kind": "intro",
@@ -1131,77 +1137,77 @@
      {
       "kind": "text",
       "start": 9.852,
-      "end": 98.691
+      "end": 105.059
      },
      {
       "kind": "work",
-      "start": 98.691,
-      "end": 134.863
+      "start": 105.059,
+      "end": 141.231
      },
      {
       "kind": "work",
-      "start": 134.863,
-      "end": 169.424
+      "start": 141.231,
+      "end": 175.791
      },
      {
       "kind": "work",
-      "start": 169.424,
-      "end": 205.3
+      "start": 175.791,
+      "end": 211.667
      },
      {
       "kind": "work",
-      "start": 205.3,
-      "end": 246.752
+      "start": 211.667,
+      "end": 253.119
      },
      {
       "kind": "work",
-      "start": 246.752,
-      "end": 292.4
+      "start": 253.119,
+      "end": 298.767
      },
      {
       "kind": "work",
-      "start": 292.4,
-      "end": 334.943
+      "start": 298.767,
+      "end": 341.31
      },
      {
       "kind": "work",
-      "start": 334.943,
-      "end": 366.162
+      "start": 341.31,
+      "end": 372.53
      },
      {
       "kind": "text",
-      "start": 366.162,
-      "end": 380.827
+      "start": 372.53,
+      "end": 387.195
      },
      {
       "kind": "stats",
-      "start": 380.827,
-      "end": 396.997
+      "start": 387.195,
+      "end": 403.364
      },
      {
       "kind": "stack",
-      "start": 396.997,
-      "end": 423.185
+      "start": 403.364,
+      "end": 429.553
      },
      {
       "kind": "quote",
-      "start": 423.185,
-      "end": 443.109
+      "start": 429.553,
+      "end": 449.477
      },
      {
       "kind": "quote",
-      "start": 443.109,
-      "end": 458.067
+      "start": 449.477,
+      "end": 464.434
      },
      {
       "kind": "quote",
-      "start": 458.067,
-      "end": 481.42
+      "start": 464.434,
+      "end": 487.788
      },
      {
       "kind": "outro",
-      "start": 481.42,
-      "end": 492.126
+      "start": 487.788,
+      "end": 498.494
      }
     ],
     "sentences": [
@@ -1231,441 +1237,447 @@
      },
      {
       "scene": 1,
-      "text": "Em 2017 me mudei para Novo Hamburgo, no Rio Grande do Sul, e minhas primeiras oportunidades presenciais foram em Porto Alegre e São Leopoldo: suporte de informática no INSS e depois testes de software na Zero-Defect e na Meta, consultoria brasileira de TI.",
+      "text": "Em 2017 me mudei para Novo Hamburgo, no Rio Grande do Sul, e a partir de 2018 vieram as primeiras oportunidades presenciais, em Porto Alegre e São Leopoldo: suporte de informática no INSS e depois testes de software na Zero-Defect e na Meta, consultoria brasileira de TI.",
       "start": 17.717,
-      "end": 33.713
+      "end": 35.168
      },
      {
       "scene": 1,
       "text": "Em paralelo segui desenvolvendo, e testar me ensinou a duvidar do meu próprio código.",
-      "start": 34.033,
-      "end": 39.158
+      "start": 35.488,
+      "end": 40.612
+     },
+     {
+      "scene": 1,
+      "text": "Ainda na Meta, antes da pandemia, voltei a trabalhar remoto e nunca mais parei.",
+      "start": 40.932,
+      "end": 45.526
      },
      {
       "scene": 1,
       "text": "Fullstack desde 2014, mobile desde 2017, Web3 e IA desde 2020.",
-      "start": 39.478,
-      "end": 45.849
+      "start": 45.846,
+      "end": 52.216
      },
      {
       "scene": 1,
       "text": "A maior parte do meu trabalho foi em plataformas de missão crítica em bancos e finanças, saúde e farmacêutico, e SaaS — produtos com milhões de usuários, segurança rigorosa e nenhuma margem para indisponibilidade — além de apps de consumo para varejo, restaurantes e academias.",
-      "start": 46.169,
-      "end": 62.119
+      "start": 52.536,
+      "end": 68.486
      },
      {
       "scene": 1,
       "text": "Minha especialidade é engenharia frontend em escala enterprise: arquitetura Angular, Micro Frontends, design systems, performance e acessibilidade.",
-      "start": 62.439,
-      "end": 71.338
+      "start": 68.806,
+      "end": 77.705
      },
      {
       "scene": 1,
       "text": "Sou igualmente confortável no backend com Python, C#/.NET, Node.js e integrações em Kotlin, e lidero times como Tech Lead quando o projeto pede.",
-      "start": 71.658,
-      "end": 81.133
+      "start": 78.025,
+      "end": 87.501
      },
      {
       "scene": 1,
       "text": "Hoje meu foco é engenharia de IA — LLMs, RAG, padrões agênticos, evals e fine-tuning — pela minha própria consultoria, a Herrmann IT Consultoria.",
-      "start": 81.453,
-      "end": 90.232
+      "start": 87.821,
+      "end": 96.599
      },
      {
       "scene": 1,
       "text": "Em 2020 fundei o Projeto Dev, um projeto social que ajuda pessoas a conseguirem o primeiro emprego em tecnologia.",
-      "start": 90.552,
-      "end": 97.941
+      "start": 96.919,
+      "end": 104.309
      },
      {
       "scene": 2,
       "text": "Zup Innovation, como Desenvolvedor Fullstack · Especialista Frontend (Mai 2025 — Nov 2025).",
-      "start": 98.691,
-      "end": 105.865
+      "start": 105.059,
+      "end": 112.233
      },
      {
       "scene": 2,
       "text": "Especialista frontend em um super app bancário usado por milhões de pessoas — tesouraria PJ e corretora de investimentos, onde cada tela movimenta dinheiro de verdade e segurança, performance e confiabilidade não são negociáveis.",
-      "start": 106.185,
-      "end": 120.172
+      "start": 112.553,
+      "end": 126.54
      },
      {
       "scene": 2,
       "text": "Super app bancário usado por milhões de clientes.",
-      "start": 120.492,
-      "end": 123.515
+      "start": 126.86,
+      "end": 129.882
      },
      {
       "scene": 2,
       "text": "Plataformas de tesouraria PJ e corretora de investimentos.",
-      "start": 123.835,
-      "end": 127.943
+      "start": 130.202,
+      "end": 134.31
      },
      {
       "scene": 2,
       "text": "Angular enterprise sobre design system proprietário, com Angular Material, Tailwind CSS e BEM.",
-      "start": 128.263,
-      "end": 134.113
+      "start": 134.63,
+      "end": 140.481
      },
      {
       "scene": 3,
       "text": "Deal, como Desenvolvedor Fullstack · Especialista Frontend (Ago 2024 — Dez 2024).",
-      "start": 134.863,
-      "end": 141.639
+      "start": 141.231,
+      "end": 148.007
      },
      {
       "scene": 3,
       "text": "Internet banking para duas instituições financeiras em arquitetura de Micro Frontends — fui a referência frontend que definiu os padrões de código e arquitetura sobre os quais os dois produtos foram construídos.",
-      "start": 141.959,
-      "end": 154.688
+      "start": 148.327,
+      "end": 161.055
      },
      {
       "scene": 3,
       "text": "Plataformas de internet banking para dois clientes do setor financeiro.",
-      "start": 155.008,
-      "end": 159.28
+      "start": 161.375,
+      "end": 165.648
      },
      {
       "scene": 3,
       "text": "Arquitetura de Micro Frontends: domínios isolados e deploys independentes.",
-      "start": 159.6,
-      "end": 164.308
+      "start": 165.968,
+      "end": 170.676
      },
      {
       "scene": 3,
       "text": "Referência técnica de frontend — padrões de código e arquitetura.",
-      "start": 164.628,
-      "end": 168.674
+      "start": 170.996,
+      "end": 175.041
      },
      {
       "scene": 4,
       "text": "TaqTaq, como Tech Lead (Jul 2024 — Out 2024).",
-      "start": 169.424,
-      "end": 174.232
+      "start": 175.791,
+      "end": 180.599
      },
      {
       "scene": 4,
       "text": "Tech Lead do novo app multiplataforma da TaqTaq — cartões de visita digitais compartilhados por QR, NFC e proximidade — do conceito à App Store e ao Google Play, dentro do prazo e do orçamento.",
-      "start": 174.552,
-      "end": 186.326
+      "start": 180.919,
+      "end": 192.694
      },
      {
       "scene": 4,
       "text": "Resultado: +20% — taxa de conclusão de projetos após adoção de práticas ágeis.",
-      "start": 186.646,
-      "end": 192.591
+      "start": 193.014,
+      "end": 198.958
      },
      {
       "scene": 4,
       "text": "Liderei um novo app multiplataforma do conceito à produção.",
-      "start": 192.911,
-      "end": 196.379
+      "start": 199.278,
+      "end": 202.747
      },
      {
       "scene": 4,
       "text": "Responsável pela arquitetura, planejamento técnico e priorização.",
-      "start": 196.699,
-      "end": 200.681
+      "start": 203.067,
+      "end": 207.048
      },
      {
       "scene": 4,
       "text": "Desenvolvimento hands-on em Flutter (Dart) para iOS e Android.",
-      "start": 201.001,
-      "end": 204.55
+      "start": 207.368,
+      "end": 210.917
      },
      {
       "scene": 5,
       "text": "CI&T, como Desenvolvedor Fullstack (Dez 2023 — Ago 2024).",
-      "start": 205.3,
-      "end": 211.051
+      "start": 211.667,
+      "end": 217.418
      },
      {
       "scene": 5,
       "text": "Projetos internacionais para grandes clientes financeiros e corporativos — aplicações de crédito imobiliário em Angular, C#/.NET e Python, e liderança técnica em projetos cloud que aumentaram o engajamento em 30% e reduziram o tempo de carregamento em 20%.",
-      "start": 211.371,
-      "end": 228.522
+      "start": 217.738,
+      "end": 234.89
      },
      {
       "scene": 5,
       "text": "Resultado: +30% — engajamento de usuários.",
-      "start": 228.842,
-      "end": 232.418
+      "start": 235.21,
+      "end": 238.786
      },
      {
       "scene": 5,
       "text": "Projetos internacionais para grandes empresas financeiras e corporativas.",
-      "start": 232.738,
-      "end": 237.374
+      "start": 239.106,
+      "end": 243.741
      },
      {
       "scene": 5,
       "text": "Aplicações de crédito imobiliário (Angular, C#/.NET, Python).",
-      "start": 237.694,
-      "end": 242.014
+      "start": 244.061,
+      "end": 248.382
      },
      {
       "scene": 5,
       "text": "Pipelines de CI/CD, práticas de testes e qualidade.",
-      "start": 242.334,
-      "end": 246.002
+      "start": 248.702,
+      "end": 252.369
      },
      {
       "scene": 6,
       "text": "Pharmalink, como Desenvolvedor Fullstack · Líder Frontend (Jun 2020 — Out 2023).",
-      "start": 246.752,
-      "end": 252.76
+      "start": 253.119,
+      "end": 259.127
      },
      {
       "scene": 6,
       "text": "Responsável técnico pelo Pharmalink Online, o hub que conecta a indústria farmacêutica brasileira a distribuidores e farmácias.",
-      "start": 253.08,
-      "end": 260.88
+      "start": 259.447,
+      "end": 267.248
      },
      {
       "scene": 6,
       "text": "Liderei sua migração completa de AngularJS 1.8 para Angular 14 e reduzi o tempo de carregamento em até 50%.",
-      "start": 261.2,
-      "end": 269.888
+      "start": 267.568,
+      "end": 276.255
      },
      {
       "scene": 6,
       "text": "Resultado: −50% — tempo de carregamento com estratégias de cache.",
-      "start": 270.208,
-      "end": 275.213
+      "start": 276.575,
+      "end": 281.581
      },
      {
       "scene": 6,
       "text": "Responsável técnico pelo Pharmalink Online, o hub comercial da indústria farmacêutica.",
-      "start": 275.533,
-      "end": 280.667
+      "start": 281.901,
+      "end": 287.035
      },
      {
       "scene": 6,
       "text": "Liderei a migração completa de AngularJS 1.8.2 → Angular 14 com a plataforma em produção.",
-      "start": 280.987,
-      "end": 287.611
+      "start": 287.355,
+      "end": 293.979
      },
      {
       "scene": 6,
       "text": "Contribuição direta no motor de cálculo do Ciclo Financeiro.",
-      "start": 287.931,
-      "end": 291.65
+      "start": 294.299,
+      "end": 298.017
      },
      {
       "scene": 7,
       "text": "Herrmann IT Consultoria, como Fundador · Engenheiro de Software · Especialista Frontend (Dez 2013 — Atual).",
-      "start": 292.4,
-      "end": 298.933
+      "start": 298.767,
+      "end": 305.301
      },
      {
       "scene": 7,
       "text": "Minha própria consultoria, nascida dos trabalhos como freelancer que comecei em 2013, aos 15 anos.",
-      "start": 299.253,
-      "end": 305.518
+      "start": 305.621,
+      "end": 311.885
      },
      {
       "scene": 7,
       "text": "Hoje é engenharia de IA — orquestração de agentes, RAG e evals com limites de verdade — somada a entregas para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas e Milvus.",
-      "start": 305.838,
-      "end": 316.924
+      "start": 312.205,
+      "end": 323.291
      },
      {
       "scene": 7,
       "text": "Orquestração de agentes de IA: workflows, jobs e chamadas de subagentes.",
-      "start": 317.244,
-      "end": 321.908
+      "start": 323.611,
+      "end": 328.276
      },
      {
       "scene": 7,
       "text": "Guardrails: controles de execução por organização, tratamento de falhas e trilha de auditoria.",
-      "start": 322.228,
-      "end": 327.915
+      "start": 328.596,
+      "end": 334.283
      },
      {
       "scene": 7,
       "text": "Testes automatizados e de regressão para contratos de API, execuções de agentes e integrações.",
-      "start": 328.235,
-      "end": 334.193
+      "start": 334.603,
+      "end": 340.56
      },
      {
       "scene": 8,
       "text": "Pacto Soluções, como Engenheiro Frontend.",
-      "start": 334.943,
-      "end": 337.515
+      "start": 341.31,
+      "end": 343.883
      },
      {
       "scene": 8,
       "text": "Frontend da plataforma fitness da Pacto — os apps de alunos de duas das maiores redes de academias do Sul do Brasil, Engenharia do Corpo e Usina do Corpo, seus hotsites, o hotsite de vendas da Pacto e o sistema de gestão ZW.",
-      "start": 337.835,
-      "end": 351.13
+      "start": 344.203,
+      "end": 357.498
      },
      {
       "scene": 8,
       "text": "Apps de alunos da Engenharia do Corpo (EC PRO) e da Usina do Corpo.",
-      "start": 351.45,
-      "end": 355.1
+      "start": 357.818,
+      "end": 361.468
      },
      {
       "scene": 8,
       "text": "Treinos com cargas e repetições, avaliações, agendamento de aulas, check-in e contratos.",
-      "start": 355.42,
-      "end": 360.766
+      "start": 361.788,
+      "end": 367.134
      },
      {
       "scene": 8,
       "text": "Hotsites das redes de academias: planos, unidades e matrícula online.",
-      "start": 361.086,
-      "end": 365.412
+      "start": 367.454,
+      "end": 371.78
      },
      {
       "scene": 9,
       "text": "Também entreguei projetos para Lojas Lebes, Grupo Madero, PicPay, upLexis, Milvus, UDS, Facepass, Pernambucanas, Maxxidata, Inform / Ekantika, Scale, Pevepas, Relevo Lab, SoftWrap, Tríade Social, Dollar Donation Club e Cadastra Labs.",
-      "start": 366.162,
-      "end": 380.077
+      "start": 372.53,
+      "end": 386.445
      },
      {
       "scene": 10,
       "text": "12+: anos criando software, desde os meus 15.",
-      "start": 380.827,
-      "end": 384.179
+      "start": 387.195,
+      "end": 390.547
      },
      {
       "scene": 10,
       "text": "1M+: usuários no super app bancário em que trabalhei.",
-      "start": 384.499,
-      "end": 388.198
+      "start": 390.867,
+      "end": 394.566
      },
      {
       "scene": 10,
       "text": "−50%: no tempo de carregamento com cache (Pharmalink).",
-      "start": 388.518,
-      "end": 392.905
+      "start": 394.886,
+      "end": 399.273
      },
      {
       "scene": 10,
       "text": "20+: empresas e produtos entregues.",
-      "start": 393.225,
-      "end": 396.247
+      "start": 399.593,
+      "end": 402.614
      },
      {
       "scene": 11,
       "text": "IA & LLM: LLMs, RAG, Agentic patterns, Evals, Fine-tuning.",
-      "start": 396.997,
-      "end": 401.372
+      "start": 403.364,
+      "end": 407.74
      },
      {
       "scene": 11,
       "text": "Frontend: Angular, React, Vue.js, Next.js, Nuxt.",
-      "start": 401.692,
-      "end": 405.183
+      "start": 408.06,
+      "end": 411.551
      },
      {
       "scene": 11,
       "text": "Backend: Python, FastAPI, Django, C# / .NET, Node.js.",
-      "start": 405.503,
-      "end": 409.527
+      "start": 411.871,
+      "end": 415.895
      },
      {
       "scene": 11,
       "text": "Mobile: Flutter, Dart, Kotlin, React Native, Ionic.",
-      "start": 409.847,
-      "end": 413.104
+      "start": 416.215,
+      "end": 419.472
      },
      {
       "scene": 11,
       "text": "Dados & Infra: PostgreSQL, SQL Server, MongoDB, Redis, Docker.",
-      "start": 413.424,
-      "end": 418.078
+      "start": 419.792,
+      "end": 424.446
      },
      {
       "scene": 11,
       "text": "Qualidade: Test automation, Selenium, Appium, Cucumber, SpecFlow.",
-      "start": 418.398,
-      "end": 422.435
+      "start": 424.766,
+      "end": 428.803
      },
      {
       "scene": 12,
       "text": "“Gabriel é um profissional esforçado, comprometido e com muito talento!",
-      "start": 423.185,
-      "end": 427.335
+      "start": 429.553,
+      "end": 433.703
      },
      {
       "scene": 12,
       "text": "Sempre disposto a dialogar, aceita críticas com receptividade e sempre se esforça para entregar a melhor qualidade possível.",
-      "start": 427.655,
-      "end": 435.625
+      "start": 434.023,
+      "end": 441.993
      },
      {
       "scene": 12,
       "text": "Tê-lo em sua equipe é ter alguém trabalhador, sincero e com muito bom humor!”",
-      "start": 435.945,
-      "end": 440.084
+      "start": 442.313,
+      "end": 446.452
      },
      {
       "scene": 12,
       "text": "— Lucas Assumpção de Oliveira.",
-      "start": 440.404,
-      "end": 442.359
+      "start": 446.772,
+      "end": 448.727
      },
      {
       "scene": 13,
       "text": "“O Gabriel é um profissional muito capaz e comprometido, sempre estudando e disposto a aprender.",
-      "start": 443.109,
-      "end": 448.715
+      "start": 449.477,
+      "end": 455.082
      },
      {
       "scene": 13,
       "text": "propondo melhorias, novas práticas e tecnologias, pensando no todo para a melhoria dos produtos.”",
-      "start": 449.035,
-      "end": 454.935
+      "start": 455.402,
+      "end": 461.303
      },
      {
       "scene": 13,
       "text": "— Aaron Pierre Glienke Nunez.",
-      "start": 455.255,
-      "end": 457.317
+      "start": 461.623,
+      "end": 463.684
      },
      {
       "scene": 14,
       "text": "“Gabriel é um ótimo programador e colega de trabalho!",
-      "start": 458.067,
-      "end": 461.228
+      "start": 464.434,
+      "end": 467.596
      },
      {
       "scene": 14,
       "text": "Sempre disposto a aprender e ensinar, preocupado com as entregas e qualidade de todo o sistema.",
-      "start": 461.548,
-      "end": 467.471
+      "start": 467.916,
+      "end": 473.839
      },
      {
       "scene": 14,
       "text": "Seu conhecimento técnico em diversos frameworks JS para front-end e sua facilidade em se comunicar e ajudar faz com que seja muito legal e gratificante trabalhar com ele!”",
-      "start": 467.791,
-      "end": 478.468
+      "start": 474.159,
+      "end": 484.836
      },
      {
       "scene": 14,
       "text": "— Gabriel Romero de Souza.",
-      "start": 478.788,
-      "end": 480.67
+      "start": 485.156,
+      "end": 487.038
      },
      {
       "scene": 15,
       "text": "Aberto a oportunidades como Lead AI Engineer e Tech Lead — remoto, Brasil e exterior.",
-      "start": 481.42,
-      "end": 486.316
+      "start": 487.788,
+      "end": 492.684
      },
      {
       "scene": 15,
       "text": "Escreva para herrmannjob@gmail.com.",
-      "start": 486.636,
-      "end": 489.521
+      "start": 493.004,
+      "end": 495.888
      },
      {
       "scene": 15,
       "text": "Obrigado por assistir.",
-      "start": 489.841,
-      "end": 491.376
+      "start": 496.208,
+      "end": 497.744
      }
     ]
    }
@@ -1953,9 +1965,9 @@
     ]
    },
    "full": {
-    "hash": "1wyheyd",
+    "hash": "1i461qj",
     "src": "/studio/es/full.mp3",
-    "duration": 484.414,
+    "duration": 490.678,
     "scenes": [
      {
       "kind": "intro",
@@ -1965,77 +1977,77 @@
      {
       "kind": "text",
       "start": 9.768,
-      "end": 96.712
+      "end": 102.977
      },
      {
       "kind": "work",
-      "start": 96.712,
-      "end": 131.385
+      "start": 102.977,
+      "end": 137.65
      },
      {
       "kind": "work",
-      "start": 131.385,
-      "end": 164.309
+      "start": 137.65,
+      "end": 170.574
      },
      {
       "kind": "work",
-      "start": 164.309,
-      "end": 200.427
+      "start": 170.574,
+      "end": 206.692
      },
      {
       "kind": "work",
-      "start": 200.427,
-      "end": 240.708
+      "start": 206.692,
+      "end": 246.973
      },
      {
       "kind": "work",
-      "start": 240.708,
-      "end": 285.352
+      "start": 246.973,
+      "end": 291.617
      },
      {
       "kind": "work",
-      "start": 285.352,
-      "end": 326.49
+      "start": 291.617,
+      "end": 332.755
      },
      {
       "kind": "work",
-      "start": 326.49,
-      "end": 358.592
+      "start": 332.755,
+      "end": 364.856
      },
      {
       "kind": "text",
-      "start": 358.592,
-      "end": 374.522
+      "start": 364.856,
+      "end": 380.786
      },
      {
       "kind": "stats",
-      "start": 374.522,
-      "end": 390.452
+      "start": 380.786,
+      "end": 396.717
      },
      {
       "kind": "stack",
-      "start": 390.452,
-      "end": 417.034
+      "start": 396.717,
+      "end": 423.299
      },
      {
       "kind": "quote",
-      "start": 417.034,
-      "end": 436.485
+      "start": 423.299,
+      "end": 442.75
      },
      {
       "kind": "quote",
-      "start": 436.485,
-      "end": 450.639
+      "start": 442.75,
+      "end": 456.903
      },
      {
       "kind": "quote",
-      "start": 450.639,
-      "end": 473.312
+      "start": 456.903,
+      "end": 479.576
      },
      {
       "kind": "outro",
-      "start": 473.312,
-      "end": 483.814
+      "start": 479.576,
+      "end": 490.078
      }
     ],
     "sentences": [
@@ -2065,435 +2077,441 @@
      },
      {
       "scene": 1,
-      "text": "En 2017 me mudé a Novo Hamburgo, en el sur de Brasil, y mis primeros trabajos presenciales fueron en Porto Alegre y São Leopoldo: soporte informático en el INSS y luego pruebas de software en Zero-Defect y en Meta, consultora brasileña de TI.",
+      "text": "En 2017 me mudé a Novo Hamburgo, en el sur de Brasil, y desde 2018 llegaron mis primeros trabajos presenciales, en Porto Alegre y São Leopoldo: soporte informático en el INSS y luego pruebas de software en Zero-Defect y en Meta, consultora brasileña de TI.",
       "start": 17.538,
-      "end": 32.826
+      "end": 34.149
      },
      {
       "scene": 1,
       "text": "En paralelo seguí desarrollando, y probar software me enseñó a dudar de mi propio código.",
-      "start": 33.146,
-      "end": 38.152
+      "start": 34.469,
+      "end": 39.475
+     },
+     {
+      "scene": 1,
+      "text": "Todavía en Meta, antes de la pandemia, volví al trabajo remoto y nunca más paré.",
+      "start": 39.795,
+      "end": 44.416
      },
      {
       "scene": 1,
       "text": "Fullstack desde 2014, móvil desde 2017, Web3 e IA desde 2020.",
-      "start": 38.472,
-      "end": 44.288
+      "start": 44.736,
+      "end": 50.553
      },
      {
       "scene": 1,
       "text": "La mayor parte de mi trabajo ha sido en plataformas de misión crítica en banca y finanzas, salud y farmacéutica, y SaaS — productos con millones de usuarios, seguridad estricta y ningún margen para caídas — además de apps de consumo para retail, restaurantes y gimnasios.",
-      "start": 44.608,
-      "end": 60.131
+      "start": 50.873,
+      "end": 66.396
      },
      {
       "scene": 1,
       "text": "Mi especialidad es la ingeniería frontend a escala empresarial: arquitectura Angular, Micro Frontends, design systems, rendimiento y accesibilidad.",
-      "start": 60.451,
-      "end": 68.891
+      "start": 66.716,
+      "end": 75.155
      },
      {
       "scene": 1,
       "text": "Me desenvuelvo igual de bien en el backend con Python, C#/.NET, Node.js e integraciones en Kotlin, y lidero equipos como Tech Lead cuando el proyecto lo requiere.",
-      "start": 69.211,
-      "end": 79.102
+      "start": 75.475,
+      "end": 85.367
      },
      {
       "scene": 1,
       "text": "Hoy me enfoco en ingeniería de IA — LLMs, RAG, patrones agénticos, evals y fine-tuning — a través de mi propia consultora, Herrmann IT Consultoria.",
-      "start": 79.422,
-      "end": 88.652
+      "start": 85.687,
+      "end": 94.917
      },
      {
       "scene": 1,
       "text": "En 2020 fundé Projeto Dev, un proyecto social que ayuda a personas a conseguir su primer empleo en tecnología.",
-      "start": 88.972,
-      "end": 95.962
+      "start": 95.237,
+      "end": 102.227
      },
      {
       "scene": 2,
       "text": "Zup Innovation, como Desarrollador Fullstack · Especialista Frontend (May 2025 — Nov 2025).",
-      "start": 96.712,
-      "end": 103.467
+      "start": 102.977,
+      "end": 109.732
      },
      {
       "scene": 2,
       "text": "Especialista frontend en una super app bancaria usada por millones de personas — tesorería empresarial y bróker de inversiones, donde cada pantalla mueve dinero real y la seguridad, el rendimiento y la fiabilidad no se negocian.",
-      "start": 103.787,
-      "end": 117.07
+      "start": 110.052,
+      "end": 123.334
      },
      {
       "scene": 2,
       "text": "Super app bancaria usada por millones de clientes.",
-      "start": 117.39,
-      "end": 120.497
+      "start": 123.654,
+      "end": 126.762
      },
      {
       "scene": 2,
       "text": "Plataformas de tesorería empresarial y bróker de inversiones.",
-      "start": 120.817,
-      "end": 124.371
+      "start": 127.082,
+      "end": 130.635
      },
      {
       "scene": 2,
       "text": "Angular empresarial sobre un design system propietario, con Angular Material, Tailwind CSS y BEM.",
-      "start": 124.691,
-      "end": 130.635
+      "start": 130.955,
+      "end": 136.9
      },
      {
       "scene": 3,
       "text": "Deal, como Desarrollador Fullstack · Especialista Frontend (Ago 2024 — Dic 2024).",
-      "start": 131.385,
-      "end": 137.671
+      "start": 137.65,
+      "end": 143.936
      },
      {
       "scene": 3,
       "text": "Banca web para dos instituciones financieras sobre una arquitectura de Micro Frontends — fui el referente frontend que definió los estándares de código y arquitectura sobre los que se construyeron ambos productos.",
-      "start": 137.991,
-      "end": 150.122
+      "start": 144.256,
+      "end": 156.386
      },
      {
       "scene": 3,
       "text": "Plataformas de banca web para dos clientes del sector financiero.",
-      "start": 150.442,
-      "end": 154.23
+      "start": 156.706,
+      "end": 160.494
      },
      {
       "scene": 3,
       "text": "Arquitectura de Micro Frontends: dominios aislados y despliegues independientes.",
-      "start": 154.55,
-      "end": 159.321
+      "start": 160.814,
+      "end": 165.586
      },
      {
       "scene": 3,
       "text": "Referente técnico de frontend — estándares de código y arquitectura.",
-      "start": 159.641,
-      "end": 163.559
+      "start": 165.906,
+      "end": 169.824
      },
      {
       "scene": 4,
       "text": "TaqTaq, como Tech Lead (Jul 2024 — Oct 2024).",
-      "start": 164.309,
-      "end": 168.845
+      "start": 170.574,
+      "end": 175.11
      },
      {
       "scene": 4,
       "text": "Tech Lead de la nueva app multiplataforma de TaqTaq — tarjetas de presentación digitales compartidas por QR, NFC y proximidad — del concepto a App Store y Google Play, en plazo y presupuesto.",
-      "start": 169.165,
-      "end": 180.891
+      "start": 175.43,
+      "end": 187.155
      },
      {
       "scene": 4,
       "text": "Resultado: +20% — tasa de finalización de proyectos tras adoptar prácticas ágiles.",
-      "start": 181.211,
-      "end": 187.156
+      "start": 187.475,
+      "end": 193.42
      },
      {
       "scene": 4,
       "text": "Lideré una nueva app multiplataforma del concepto a producción.",
-      "start": 187.476,
-      "end": 191.266
+      "start": 193.74,
+      "end": 197.53
      },
      {
       "scene": 4,
       "text": "Responsable de la arquitectura, la planificación técnica y la priorización.",
-      "start": 191.586,
-      "end": 196.037
+      "start": 197.85,
+      "end": 202.301
      },
      {
       "scene": 4,
       "text": "Desarrollo práctico en Flutter (Dart) para iOS y Android.",
-      "start": 196.357,
-      "end": 199.677
+      "start": 202.621,
+      "end": 205.942
      },
      {
       "scene": 5,
       "text": "CI&T, como Desarrollador Fullstack (Dic 2023 — Ago 2024).",
-      "start": 200.427,
-      "end": 206.009
+      "start": 206.692,
+      "end": 212.274
      },
      {
       "scene": 5,
       "text": "Proyectos internacionales para grandes clientes financieros y corporativos — aplicaciones de crédito hipotecario en Angular, C#/.NET y Python, y liderazgo técnico en proyectos cloud que aumentaron la interacción un 30% y redujeron el tiempo de carga un 20%.",
-      "start": 206.329,
-      "end": 223.201
+      "start": 212.594,
+      "end": 229.465
      },
      {
       "scene": 5,
       "text": "Resultado: +30% — interacción de usuarios.",
-      "start": 223.521,
-      "end": 226.927
+      "start": 229.785,
+      "end": 233.191
      },
      {
       "scene": 5,
       "text": "Proyectos internacionales para grandes empresas financieras y corporativas.",
-      "start": 227.247,
-      "end": 231.675
+      "start": 233.511,
+      "end": 237.939
      },
      {
       "scene": 5,
       "text": "Aplicaciones de crédito hipotecario (Angular, C#/.NET, Python).",
-      "start": 231.995,
-      "end": 236.275
+      "start": 238.259,
+      "end": 242.54
      },
      {
       "scene": 5,
       "text": "Pipelines de CI/CD, prácticas de pruebas y calidad.",
-      "start": 236.595,
-      "end": 239.958
+      "start": 242.86,
+      "end": 246.223
      },
      {
       "scene": 6,
       "text": "Pharmalink, como Desarrollador Fullstack · Líder Frontend (Jun 2020 — Oct 2023).",
-      "start": 240.708,
-      "end": 246.482
+      "start": 246.973,
+      "end": 252.746
      },
      {
       "scene": 6,
       "text": "Responsable técnico de Pharmalink Online, el hub que conecta la industria farmacéutica brasileña con distribuidores y farmacias.",
-      "start": 246.802,
-      "end": 254.41
+      "start": 253.066,
+      "end": 260.675
      },
      {
       "scene": 6,
       "text": "Lideré su migración completa de AngularJS 1.8 a Angular 14 y reduje el tiempo de carga hasta un 50%.",
-      "start": 254.73,
-      "end": 262.872
+      "start": 260.995,
+      "end": 269.137
      },
      {
       "scene": 6,
       "text": "Resultado: −50% — tiempo de carga con estrategias de caché.",
-      "start": 263.192,
-      "end": 267.686
+      "start": 269.457,
+      "end": 273.951
      },
      {
       "scene": 6,
       "text": "Responsable técnico de Pharmalink Online, el hub comercial de la industria farmacéutica.",
-      "start": 268.006,
-      "end": 273.076
+      "start": 274.271,
+      "end": 279.341
      },
      {
       "scene": 6,
       "text": "Lideré la migración completa de AngularJS 1.8.2 → Angular 14 con la plataforma en producción.",
-      "start": 273.396,
-      "end": 280.642
+      "start": 279.661,
+      "end": 286.906
      },
      {
       "scene": 6,
       "text": "Contribución directa al motor de cálculo del Ciclo Financiero.",
-      "start": 280.962,
-      "end": 284.602
+      "start": 287.226,
+      "end": 290.867
      },
      {
       "scene": 7,
       "text": "Herrmann IT Consultoria, como Fundador · Ingeniero de Software · Especialista Frontend (Dic 2013 — Actual).",
-      "start": 285.352,
-      "end": 291.802
+      "start": 291.617,
+      "end": 298.066
      },
      {
       "scene": 7,
       "text": "Mi propia consultora, nacida de los trabajos freelance que empecé en 2013, a los 15 años.",
-      "start": 292.122,
-      "end": 297.917
+      "start": 298.386,
+      "end": 304.182
      },
      {
       "scene": 7,
       "text": "Hoy es ingeniería de IA — orquestación de agentes, RAG y evals con límites de verdad — sumada a entregas para PicPay, Grupo Madero, Lojas Lebes, Pacto, upLexis, Pernambucanas y Milvus.",
-      "start": 298.237,
-      "end": 308.875
+      "start": 304.502,
+      "end": 315.139
      },
      {
       "scene": 7,
       "text": "Orquestación de agentes de IA: workflows, jobs y llamadas a subagentes.",
-      "start": 309.195,
-      "end": 313.689
+      "start": 315.459,
+      "end": 319.954
      },
      {
       "scene": 7,
       "text": "Guardrails: controles de ejecución por organización, manejo de fallos y registro de auditoría.",
-      "start": 314.009,
-      "end": 319.548
+      "start": 320.274,
+      "end": 325.812
      },
      {
       "scene": 7,
       "text": "Pruebas automatizadas y de regresión para contratos de API, ejecuciones de agentes e integraciones.",
-      "start": 319.868,
-      "end": 325.74
+      "start": 326.132,
+      "end": 332.005
      },
      {
       "scene": 8,
       "text": "Pacto Soluções, como Ingeniero Frontend.",
-      "start": 326.49,
-      "end": 328.901
+      "start": 332.755,
+      "end": 335.165
      },
      {
       "scene": 8,
       "text": "Frontend de la plataforma fitness de Pacto — las apps para socios de dos de las mayores cadenas de gimnasios del sur de Brasil, Engenharia do Corpo y Usina do Corpo, sus hotsites, el hotsite de ventas de Pacto y el sistema de gestión ZW.",
-      "start": 329.221,
-      "end": 343.037
+      "start": 335.485,
+      "end": 349.301
      },
      {
       "scene": 8,
       "text": "Apps para socios de Engenharia do Corpo (EC PRO) y Usina do Corpo.",
-      "start": 343.357,
-      "end": 347.488
+      "start": 349.621,
+      "end": 353.753
      },
      {
       "scene": 8,
       "text": "Entrenamientos con cargas y repeticiones, evaluaciones, reserva de clases, check-in y contratos.",
-      "start": 347.808,
-      "end": 353.305
+      "start": 354.073,
+      "end": 359.569
      },
      {
       "scene": 8,
       "text": "Hotsites de las cadenas de gimnasios: planes, sedes e inscripción online.",
-      "start": 353.625,
-      "end": 357.842
+      "start": 359.889,
+      "end": 364.106
      },
      {
       "scene": 9,
       "text": "También he entregado proyectos para Lojas Lebes, Grupo Madero, PicPay, upLexis, Milvus, UDS, Facepass, Pernambucanas, Maxxidata, Inform / Ekantika, Scale, Pevepas, Relevo Lab, SoftWrap, Tríade Social, Dollar Donation Club y Cadastra Labs.",
-      "start": 358.592,
-      "end": 373.772
+      "start": 364.856,
+      "end": 380.036
      },
      {
       "scene": 10,
       "text": "12+: años creando software, desde mis 15.",
-      "start": 374.522,
-      "end": 377.522
+      "start": 380.786,
+      "end": 383.787
      },
      {
       "scene": 10,
       "text": "1M+: usuarios en la super app bancaria en la que trabajé.",
-      "start": 377.842,
-      "end": 381.76
+      "start": 384.107,
+      "end": 388.025
      },
      {
       "scene": 10,
       "text": "−50%: en tiempo de carga gracias al caché (Pharmalink).",
-      "start": 382.08,
-      "end": 386.488
+      "start": 388.345,
+      "end": 392.753
      },
      {
       "scene": 10,
       "text": "20+: empresas y productos entregados.",
-      "start": 386.808,
-      "end": 389.702
+      "start": 393.073,
+      "end": 395.967
      },
      {
       "scene": 11,
       "text": "IA & LLM: LLMs, RAG, Agentic patterns, Evals, Fine-tuning.",
-      "start": 390.452,
-      "end": 395.415
+      "start": 396.717,
+      "end": 401.68
      },
      {
       "scene": 11,
       "text": "Frontend: Angular, React, Vue.js, Next.js, Nuxt.",
-      "start": 395.735,
-      "end": 399.098
+      "start": 402.0,
+      "end": 405.363
      },
      {
       "scene": 11,
       "text": "Backend: Python, FastAPI, Django, C# / .NET, Node.js.",
-      "start": 399.418,
-      "end": 403.72
+      "start": 405.683,
+      "end": 409.984
      },
      {
       "scene": 11,
       "text": "Móvil: Flutter, Dart, Kotlin, React Native, Ionic.",
-      "start": 404.04,
-      "end": 406.87
+      "start": 410.304,
+      "end": 413.135
      },
      {
       "scene": 11,
       "text": "Datos & Infra: PostgreSQL, SQL Server, MongoDB, Redis, Docker.",
-      "start": 407.19,
-      "end": 412.196
+      "start": 413.455,
+      "end": 418.46
      },
      {
       "scene": 11,
       "text": "Calidad: Test automation, Selenium, Appium, Cucumber, SpecFlow.",
-      "start": 412.516,
-      "end": 416.284
+      "start": 418.78,
+      "end": 422.549
      },
      {
       "scene": 12,
       "text": "“¡Gabriel es un profesional esforzado, comprometido y con mucho talento!",
-      "start": 417.034,
-      "end": 421.165
+      "start": 423.299,
+      "end": 427.43
      },
      {
       "scene": 12,
       "text": "Siempre dispuesto a dialogar, recibe las críticas con apertura y siempre se esfuerza por entregar la mejor calidad posible.",
-      "start": 421.485,
-      "end": 428.624
+      "start": 427.75,
+      "end": 434.889
      },
      {
       "scene": 12,
       "text": "Tenerlo en tu equipo es tener a alguien trabajador, sincero y con muy buen humor.”",
-      "start": 428.944,
-      "end": 433.544
+      "start": 435.209,
+      "end": 439.809
      },
      {
       "scene": 12,
       "text": "— Lucas Assumpção de Oliveira.",
-      "start": 433.864,
-      "end": 435.735
+      "start": 440.129,
+      "end": 442.0
      },
      {
       "scene": 13,
       "text": "“Gabriel es un profesional muy capaz y comprometido, siempre estudiando y dispuesto a aprender, proponiendo mejoras, nuevas prácticas y tecnologías, pensando en el conjunto para mejorar los productos.”",
-      "start": 436.485,
-      "end": 447.742
+      "start": 442.75,
+      "end": 454.006
      },
      {
       "scene": 13,
       "text": "— Aaron Pierre Glienke Nunez.",
-      "start": 448.062,
-      "end": 449.889
+      "start": 454.326,
+      "end": 456.153
      },
      {
       "scene": 14,
       "text": "“¡Gabriel es un excelente programador y compañero de trabajo!",
-      "start": 450.639,
-      "end": 454.172
+      "start": 456.903,
+      "end": 460.437
      },
      {
       "scene": 14,
       "text": "Siempre dispuesto a aprender y a enseñar, preocupado por las entregas y la calidad de todo el sistema.",
-      "start": 454.492,
-      "end": 460.181
+      "start": 460.757,
+      "end": 466.445
      },
      {
       "scene": 14,
       "text": "Su conocimiento técnico en diversos frameworks JS de front-end y su facilidad para comunicarse y ayudar hacen que trabajar con él sea muy agradable y gratificante.”",
-      "start": 460.501,
-      "end": 470.477
+      "start": 466.765,
+      "end": 476.742
      },
      {
       "scene": 14,
       "text": "— Gabriel Romero de Souza.",
-      "start": 470.797,
-      "end": 472.562
+      "start": 477.062,
+      "end": 478.826
      },
      {
       "scene": 15,
       "text": "Abierto a oportunidades como Lead AI Engineer y Tech Lead — remoto, Brasil e internacional.",
-      "start": 473.312,
-      "end": 478.446
+      "start": 479.576,
+      "end": 484.71
      },
      {
       "scene": 15,
       "text": "Escríbeme a herrmannjob@gmail.com.",
-      "start": 478.766,
-      "end": 481.617
+      "start": 485.03,
+      "end": 487.882
      },
      {
       "scene": 15,
       "text": "Gracias por ver.",
-      "start": 481.937,
-      "end": 483.064
+      "start": 488.202,
+      "end": 489.328
      }
     ]
    }
@@ -2775,9 +2793,9 @@
     ]
    },
    "full": {
-    "hash": "dbehau",
+    "hash": "dqcbpi",
     "src": "/studio/zh/full.mp3",
-    "duration": 422.942,
+    "duration": 430.058,
     "scenes": [
      {
       "kind": "intro",
@@ -2787,77 +2805,77 @@
      {
       "kind": "text",
       "start": 10.108,
-      "end": 90.907
+      "end": 98.023
      },
      {
       "kind": "work",
-      "start": 90.907,
-      "end": 121.99
+      "start": 98.023,
+      "end": 129.105
      },
      {
       "kind": "work",
-      "start": 121.99,
-      "end": 146.67
+      "start": 129.105,
+      "end": 153.785
      },
      {
       "kind": "work",
-      "start": 146.67,
-      "end": 176.729
+      "start": 153.785,
+      "end": 183.845
      },
      {
       "kind": "work",
-      "start": 176.729,
-      "end": 208.711
+      "start": 183.845,
+      "end": 215.827
      },
      {
       "kind": "work",
-      "start": 208.711,
-      "end": 246.506
+      "start": 215.827,
+      "end": 253.622
      },
      {
       "kind": "work",
-      "start": 246.506,
-      "end": 282.548
+      "start": 253.622,
+      "end": 289.663
      },
      {
       "kind": "work",
-      "start": 282.548,
-      "end": 309.812
+      "start": 289.663,
+      "end": 316.928
      },
      {
       "kind": "text",
-      "start": 309.812,
-      "end": 323.8
+      "start": 316.928,
+      "end": 330.916
      },
      {
       "kind": "stats",
-      "start": 323.8,
-      "end": 337.168
+      "start": 330.916,
+      "end": 344.284
      },
      {
       "kind": "stack",
-      "start": 337.168,
-      "end": 362.016
+      "start": 344.284,
+      "end": 369.132
      },
      {
       "kind": "quote",
-      "start": 362.016,
-      "end": 379.315
+      "start": 369.132,
+      "end": 386.431
      },
      {
       "kind": "quote",
-      "start": 379.315,
-      "end": 392.304
+      "start": 386.431,
+      "end": 399.42
      },
      {
       "kind": "quote",
-      "start": 392.304,
-      "end": 411.691
+      "start": 399.42,
+      "end": 418.807
      },
      {
       "kind": "outro",
-      "start": 411.691,
-      "end": 422.342
+      "start": 418.807,
+      "end": 429.458
      }
     ],
     "sentences": [
@@ -2887,309 +2905,315 @@
      },
      {
       "scene": 1,
-      "text": "2017 年我搬到巴西南部的新汉堡，最初的线下工作在阿雷格里港和圣莱奥波尔杜：先在 INSS 做 IT 支持，随后在 Zero-Defect 和巴西 IT 咨询公司 Meta 做软件测试。",
+      "text": "2017 年我搬到巴西南部的新汉堡，2018 年起在阿雷格里港和圣莱奥波尔杜有了最初的线下工作：先在 INSS 做 IT 支持，随后在 Zero-Defect 和巴西 IT 咨询公司 Meta 做软件测试。",
       "start": 18.241,
-      "end": 30.719
+      "end": 32.081
      },
      {
       "scene": 1,
       "text": "与此同时我一直在开发，而测试教会了我怀疑自己的代码。",
-      "start": 31.039,
-      "end": 35.521
+      "start": 32.401,
+      "end": 36.883
+     },
+     {
+      "scene": 1,
+      "text": "还在 Meta 时，早在疫情之前，我就重新开始远程工作，从此再未中断。",
+      "start": 37.203,
+      "end": 42.637
      },
      {
       "scene": 1,
       "text": "我从 2014 年开始做全栈开发，2017 年开始做移动端，2020 年起涉足 Web3 与 AI。",
-      "start": 35.841,
-      "end": 43.669
+      "start": 42.957,
+      "end": 50.785
      },
      {
       "scene": 1,
       "text": "我的大部分工作集中在银行与金融、医疗与制药以及 SaaS 领域的关键业务平台——拥有数百万用户、安全要求严格、不允许宕机的产品——此外还有面向零售、餐饮和健身行业的消费级应用。",
-      "start": 43.989,
-      "end": 57.464
+      "start": 51.105,
+      "end": 64.58
      },
      {
       "scene": 1,
       "text": "我的专长是企业级规模的前端工程：Angular 架构、微前端、设计系统、性能与无障碍。",
-      "start": 57.784,
-      "end": 64.094
+      "start": 64.9,
+      "end": 71.21
      },
      {
       "scene": 1,
       "text": "我在后端同样得心应手，熟悉 Python、C#/.NET、Node.js 以及 Kotlin 集成；项目需要时，我也会以技术负责人的身份带领团队。",
-      "start": 64.414,
-      "end": 73.876
+      "start": 71.53,
+      "end": 80.991
      },
      {
       "scene": 1,
       "text": "如今我专注于 AI 工程——大语言模型、RAG、智能体模式、评测与微调——通过我自己的咨询公司 Herrmann IT Consultoria 开展工作。",
-      "start": 74.196,
-      "end": 83.495
+      "start": 81.311,
+      "end": 90.61
      },
      {
       "scene": 1,
       "text": "2020 年，我创立了 Projeto Dev，一个帮助人们获得第一份科技工作的公益项目。",
-      "start": 83.815,
-      "end": 90.157
+      "start": 90.93,
+      "end": 97.273
      },
      {
       "scene": 2,
       "text": "Zup Innovation，担任全栈开发工程师 · 前端专家（2025年5月 — 2025年11月）。",
-      "start": 90.907,
-      "end": 96.991
+      "start": 98.023,
+      "end": 104.107
      },
      {
       "scene": 2,
       "text": "在一款数百万人使用的银行超级应用中担任前端专家——负责企业资金管理与投资经纪平台。",
-      "start": 97.311,
-      "end": 104.927
+      "start": 104.427,
+      "end": 112.043
      },
      {
       "scene": 2,
       "text": "每个界面都在处理真金白银，安全、性能与可靠性没有任何妥协余地。",
-      "start": 105.247,
-      "end": 110.727
+      "start": 112.363,
+      "end": 117.843
      },
      {
       "scene": 2,
       "text": "数百万客户使用的银行超级应用；企业资金管理与投资经纪平台；基于专有设计系统的企业级 Angular，结合 Angular Material、Tailwind CSS 与 BEM。",
-      "start": 111.047,
-      "end": 121.24
+      "start": 118.163,
+      "end": 128.355
      },
      {
       "scene": 3,
       "text": "Deal，担任全栈开发工程师 · 前端专家（2024年8月 — 2024年12月）。",
-      "start": 121.99,
-      "end": 127.551
+      "start": 129.105,
+      "end": 134.667
      },
      {
       "scene": 3,
       "text": "基于微前端架构，为两家金融机构打造网上银行——我担任前端技术标杆，制定了两款产品共同遵循的代码与架构规范。",
-      "start": 127.871,
-      "end": 137.203
+      "start": 134.987,
+      "end": 144.319
      },
      {
       "scene": 3,
       "text": "为两家金融行业客户打造网上银行平台；微前端架构：领域隔离、独立部署；前端技术标杆——代码与架构规范。",
-      "start": 137.523,
-      "end": 145.92
+      "start": 144.639,
+      "end": 153.035
      },
      {
       "scene": 4,
       "text": "TaqTaq，担任技术负责人（2024年7月 — 2024年10月）。",
-      "start": 146.67,
-      "end": 151.04
+      "start": 153.785,
+      "end": 158.155
      },
      {
       "scene": 4,
       "text": "担任 TaqTaq 全新跨平台应用的技术负责人——通过二维码、NFC 和近距离分享的数字名片——从概念到登陆 App Store 与 Google Play，按时且不超预算。",
-      "start": 151.36,
-      "end": 162.044
+      "start": 158.475,
+      "end": 169.159
      },
      {
       "scene": 4,
       "text": "成果：+20%——采用敏捷实践后的项目完成率。",
-      "start": 162.364,
-      "end": 166.616
+      "start": 169.479,
+      "end": 173.732
      },
      {
       "scene": 4,
       "text": "主导新的跨平台应用从概念到上线；负责架构、技术规划与优先级排序；亲自使用 Flutter（Dart）开发 iOS 与 Android 应用。",
-      "start": 166.936,
-      "end": 175.979
+      "start": 174.052,
+      "end": 183.095
      },
      {
       "scene": 5,
       "text": "CI&T，担任全栈开发工程师（2023年12月 — 2024年8月）。",
-      "start": 176.729,
-      "end": 181.619
+      "start": 183.845,
+      "end": 188.735
      },
      {
       "scene": 5,
       "text": "为大型金融与企业客户开展国际项目——使用 Angular、C#/.NET 和 Python 构建房地产信贷应用，并在云项目中担任技术负责人，使用户参与度提升 30%、加载时间缩短 20%。",
-      "start": 181.939,
-      "end": 195.574
+      "start": 189.055,
+      "end": 202.69
      },
      {
       "scene": 5,
       "text": "成果：+30%——用户参与度。",
-      "start": 195.894,
-      "end": 198.412
+      "start": 203.01,
+      "end": 205.527
      },
      {
       "scene": 5,
       "text": "为大型金融与企业客户开展国际项目；房地产信贷应用（Angular、C#/.NET、Python）；CI/CD 流水线、测试与质量实践。",
-      "start": 198.732,
-      "end": 207.961
+      "start": 205.847,
+      "end": 215.077
      },
      {
       "scene": 6,
       "text": "Pharmalink，担任全栈开发工程师 · 前端负责人（2020年6月 — 2023年10月）。",
-      "start": 208.711,
-      "end": 214.603
+      "start": 215.827,
+      "end": 221.719
      },
      {
       "scene": 6,
       "text": "Pharmalink Online 的技术负责人——这一枢纽连接着巴西制药行业与分销商和药店。",
-      "start": 214.923,
-      "end": 220.807
+      "start": 222.039,
+      "end": 227.923
      },
      {
       "scene": 6,
       "text": "我主导了它从 AngularJS 1.8 到 Angular 14 的完整迁移，并将加载时间最多缩短 50%。",
-      "start": 221.127,
-      "end": 228.678
+      "start": 228.243,
+      "end": 235.793
      },
      {
       "scene": 6,
       "text": "成果：−50%——借助缓存策略缩短的加载时间。",
-      "start": 228.998,
-      "end": 233.734
+      "start": 236.113,
+      "end": 240.85
      },
      {
       "scene": 6,
       "text": "Pharmalink Online（制药行业商业枢纽）技术负责人；在平台持续运行的情况下主导 AngularJS 1.8.2 → Angular 14 完整迁移；直接参与财务周期计算引擎开发。",
-      "start": 234.054,
-      "end": 245.756
+      "start": 241.17,
+      "end": 252.872
      },
      {
       "scene": 7,
       "text": "Herrmann IT Consultoria，担任创始人 · 软件工程师 · 前端专家（2013年12月 — 至今）。",
-      "start": 246.506,
-      "end": 252.667
+      "start": 253.622,
+      "end": 259.783
      },
      {
       "scene": 7,
       "text": "我自己的咨询公司，源于 2013 年我 15 岁时开始的自由职业。",
-      "start": 252.987,
-      "end": 258.192
+      "start": 260.103,
+      "end": 265.307
      },
      {
       "scene": 7,
       "text": "如今专注 AI 工程——智能体编排、RAG 与评测，并配有切实的执行约束——同时为 PicPay、Grupo Madero、Lojas Lebes、Pacto、upLexis、Pernambucanas、Milvus 等客户交付项目。",
-      "start": 258.512,
-      "end": 269.773
+      "start": 265.627,
+      "end": 276.889
      },
      {
       "scene": 7,
       "text": "AI 智能体编排：工作流、任务与子智能体调用；安全护栏：按组织设定的执行控制、故障处理与审计记录；针对 API 契约、智能体运行与集成的自动化及回归测试。",
-      "start": 270.093,
-      "end": 281.798
+      "start": 277.209,
+      "end": 288.913
      },
      {
       "scene": 8,
       "text": "Pacto Soluções，担任前端工程师。",
-      "start": 282.548,
-      "end": 285.211
+      "start": 289.663,
+      "end": 292.327
      },
      {
       "scene": 8,
       "text": "负责 Pacto 健身平台的前端——巴西南部两大连锁健身房 Engenharia do Corpo 和 Usina do Corpo 的会员应用、它们的官网落地页、Pacto 自己的销售落地页以及 ZW 管理系统。",
-      "start": 285.531,
-      "end": 297.294
+      "start": 292.647,
+      "end": 304.41
      },
      {
       "scene": 8,
       "text": "Engenharia do Corpo（EC PRO）与 Usina do Corpo 会员应用；含重量与次数的训练计划、体测、课程预约、签到与合同；连锁健身房官网落地页：会员方案、门店与在线报名。",
-      "start": 297.614,
-      "end": 309.062
+      "start": 304.73,
+      "end": 316.178
      },
      {
       "scene": 9,
       "text": "我还为 Lojas Lebes、Grupo Madero、PicPay、upLexis、Milvus、UDS、Facepass、Pernambucanas、Maxxidata、Inform / Ekantika、Scale、Pevepas、Relevo Lab、SoftWrap、Tríade Social、Dollar Donation Club、Cadastra Labs 交付过项目。",
-      "start": 309.812,
-      "end": 323.05
+      "start": 316.928,
+      "end": 330.166
      },
      {
       "scene": 10,
       "text": "12+：年软件开发经验，始于 15 岁；1M+：我参与的银行超级应用的用户数；−50%：通过缓存缩短的加载时间（Pharmalink）；20+：家已交付的公司与产品。",
-      "start": 323.8,
-      "end": 336.418
+      "start": 330.916,
+      "end": 343.534
      },
      {
       "scene": 11,
       "text": "AI 与大语言模型：LLMs、RAG、Agentic patterns、Evals、Fine-tuning；前端：Angular、React、Vue.js、Next.js、Nuxt；后端：Python、FastAPI、Django、C# / .NET、Node.js；移动端：Flutter、Dart、Kotlin、React Native、Ionic；数据与基础设施：PostgreSQL、SQL Server、MongoDB、Redis、Docker；质量保障：Test automation、Selenium、Appium、Cucumber、SpecFlow。",
-      "start": 337.168,
-      "end": 361.266
+      "start": 344.284,
+      "end": 368.382
      },
      {
       "scene": 12,
       "text": "“Gabriel 是一位勤奋、投入且非常有才华的专业人士！",
-      "start": 362.016,
-      "end": 366.136
+      "start": 369.132,
+      "end": 373.251
      },
      {
       "scene": 12,
       "text": "他总是乐于沟通，能虚心接受批评，并始终努力交付最好的质量。",
-      "start": 366.456,
-      "end": 371.688
+      "start": 373.571,
+      "end": 378.804
      },
      {
       "scene": 12,
       "text": "团队里有他，就有了一位勤恳、真诚又很有幽默感的伙伴！”",
-      "start": 372.008,
-      "end": 376.336
+      "start": 379.124,
+      "end": 383.451
      },
      {
       "scene": 12,
       "text": "——Lucas Assumpção de Oliveira",
-      "start": 376.656,
-      "end": 378.565
+      "start": 383.771,
+      "end": 385.681
      },
      {
       "scene": 13,
       "text": "“Gabriel 是一位非常能干、投入的专业人士，始终在学习、乐于进步；他会提出改进建议、新的实践和技术，并从全局出发让产品变得更好。”",
-      "start": 379.315,
-      "end": 389.506
+      "start": 386.431,
+      "end": 396.621
      },
      {
       "scene": 13,
       "text": "——Aaron Pierre Glienke Nunez",
-      "start": 389.826,
-      "end": 391.554
+      "start": 396.941,
+      "end": 398.67
      },
      {
       "scene": 14,
       "text": "“Gabriel 是一位出色的程序员和同事！",
-      "start": 392.304,
-      "end": 395.124
+      "start": 399.42,
+      "end": 402.24
      },
      {
       "scene": 14,
       "text": "他总是乐于学习、乐于分享，关注交付成果以及整个系统的质量。",
-      "start": 395.444,
-      "end": 400.72
+      "start": 402.56,
+      "end": 407.835
      },
      {
       "scene": 14,
       "text": "他对多种前端 JS 框架的技术掌握，加上善于沟通、乐于助人，让和他一起工作非常愉快、很有收获！”",
-      "start": 401.04,
-      "end": 408.853
+      "start": 408.155,
+      "end": 415.969
      },
      {
       "scene": 14,
       "text": "——Gabriel Romero de Souza",
-      "start": 409.173,
-      "end": 410.941
+      "start": 416.289,
+      "end": 418.057
      },
      {
       "scene": 15,
       "text": "正在寻找首席 AI 工程师和技术负责人机会——远程，巴西及海外均可。",
-      "start": 411.691,
-      "end": 417.341
+      "start": 418.807,
+      "end": 424.457
      },
      {
       "scene": 15,
       "text": "邮箱：herrmannjob@gmail.com。",
-      "start": 417.661,
-      "end": 420.175
+      "start": 424.777,
+      "end": 427.291
      },
      {
       "scene": 15,
       "text": "感谢观看。",
-      "start": 420.495,
-      "end": 421.592
+      "start": 427.611,
+      "end": 428.708
      }
     ]
    }
@@ -3199,7 +3223,7 @@
   "pt": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 115.2,
+   "duration": 120.0,
    "voice": "/studio/pt/commercial-voice.mp3",
    "music": "/studio/pt/commercial-music.mp3",
    "narrator": "pf_dora",
@@ -3234,74 +3258,74 @@
     {
      "id": "quality",
      "bar": 12,
-     "endBar": 18,
+     "endBar": 20,
      "start": 28.8,
      "voiceStart": 29.1,
-     "voiceEnd": 42.296,
-     "end": 43.2
+     "voiceEnd": 47.462,
+     "end": 48.0
     },
     {
      "id": "scale",
-     "bar": 18,
-     "endBar": 23,
-     "start": 43.2,
-     "voiceStart": 43.5,
-     "voiceEnd": 52.464,
-     "end": 55.2
+     "bar": 20,
+     "endBar": 25,
+     "start": 48.0,
+     "voiceStart": 48.3,
+     "voiceEnd": 57.264,
+     "end": 60.0
     },
     {
      "id": "apps",
-     "bar": 23,
-     "endBar": 26,
-     "start": 55.2,
-     "voiceStart": 55.5,
-     "voiceEnd": 61.039,
-     "end": 62.4
+     "bar": 25,
+     "endBar": 28,
+     "start": 60.0,
+     "voiceStart": 60.3,
+     "voiceEnd": 65.839,
+     "end": 67.2
     },
     {
      "id": "range",
-     "bar": 26,
-     "endBar": 29,
-     "start": 62.4,
-     "voiceStart": 62.7,
-     "voiceEnd": 67.33,
-     "end": 69.6
+     "bar": 28,
+     "endBar": 31,
+     "start": 67.2,
+     "voiceStart": 67.5,
+     "voiceEnd": 72.13,
+     "end": 74.4
     },
     {
      "id": "ai",
-     "bar": 29,
-     "endBar": 35,
-     "start": 69.6,
-     "voiceStart": 69.9,
-     "voiceEnd": 81.167,
-     "end": 84.0
+     "bar": 31,
+     "endBar": 37,
+     "start": 74.4,
+     "voiceStart": 74.7,
+     "voiceEnd": 85.967,
+     "end": 88.8
     },
     {
      "id": "people",
-     "bar": 35,
-     "endBar": 38,
-     "start": 84.0,
-     "voiceStart": 84.3,
-     "voiceEnd": 89.487,
-     "end": 93.6
+     "bar": 37,
+     "endBar": 40,
+     "start": 88.8,
+     "voiceStart": 89.1,
+     "voiceEnd": 94.287,
+     "end": 98.4
     },
     {
      "id": "reveal",
-     "bar": 39,
-     "endBar": 42,
-     "start": 93.6,
-     "voiceStart": 94.5,
-     "voiceEnd": 100.19,
-     "end": 100.8
+     "bar": 41,
+     "endBar": 44,
+     "start": 98.4,
+     "voiceStart": 99.3,
+     "voiceEnd": 104.99,
+     "end": 105.6
     },
     {
      "id": "cta",
-     "bar": 42,
-     "endBar": 47,
-     "start": 100.8,
-     "voiceStart": 101.1,
-     "voiceEnd": 105.821,
-     "end": 112.8
+     "bar": 44,
+     "endBar": 49,
+     "start": 105.6,
+     "voiceStart": 105.9,
+     "voiceEnd": 110.621,
+     "end": 117.6
     }
    ],
    "sentences": [
@@ -3354,82 +3378,88 @@
      "end": 42.296
     },
     {
+     "beat": 3,
+     "text": "Antes mesmo da pandemia, já estava de volta ao trabalho remoto — e nunca mais parou.",
+     "start": 42.576,
+     "end": 47.462
+    },
+    {
      "beat": 4,
      "text": "Um super app bancário usado por milhões.",
-     "start": 43.5,
-     "end": 46.053
+     "start": 48.3,
+     "end": 50.853
     },
     {
      "beat": 4,
      "text": "Um marketplace farmacêutico reconstruído — com o tempo de carregamento até 50% menor.",
-     "start": 46.333,
-     "end": 52.464
+     "start": 51.133,
+     "end": 57.264
     },
     {
      "beat": 5,
      "text": "Apps que as pessoas abrem todos os dias — de restaurantes, redes de varejo e academias.",
-     "start": 55.5,
-     "end": 61.039
+     "start": 60.3,
+     "end": 65.839
     },
     {
      "beat": 6,
      "text": "Angular em escala enterprise, micro frontends, Python, .NET, Node e Flutter.",
-     "start": 62.7,
-     "end": 67.33
+     "start": 67.5,
+     "end": 72.13
     },
     {
      "beat": 7,
      "text": "E, desde 2020, inteligência artificial: LLMs, RAG e agentes.",
-     "start": 69.9,
-     "end": 75.076
+     "start": 74.7,
+     "end": 79.876
     },
     {
      "beat": 7,
      "text": "Com limites de execução, testes e auditoria.",
-     "start": 75.356,
-     "end": 78.184
+     "start": 80.156,
+     "end": 82.984
     },
     {
      "beat": 7,
      "text": "Porque quem veio do QA não confia: verifica.",
-     "start": 78.464,
-     "end": 81.167
+     "start": 83.264,
+     "end": 85.967
     },
     {
      "beat": 8,
      "text": "Os colegas o descrevem como comprometido, criativo — e sempre disposto a ensinar.",
-     "start": 84.3,
-     "end": 89.487
+     "start": 89.1,
+     "end": 94.287
     },
     {
      "beat": 9,
      "text": "Este é o Herrmann.",
-     "start": 94.5,
-     "end": 95.694
+     "start": 99.3,
+     "end": 100.494
     },
     {
      "beat": 9,
      "text": "Gabriel Herrmann Grecchi.",
-     "start": 96.244,
-     "end": 97.814
+     "start": 101.044,
+     "end": 102.614
     },
     {
      "beat": 9,
      "text": "Lead AI Engineer.",
-     "start": 98.364,
-     "end": 99.64
+     "start": 103.164,
+     "end": 104.44
     },
     {
      "beat": 10,
      "text": "Seu próximo produto merece o mesmo cuidado.",
-     "start": 101.1,
-     "end": 103.945
+     "start": 105.9,
+     "end": 108.745
     },
     {
      "beat": 10,
      "text": "Vamos construir juntos.",
-     "start": 104.225,
-     "end": 105.821
+     "start": 109.025,
+     "end": 110.621
     }
    ],
    "video": "/studio/pt/commercial.mp4",
@@ -3438,7 +3468,7 @@
   "en": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 112.8,
+   "duration": 117.6,
    "voice": "/studio/en/commercial-voice.mp3",
    "music": "/studio/en/commercial-music.mp3",
    "narrator": "af_heart",
@@ -3473,74 +3503,74 @@
     {
      "id": "quality",
      "bar": 12,
-     "endBar": 19,
+     "endBar": 21,
      "start": 28.8,
      "voiceStart": 29.1,
-     "voiceEnd": 44.575,
-     "end": 45.6
+     "voiceEnd": 48.765,
+     "end": 50.4
     },
     {
      "id": "scale",
-     "bar": 19,
-     "endBar": 23,
-     "start": 45.6,
-     "voiceStart": 45.9,
-     "voiceEnd": 53.027,
-     "end": 55.2
+     "bar": 21,
+     "endBar": 25,
+     "start": 50.4,
+     "voiceStart": 50.7,
+     "voiceEnd": 57.827,
+     "end": 60.0
     },
     {
      "id": "apps",
-     "bar": 23,
-     "endBar": 26,
-     "start": 55.2,
-     "voiceStart": 55.5,
-     "voiceEnd": 59.941,
-     "end": 62.4
+     "bar": 25,
+     "endBar": 28,
+     "start": 60.0,
+     "voiceStart": 60.3,
+     "voiceEnd": 64.741,
+     "end": 67.2
     },
     {
      "id": "range",
-     "bar": 26,
-     "endBar": 29,
-     "start": 62.4,
-     "voiceStart": 62.7,
-     "voiceEnd": 68.119,
-     "end": 69.6
+     "bar": 28,
+     "endBar": 31,
+     "start": 67.2,
+     "voiceStart": 67.5,
+     "voiceEnd": 72.919,
+     "end": 74.4
     },
     {
      "id": "ai",
-     "bar": 29,
-     "endBar": 35,
-     "start": 69.6,
-     "voiceStart": 69.9,
-     "voiceEnd": 82.749,
-     "end": 84.0
+     "bar": 31,
+     "endBar": 37,
+     "start": 74.4,
+     "voiceStart": 74.7,
+     "voiceEnd": 87.549,
+     "end": 88.8
     },
     {
      "id": "people",
-     "bar": 35,
-     "endBar": 38,
-     "start": 84.0,
-     "voiceStart": 84.3,
-     "voiceEnd": 88.652,
-     "end": 93.6
+     "bar": 37,
+     "endBar": 40,
+     "start": 88.8,
+     "voiceStart": 89.1,
+     "voiceEnd": 93.452,
+     "end": 98.4
     },
     {
      "id": "reveal",
-     "bar": 39,
-     "endBar": 42,
-     "start": 93.6,
-     "voiceStart": 94.5,
-     "voiceEnd": 99.88,
-     "end": 100.8
+     "bar": 41,
+     "endBar": 44,
+     "start": 98.4,
+     "voiceStart": 99.3,
+     "voiceEnd": 104.68,
+     "end": 105.6
     },
     {
      "id": "cta",
-     "bar": 42,
-     "endBar": 46,
-     "start": 100.8,
-     "voiceStart": 101.1,
-     "voiceEnd": 104.939,
-     "end": 110.4
+     "bar": 44,
+     "endBar": 48,
+     "start": 105.6,
+     "voiceStart": 105.9,
+     "voiceEnd": 109.739,
+     "end": 115.2
     }
    ],
    "sentences": [
@@ -3593,82 +3623,88 @@
      "end": 44.575
     },
     {
+     "beat": 3,
+     "text": "Before the pandemic, he was already back to working remotely — for good.",
+     "start": 44.855,
+     "end": 48.765
+    },
+    {
      "beat": 4,
      "text": "A banking super app used by millions.",
-     "start": 45.9,
-     "end": 48.118
+     "start": 50.7,
+     "end": 52.918
     },
     {
      "beat": 4,
      "text": "A pharma marketplace, rebuilt — with load times cut by up to 50%.",
-     "start": 48.398,
-     "end": 53.027
+     "start": 53.198,
+     "end": 57.827
     },
     {
      "beat": 5,
      "text": "Apps people open every day — for restaurants, retail chains and gyms.",
-     "start": 55.5,
-     "end": 59.941
+     "start": 60.3,
+     "end": 64.741
     },
     {
      "beat": 6,
      "text": "Angular at enterprise scale, micro frontends, Python, .NET, Node and Flutter.",
-     "start": 62.7,
-     "end": 68.119
+     "start": 67.5,
+     "end": 72.919
     },
     {
      "beat": 7,
      "text": "And since 2020, artificial intelligence: LLMs, RAG and agents.",
-     "start": 69.9,
-     "end": 75.611
+     "start": 74.7,
+     "end": 80.411
     },
     {
      "beat": 7,
      "text": "With execution limits, tests and audit trails.",
-     "start": 75.891,
-     "end": 78.656
+     "start": 80.691,
+     "end": 83.456
     },
     {
      "beat": 7,
      "text": "Because someone who came from QA doesn't trust: he verifies.",
-     "start": 78.936,
-     "end": 82.749
+     "start": 83.736,
+     "end": 87.549
     },
     {
      "beat": 8,
      "text": "Colleagues describe him as committed, creative — and always ready to teach.",
-     "start": 84.3,
-     "end": 88.652
+     "start": 89.1,
+     "end": 93.452
     },
     {
      "beat": 9,
      "text": "This is Herrmann.",
-     "start": 94.5,
-     "end": 95.45
+     "start": 99.3,
+     "end": 100.25
     },
     {
      "beat": 9,
      "text": "Gabriel Herrmann Grecchi.",
-     "start": 96.0,
-     "end": 97.438
+     "start": 100.8,
+     "end": 102.238
     },
     {
      "beat": 9,
      "text": "Lead AI Engineer.",
-     "start": 97.988,
-     "end": 99.33
+     "start": 102.788,
+     "end": 104.13
     },
     {
      "beat": 10,
      "text": "Your next product deserves the same care.",
-     "start": 101.1,
-     "end": 103.383
+     "start": 105.9,
+     "end": 108.183
     },
     {
      "beat": 10,
      "text": "Let's build it together.",
-     "start": 103.663,
-     "end": 104.939
+     "start": 108.463,
+     "end": 109.739
     }
    ],
    "video": "/studio/en/commercial.mp4",
@@ -3677,7 +3713,7 @@
   "es": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 115.2,
+   "duration": 120.0,
    "voice": "/studio/es/commercial-voice.mp3",
    "music": "/studio/es/commercial-music.mp3",
    "narrator": "ef_dora",
@@ -3712,74 +3748,74 @@
     {
      "id": "quality",
      "bar": 12,
-     "endBar": 19,
+     "endBar": 21,
      "start": 28.8,
      "voiceStart": 29.1,
-     "voiceEnd": 43.952,
-     "end": 45.6
+     "voiceEnd": 48.449,
+     "end": 50.4
     },
     {
      "id": "scale",
-     "bar": 19,
-     "endBar": 23,
-     "start": 45.6,
-     "voiceStart": 45.9,
-     "voiceEnd": 54.656,
-     "end": 55.2
+     "bar": 21,
+     "endBar": 25,
+     "start": 50.4,
+     "voiceStart": 50.7,
+     "voiceEnd": 59.456,
+     "end": 60.0
     },
     {
      "id": "apps",
-     "bar": 23,
-     "endBar": 26,
-     "start": 55.2,
-     "voiceStart": 55.5,
-     "voiceEnd": 60.527,
-     "end": 62.4
+     "bar": 25,
+     "endBar": 28,
+     "start": 60.0,
+     "voiceStart": 60.3,
+     "voiceEnd": 65.327,
+     "end": 67.2
     },
     {
      "id": "range",
-     "bar": 26,
-     "endBar": 29,
-     "start": 62.4,
-     "voiceStart": 62.7,
-     "voiceEnd": 67.386,
-     "end": 69.6
+     "bar": 28,
+     "endBar": 31,
+     "start": 67.2,
+     "voiceStart": 67.5,
+     "voiceEnd": 72.186,
+     "end": 74.4
     },
     {
      "id": "ai",
-     "bar": 29,
-     "endBar": 35,
-     "start": 69.6,
-     "voiceStart": 69.9,
-     "voiceEnd": 81.124,
-     "end": 84.0
+     "bar": 31,
+     "endBar": 37,
+     "start": 74.4,
+     "voiceStart": 74.7,
+     "voiceEnd": 85.924,
+     "end": 88.8
     },
     {
      "id": "people",
-     "bar": 35,
-     "endBar": 38,
-     "start": 84.0,
-     "voiceStart": 84.3,
-     "voiceEnd": 89.349,
-     "end": 93.6
+     "bar": 37,
+     "endBar": 40,
+     "start": 88.8,
+     "voiceStart": 89.1,
+     "voiceEnd": 94.149,
+     "end": 98.4
     },
     {
      "id": "reveal",
-     "bar": 39,
-     "endBar": 42,
-     "start": 93.6,
-     "voiceStart": 94.5,
-     "voiceEnd": 99.92,
-     "end": 100.8
+     "bar": 41,
+     "endBar": 44,
+     "start": 98.4,
+     "voiceStart": 99.3,
+     "voiceEnd": 104.72,
+     "end": 105.6
     },
     {
      "id": "cta",
-     "bar": 42,
-     "endBar": 47,
-     "start": 100.8,
-     "voiceStart": 101.1,
-     "voiceEnd": 105.644,
-     "end": 112.8
+     "bar": 44,
+     "endBar": 49,
+     "start": 105.6,
+     "voiceStart": 105.9,
+     "voiceEnd": 110.444,
+     "end": 117.6
     }
    ],
    "sentences": [
@@ -3832,82 +3868,88 @@
      "end": 43.952
     },
     {
+     "beat": 3,
+     "text": "Antes de la pandemia, ya había vuelto al trabajo remoto — y nunca más paró.",
+     "start": 44.232,
+     "end": 48.449
+    },
+    {
      "beat": 4,
      "text": "Una super app bancaria usada por millones.",
-     "start": 45.9,
-     "end": 48.559
+     "start": 50.7,
+     "end": 53.359
     },
     {
      "beat": 4,
      "text": "Un marketplace farmacéutico reconstruido — con el tiempo de carga hasta un 50% menor.",
-     "start": 48.839,
-     "end": 54.656
+     "start": 53.639,
+     "end": 59.456
     },
     {
      "beat": 5,
      "text": "Apps que la gente abre todos los días — de restaurantes, cadenas de retail y gimnasios.",
-     "start": 55.5,
-     "end": 60.527
+     "start": 60.3,
+     "end": 65.327
     },
     {
      "beat": 6,
      "text": "Angular a escala empresarial, micro frontends, Python, .NET, Node y Flutter.",
-     "start": 62.7,
-     "end": 67.386
+     "start": 67.5,
+     "end": 72.186
     },
     {
      "beat": 7,
      "text": "Y, desde 2020, inteligencia artificial: LLMs, RAG y agentes.",
-     "start": 69.9,
-     "end": 74.97
+     "start": 74.7,
+     "end": 79.77
     },
     {
      "beat": 7,
      "text": "Con límites de ejecución, pruebas y auditoría.",
-     "start": 75.25,
-     "end": 78.058
+     "start": 80.05,
+     "end": 82.858
     },
     {
      "beat": 7,
      "text": "Porque quien viene de QA no confía: verifica.",
-     "start": 78.338,
-     "end": 81.124
+     "start": 83.138,
+     "end": 85.924
     },
     {
      "beat": 8,
      "text": "Sus colegas lo describen como comprometido, creativo — y siempre dispuesto a enseñar.",
-     "start": 84.3,
-     "end": 89.349
+     "start": 89.1,
+     "end": 94.149
     },
     {
      "beat": 9,
      "text": "Este es Herrmann.",
-     "start": 94.5,
-     "end": 95.563
+     "start": 99.3,
+     "end": 100.363
     },
     {
      "beat": 9,
      "text": "Gabriel Herrmann Grecchi.",
-     "start": 96.113,
-     "end": 97.608
+     "start": 100.913,
+     "end": 102.408
     },
     {
      "beat": 9,
      "text": "Lead AI Engineer.",
-     "start": 98.158,
-     "end": 99.37
+     "start": 102.958,
+     "end": 104.17
     },
     {
      "beat": 10,
      "text": "Tu próximo producto merece el mismo cuidado.",
-     "start": 101.1,
-     "end": 103.908
+     "start": 105.9,
+     "end": 108.708
     },
     {
      "beat": 10,
      "text": "Construyámoslo juntos.",
-     "start": 104.188,
-     "end": 105.644
+     "start": 108.988,
+     "end": 110.444
     }
    ],
    "video": "/studio/es/commercial.mp4",
@@ -3916,7 +3958,7 @@
   "zh": {
    "bpm": 100,
    "bar": 2.4,
-   "duration": 110.4,
+   "duration": 115.2,
    "voice": "/studio/zh/commercial-voice.mp3",
    "music": "/studio/zh/commercial-music.mp3",
    "narrator": "zf_xiaoxiao",
@@ -3951,74 +3993,74 @@
     {
      "id": "quality",
      "bar": 11,
-     "endBar": 17,
+     "endBar": 19,
      "start": 26.4,
      "voiceStart": 26.7,
-     "voiceEnd": 40.227,
-     "end": 40.8
+     "voiceEnd": 44.622,
+     "end": 45.6
     },
     {
      "id": "scale",
-     "bar": 17,
-     "endBar": 21,
-     "start": 40.8,
-     "voiceStart": 41.1,
-     "voiceEnd": 49.105,
-     "end": 50.4
+     "bar": 19,
+     "endBar": 23,
+     "start": 45.6,
+     "voiceStart": 45.9,
+     "voiceEnd": 53.905,
+     "end": 55.2
     },
     {
      "id": "apps",
-     "bar": 21,
-     "endBar": 24,
-     "start": 50.4,
-     "voiceStart": 50.7,
-     "voiceEnd": 55.154,
-     "end": 57.6
-    },
-    {
-     "id": "range",
-     "bar": 24,
+     "bar": 23,
      "endBar": 26,
-     "start": 57.6,
-     "voiceStart": 57.9,
-     "voiceEnd": 61.789,
+     "start": 55.2,
+     "voiceStart": 55.5,
+     "voiceEnd": 59.954,
      "end": 62.4
     },
     {
-     "id": "ai",
+     "id": "range",
      "bar": 26,
-     "endBar": 32,
+     "endBar": 28,
      "start": 62.4,
      "voiceStart": 62.7,
-     "voiceEnd": 73.909,
-     "end": 76.8
+     "voiceEnd": 66.589,
+     "end": 67.2
+    },
+    {
+     "id": "ai",
+     "bar": 28,
+     "endBar": 34,
+     "start": 67.2,
+     "voiceStart": 67.5,
+     "voiceEnd": 78.709,
+     "end": 81.6
     },
     {
      "id": "people",
-     "bar": 32,
-     "endBar": 35,
-     "start": 76.8,
-     "voiceStart": 77.1,
-     "voiceEnd": 81.101,
-     "end": 86.4
+     "bar": 34,
+     "endBar": 37,
+     "start": 81.6,
+     "voiceStart": 81.9,
+     "voiceEnd": 85.901,
+     "end": 91.2
     },
     {
      "id": "reveal",
-     "bar": 36,
-     "endBar": 40,
-     "start": 86.4,
-     "voiceStart": 87.3,
-     "voiceEnd": 93.165,
-     "end": 96.0
+     "bar": 38,
+     "endBar": 42,
+     "start": 91.2,
+     "voiceStart": 92.1,
+     "voiceEnd": 97.965,
+     "end": 100.8
     },
     {
      "id": "cta",
-     "bar": 40,
-     "endBar": 45,
-     "start": 96.0,
-     "voiceStart": 96.3,
-     "voiceEnd": 100.663,
-     "end": 108.0
+     "bar": 42,
+     "endBar": 47,
+     "start": 100.8,
+     "voiceStart": 101.1,
+     "voiceEnd": 105.463,
+     "end": 112.8
     }
    ],
    "sentences": [
@@ -4071,82 +4113,88 @@
      "end": 40.227
     },
     {
+     "beat": 3,
+     "text": "早在疫情之前，他就回到了远程工作，直到今天。",
+     "start": 40.507,
+     "end": 44.622
+    },
+    {
      "beat": 4,
      "text": "一款数百万人使用的银行超级应用。",
-     "start": 41.1,
-     "end": 44.023
+     "start": 45.9,
+     "end": 48.823
     },
     {
      "beat": 4,
      "text": "一个重建的医药交易平台——加载时间最多缩短50%。",
-     "start": 44.303,
-     "end": 49.105
+     "start": 49.103,
+     "end": 53.905
     },
     {
      "beat": 5,
      "text": "人们每天都在打开的应用——餐厅、零售连锁和健身房。",
-     "start": 50.7,
-     "end": 55.154
+     "start": 55.5,
+     "end": 59.954
     },
     {
      "beat": 6,
      "text": "企业级 Angular，微前端，Python、.NET、Node 和 Flutter。",
-     "start": 57.9,
-     "end": 61.789
+     "start": 62.7,
+     "end": 66.589
     },
     {
      "beat": 7,
      "text": "自2020年起，还有人工智能：大语言模型、RAG 和智能体。",
-     "start": 62.7,
-     "end": 67.495
+     "start": 67.5,
+     "end": 72.295
     },
     {
      "beat": 7,
      "text": "配有执行限制、测试和审计。",
-     "start": 67.775,
-     "end": 70.176
+     "start": 72.575,
+     "end": 74.976
     },
     {
      "beat": 7,
      "text": "因为做过测试的人，从不轻信，只会验证。",
-     "start": 70.456,
-     "end": 73.909
+     "start": 75.256,
+     "end": 78.709
     },
     {
      "beat": 8,
      "text": "同事们说他投入、有创造力，而且总是乐于分享。",
-     "start": 77.1,
-     "end": 81.101
+     "start": 81.9,
+     "end": 85.901
     },
     {
      "beat": 9,
      "text": "他就是 Herrmann。",
-     "start": 87.3,
-     "end": 88.467
+     "start": 92.1,
+     "end": 93.267
     },
     {
      "beat": 9,
      "text": "Gabriel Herrmann Grecchi。",
-     "start": 89.017,
-     "end": 90.45
+     "start": 93.817,
+     "end": 95.25
     },
     {
      "beat": 9,
      "text": "首席 AI 工程师。",
-     "start": 91.0,
-     "end": 92.615
+     "start": 95.8,
+     "end": 97.415
     },
     {
      "beat": 10,
      "text": "你的下一个产品，值得同样的用心。",
-     "start": 96.3,
-     "end": 98.945
+     "start": 101.1,
+     "end": 103.745
     },
     {
      "beat": 10,
      "text": "让我们一起打造。",
-     "start": 99.225,
-     "end": 100.663
+     "start": 104.025,
+     "end": 105.463
     }
    ],
    "video": "/studio/zh/commercial.mp4",

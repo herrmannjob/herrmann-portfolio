@@ -56,7 +56,7 @@ async function main() {
       audioBitrate: "192k",
       pixelFormat: "yuv420p",
       outputLocation: out,
-      concurrency: Math.max(2, Math.floor(os.cpus().length / 2)),
+      concurrency: Number(process.env.REMOTION_CONCURRENCY) || Math.max(2, Math.floor(os.cpus().length / 2)),
       timeoutInMilliseconds: 180_000,
       onProgress: ({ progress }) => process.stdout.write(`\r${locale}: ${(progress * 100).toFixed(0).padStart(3)}%`),
     });

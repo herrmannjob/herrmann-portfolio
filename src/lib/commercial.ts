@@ -23,6 +23,8 @@ type Copy = {
   /** First on-site jobs, in order */
   jobs: Array<{ name: string; role: string; place: string }>;
   parallel: string;
+  /** Remote since before the pandemic */
+  remote: string;
   merged: string;
   appsTitle: string;
   rangeTitle: string;
@@ -39,7 +41,7 @@ const COPY: Record<Locale, Copy> = {
       hook: "Behind every product people trust, there's someone who refuses to settle for good enough.",
       origin: "São Paulo, 2013. At fifteen, a kid starts taking his first freelance jobs. On his own, straight from home.",
       move: "In 2017, he trades the biggest city in Brazil for Novo Hamburgo, in the far south.",
-      quality: "In Porto Alegre, his first on-site job: an internship at INSS, Brazil's social security agency. Then, software quality: Zero-Defect, and Meta, at the Tecnosinos tech park. And in parallel, he never stopped coding.",
+      quality: "In Porto Alegre, his first on-site job: an internship at INSS, Brazil's social security agency. Then, software quality: Zero-Defect, and Meta, at the Tecnosinos tech park. And in parallel, he never stopped coding. Before the pandemic, he was already back to working remotely — for good.",
       scale: "A banking super app used by millions. A pharma marketplace, rebuilt — with load times cut by up to 50%.",
       apps: "Apps people open every day — for restaurants, retail chains and gyms.",
       range: "Angular at enterprise scale, micro frontends, Python, .NET, Node and Flutter.",
@@ -52,11 +54,12 @@ const COPY: Record<Locale, Copy> = {
     age: "15 years old",
     distance: "in a straight line",
     jobs: [
-      { name: "INSS", role: "IT Support Intern", place: "Porto Alegre" },
-      { name: "Zero-Defect", role: "Software Tester", place: "Porto Alegre" },
-      { name: "Meta · Tecnosinos", role: "Test Analyst", place: "São Leopoldo" },
+      { name: "INSS", role: "IT Support Intern", place: "2018 · Porto Alegre" },
+      { name: "Zero-Defect", role: "Software Tester", place: "2018–2019 · Porto Alegre" },
+      { name: "Meta · Tecnosinos", role: "Test Analyst", place: "2019–2020 · São Leopoldo" },
     ],
     parallel: "freelance · software · AI",
+    remote: "Remote since before the pandemic",
     merged: "QA + development",
     appsTitle: "Apps people use every day",
     rangeTitle: "Full stack. Full range.",
@@ -70,7 +73,7 @@ const COPY: Record<Locale, Copy> = {
       hook: "Por trás de todo produto em que as pessoas confiam, existe alguém que não aceita o bom o suficiente.",
       origin: "São Paulo, 2013. Aos quinze anos, um garoto começa a pegar seus primeiros trabalhos como freelancer. Por conta própria, direto de casa.",
       move: "Em 2017, ele troca a maior cidade do Brasil por Novo Hamburgo, no Rio Grande do Sul.",
-      quality: "Em Porto Alegre, a primeira oportunidade presencial: estagiário no INSS. Depois, a qualidade de software: Zero-Defect, e Meta, dentro do Tecnosinos. E, em paralelo, ele nunca parou de programar.",
+      quality: "Em Porto Alegre, a primeira oportunidade presencial: estagiário no INSS. Depois, a qualidade de software: Zero-Defect, e Meta, dentro do Tecnosinos. E, em paralelo, ele nunca parou de programar. Antes mesmo da pandemia, já estava de volta ao trabalho remoto — e nunca mais parou.",
       scale: "Um super app bancário usado por milhões. Um marketplace farmacêutico reconstruído — com o tempo de carregamento até 50% menor.",
       apps: "Apps que as pessoas abrem todos os dias — de restaurantes, redes de varejo e academias.",
       range: "Angular em escala enterprise, micro frontends, Python, .NET, Node e Flutter.",
@@ -83,11 +86,12 @@ const COPY: Record<Locale, Copy> = {
     age: "15 anos",
     distance: "em linha reta",
     jobs: [
-      { name: "INSS", role: "Estagiário de Informática", place: "Porto Alegre" },
-      { name: "Zero-Defect", role: "Testador de Software", place: "Porto Alegre" },
-      { name: "Meta · Tecnosinos", role: "Analista de Testes", place: "São Leopoldo" },
+      { name: "INSS", role: "Estagiário de Informática", place: "2018 · Porto Alegre" },
+      { name: "Zero-Defect", role: "Testador de Software", place: "2018–2019 · Porto Alegre" },
+      { name: "Meta · Tecnosinos", role: "Analista de Testes", place: "2019–2020 · São Leopoldo" },
     ],
     parallel: "freelance · software · IA",
+    remote: "Remoto desde antes da pandemia",
     merged: "QA + desenvolvimento",
     appsTitle: "Apps do dia a dia",
     rangeTitle: "Stack completa. Visão completa.",
@@ -101,7 +105,7 @@ const COPY: Record<Locale, Copy> = {
       hook: "Detrás de cada producto en el que la gente confía, hay alguien que no se conforma con lo suficientemente bueno.",
       origin: "São Paulo, 2013. A los quince años, un chico empieza a tomar sus primeros trabajos como freelance. Por su cuenta, desde casa.",
       move: "En 2017, cambia la ciudad más grande de Brasil por Novo Hamburgo, en el extremo sur.",
-      quality: "En Porto Alegre, su primer trabajo presencial: una pasantía en el INSS, la seguridad social brasileña. Después, la calidad de software: Zero-Defect, y Meta, dentro del parque Tecnosinos. Y, en paralelo, nunca dejó de programar.",
+      quality: "En Porto Alegre, su primer trabajo presencial: una pasantía en el INSS, la seguridad social brasileña. Después, la calidad de software: Zero-Defect, y Meta, dentro del parque Tecnosinos. Y, en paralelo, nunca dejó de programar. Antes de la pandemia, ya había vuelto al trabajo remoto — y nunca más paró.",
       scale: "Una super app bancaria usada por millones. Un marketplace farmacéutico reconstruido — con el tiempo de carga hasta un 50% menor.",
       apps: "Apps que la gente abre todos los días — de restaurantes, cadenas de retail y gimnasios.",
       range: "Angular a escala empresarial, micro frontends, Python, .NET, Node y Flutter.",
@@ -114,11 +118,12 @@ const COPY: Record<Locale, Copy> = {
     age: "15 años",
     distance: "en línea recta",
     jobs: [
-      { name: "INSS", role: "Pasante de Informática", place: "Porto Alegre" },
-      { name: "Zero-Defect", role: "Tester de Software", place: "Porto Alegre" },
-      { name: "Meta · Tecnosinos", role: "Analista de Pruebas", place: "São Leopoldo" },
+      { name: "INSS", role: "Pasante de Informática", place: "2018 · Porto Alegre" },
+      { name: "Zero-Defect", role: "Tester de Software", place: "2018–2019 · Porto Alegre" },
+      { name: "Meta · Tecnosinos", role: "Analista de Pruebas", place: "2019–2020 · São Leopoldo" },
     ],
     parallel: "freelance · software · IA",
+    remote: "Remoto desde antes de la pandemia",
     merged: "QA + desarrollo",
     appsTitle: "Apps de todos los días",
     rangeTitle: "Stack completo. Visión completa.",
@@ -132,7 +137,7 @@ const COPY: Record<Locale, Copy> = {
       hook: "每一个值得信赖的产品背后，都有一个不满足于“还不错”的人。",
       origin: "2013年，圣保罗。一个十五岁的少年，开始接下人生第一批自由职业项目。独自一人，就在家里。",
       move: "2017年，他离开巴西最大的城市，搬到了南方的新汉堡。",
-      quality: "在阿雷格里港，他得到第一份线下工作：在巴西社会保障局实习。随后是软件质量：先在 Zero-Defect，再到科技园里的 Meta 公司。与此同时，他从未停止写代码。",
+      quality: "在阿雷格里港，他得到第一份线下工作：在巴西社会保障局实习。随后是软件质量：先在 Zero-Defect，再到科技园里的 Meta 公司。与此同时，他从未停止写代码。早在疫情之前，他就回到了远程工作，直到今天。",
       scale: "一款数百万人使用的银行超级应用。一个重建的医药交易平台——加载时间最多缩短50%。",
       apps: "人们每天都在打开的应用——餐厅、零售连锁和健身房。",
       range: "企业级 Angular，微前端，Python、.NET、Node 和 Flutter。",
@@ -145,11 +150,12 @@ const COPY: Record<Locale, Copy> = {
     age: "15 岁",
     distance: "直线距离",
     jobs: [
-      { name: "INSS", role: "IT 支持实习生", place: "阿雷格里港" },
-      { name: "Zero-Defect", role: "软件测试员", place: "阿雷格里港" },
-      { name: "Meta · Tecnosinos", role: "测试分析师", place: "圣莱奥波尔杜" },
+      { name: "INSS", role: "IT 支持实习生", place: "2018 · 阿雷格里港" },
+      { name: "Zero-Defect", role: "软件测试员", place: "2018–2019 · 阿雷格里港" },
+      { name: "Meta · Tecnosinos", role: "测试分析师", place: "2019–2020 · 圣莱奥波尔杜" },
     ],
     parallel: "自由职业 · 软件 · AI",
+    remote: "早在疫情之前就已远程",
     merged: "测试 + 开发",
     appsTitle: "每天都在用的应用",
     rangeTitle: "全栈，全面。",

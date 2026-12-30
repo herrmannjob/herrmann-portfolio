@@ -714,7 +714,7 @@ const works: Work[] = [
     summary:
       "Test automation for web, mobile and APIs at Meta, a Brazilian IT consultancy in the Tecnosinos tech park (no relation to Facebook's parent company) — and the workshops that taught its teams to do the same.",
     description:
-      "Meta is a Brazilian IT consultancy; I worked inside Tecnosinos, the technology park in São Leopoldo.\n\nI analyzed, tested and tracked bugs on web and mobile products, exploratory and automated, and mapped test scenarios in TFS alongside the agile teams' planning. The projects included Rede Globo, 4all, Auttar, Volvo and Tigre.\n\nThe other half of the job was teaching. I ran workshops on web, mobile and API test automation and traveled between Meta's offices to train people from development, QA and the internship program. Outside working hours I kept building software for my own clients.",
+      "Meta is a Brazilian IT consultancy; I worked inside Tecnosinos, the technology park in São Leopoldo.\n\nI analyzed, tested and tracked bugs on web and mobile products, exploratory and automated, and mapped test scenarios in TFS alongside the agile teams' planning. The projects included Rede Globo, 4all, Auttar, Volvo and Tigre.\n\nThe other half of the job was teaching. I ran workshops on web, mobile and API test automation and traveled between Meta's offices to train people from development, QA and the internship program. Outside working hours I kept building software for my own clients.\n\nIt was also at Meta that I went back to working remotely, before the pandemic, for family reasons. The company gave me full support, including workshops on self-management and time management. Added to the years I had already spent freelancing from home, it settled how I work: I have been remote ever since.",
     start: "2019-03",
     end: "2020-05",
     location: "São Leopoldo, RS",
@@ -724,6 +724,7 @@ const works: Work[] = [
       "Workshops on test automation for development, QA and internship teams",
       "Traveled between the company's offices as an instructor",
       "Test scenarios mapped in TFS, inside agile planning",
+      "Remote since before the pandemic, with training in self-management and time management",
       "Projects for Rede Globo, 4all, Auttar, Volvo and Tigre",
     ],
     tech: ["Selenium", "Appium", "Cucumber", "SpecFlow", "Jasmine", "BDD", "C#", "Java", "Python", "Ruby", "Node.js"],
@@ -760,6 +761,8 @@ const works: Work[] = [
     summary: "My first on-site job: keeping the computers and the network running at the Porto Alegre Executive Office of INSS, Brazil's social security agency.",
     description:
       "After years of freelancing from home, this was my first job with a desk and a badge: IT support intern at the Executive Office of INSS in Porto Alegre.\n\nI answered support tickets from INSS branches, remotely over VNC or in person, looked after the building's infrastructure and network cabling, monitored the network and repaired computers, printers and scanners.",
+    start: "2018-08",
+    end: "2018-10",
     location: "Porto Alegre, RS",
     sectors: ["Public sector"],
     highlights: [
@@ -847,7 +850,7 @@ export function buildSeed(): Content {
       intro:
         "I build mission-critical platforms for banking, healthcare and tech — enterprise frontend architecture, scalable backends and, since 2020, AI and LLM-powered products.",
       bio: [
-        "I go by Herrmann — Gabriel Herrmann Grecchi on paper. I was born in São Paulo and started freelancing there at 15. In 2017 I moved to Novo Hamburgo, in the south of Brazil, and my first on-site jobs were in Porto Alegre and São Leopoldo: IT support at INSS, then software testing at Zero-Defect and Meta, a Brazilian IT consultancy. I kept developing in parallel, and testing taught me to doubt my own code.",
+        "I go by Herrmann — Gabriel Herrmann Grecchi on paper. I was born in São Paulo and started freelancing there at 15. In 2017 I moved to Novo Hamburgo, in the south of Brazil, and from 2018 I had my first on-site jobs, in Porto Alegre and São Leopoldo: IT support at INSS, then software testing at Zero-Defect and Meta, a Brazilian IT consultancy. I kept developing in parallel, and testing taught me to doubt my own code. While still at Meta, before the pandemic, I went back to working remotely, and never stopped.",
         "Fullstack since 2014, mobile since 2017, Web3 and AI since 2020. Most of my work has been on mission-critical platforms in banking and finance, healthcare and pharma, and SaaS — products with millions of users, strict security and no room for downtime — plus consumer apps for retail, restaurants and gyms.",
         "My specialty is frontend engineering at enterprise scale: Angular architecture, Micro Frontends, design systems, performance and accessibility. I am just as comfortable on the backend with Python, C#/.NET, Node.js and Kotlin integrations, and I lead teams as a Tech Lead when the project needs it.",
         "Today I focus on AI engineering — LLMs, RAG, agentic patterns, evals and fine-tuning — through my own consultancy, Herrmann IT Consultoria. In 2020 I founded Projeto Dev, a social project that helps people get their first job in tech.",

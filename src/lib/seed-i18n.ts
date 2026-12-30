@@ -653,12 +653,13 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
       summary:
         "Automação de testes web, mobile e de API na Meta, consultoria brasileira de TI dentro do Tecnosinos (sem relação com a dona do Facebook) — e os workshops que ensinaram as equipes a fazer o mesmo.",
       description:
-        "A Meta é uma consultoria brasileira de TI; eu trabalhava dentro do Tecnosinos, o parque tecnológico de São Leopoldo.\n\nAnalisei, testei e acompanhei bugs em produtos web e mobile, com testes exploratórios e automatizados, e mapeei cenários de teste no TFS junto ao planning dos times ágeis. Entre os projetos estavam Rede Globo, 4all, Auttar, Volvo e Tigre.\n\nA outra metade do trabalho era ensinar. Dei workshops de automação de testes web, mobile e via API e viajei entre as sedes da Meta para treinar pessoas de desenvolvimento, QA e estágio. Fora do expediente, seguia desenvolvendo para os meus próprios clientes.",
+        "A Meta é uma consultoria brasileira de TI; eu trabalhava dentro do Tecnosinos, o parque tecnológico de São Leopoldo.\n\nAnalisei, testei e acompanhei bugs em produtos web e mobile, com testes exploratórios e automatizados, e mapeei cenários de teste no TFS junto ao planning dos times ágeis. Entre os projetos estavam Rede Globo, 4all, Auttar, Volvo e Tigre.\n\nA outra metade do trabalho era ensinar. Dei workshops de automação de testes web, mobile e via API e viajei entre as sedes da Meta para treinar pessoas de desenvolvimento, QA e estágio. Fora do expediente, seguia desenvolvendo para os meus próprios clientes.\n\nFoi também na Meta que voltei a trabalhar remoto, antes da pandemia, por motivos de família. A empresa me deu todo o suporte, com workshops de autogestão e gestão de tempo. Somado aos anos em que eu já trabalhava de casa como freelancer, isso definiu meu jeito de trabalhar: desde então, sigo remoto.",
       highlights: [
         "Testes automatizados para web, mobile e APIs",
         "Workshops de automação de testes para desenvolvimento, QA e estágio",
         "Viagens entre as sedes da empresa como instrutor",
         "Cenários de teste mapeados no TFS, dentro do planejamento ágil",
+        "Remoto desde antes da pandemia, com formação em autogestão e gestão de tempo",
         "Projetos para Rede Globo, 4all, Auttar, Volvo e Tigre",
       ],
     },
@@ -668,12 +669,13 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
       summary:
         "Automatización de pruebas web, móviles y de API en Meta, consultora brasileña de TI dentro del parque Tecnosinos (sin relación con la dueña de Facebook) — y los talleres que enseñaron a sus equipos a hacer lo mismo.",
       description:
-        "Meta es una consultora brasileña de TI; yo trabajaba dentro de Tecnosinos, el parque tecnológico de São Leopoldo.\n\nAnalicé, probé y di seguimiento a bugs en productos web y móviles, con pruebas exploratorias y automatizadas, y mapeé escenarios de prueba en TFS junto al planning de los equipos ágiles. Entre los proyectos estaban Rede Globo, 4all, Auttar, Volvo y Tigre.\n\nLa otra mitad del trabajo era enseñar. Impartí talleres de automatización de pruebas web, móviles y de API y viajé entre las sedes de Meta para capacitar a personas de desarrollo, QA y pasantías. Fuera del horario laboral, seguía desarrollando para mis propios clientes.",
+        "Meta es una consultora brasileña de TI; yo trabajaba dentro de Tecnosinos, el parque tecnológico de São Leopoldo.\n\nAnalicé, probé y di seguimiento a bugs en productos web y móviles, con pruebas exploratorias y automatizadas, y mapeé escenarios de prueba en TFS junto al planning de los equipos ágiles. Entre los proyectos estaban Rede Globo, 4all, Auttar, Volvo y Tigre.\n\nLa otra mitad del trabajo era enseñar. Impartí talleres de automatización de pruebas web, móviles y de API y viajé entre las sedes de Meta para capacitar a personas de desarrollo, QA y pasantías. Fuera del horario laboral, seguía desarrollando para mis propios clientes.\n\nFue también en Meta donde volví a trabajar en remoto, antes de la pandemia, por motivos familiares. La empresa me dio todo su apoyo, con talleres de autogestión y gestión del tiempo. Sumado a los años en que ya trabajaba desde casa como freelance, eso definió mi forma de trabajar: desde entonces sigo en remoto.",
       highlights: [
         "Pruebas automatizadas para web, móvil y APIs",
         "Talleres de automatización de pruebas para desarrollo, QA y pasantías",
         "Viajes entre las sedes de la empresa como instructor",
         "Escenarios de prueba mapeados en TFS, dentro de la planificación ágil",
+        "En remoto desde antes de la pandemia, con formación en autogestión y gestión del tiempo",
         "Proyectos para Rede Globo, 4all, Auttar, Volvo y Tigre",
       ],
     },
@@ -682,12 +684,13 @@ export const WORKS: Record<string, Tri<WorkI18n>> = {
       products: ["测试自动化", "内部培训"],
       summary: "在 Tecnosinos 科技园内的巴西 IT 咨询公司 Meta（与 Facebook 母公司无关）负责 Web、移动端与 API 的测试自动化，并开设工作坊教团队掌握同样的方法。",
       description:
-        "Meta 是一家巴西 IT 咨询公司；我的工作地点在圣莱奥波尔杜的 Tecnosinos 科技园。\n\n我对 Web 与移动产品进行分析、测试和缺陷跟踪，涵盖探索性测试与自动化测试，并结合敏捷团队的计划在 TFS 中梳理测试场景。项目包括 Rede Globo、4all、Auttar、Volvo 和 Tigre。\n\n工作的另一半是教学。我开设 Web、移动端和 API 测试自动化工作坊，并往返 Meta 各办公室，为开发、QA 和实习生团队做培训。工作时间之外，我继续为自己的客户开发软件。",
+        "Meta 是一家巴西 IT 咨询公司；我的工作地点在圣莱奥波尔杜的 Tecnosinos 科技园。\n\n我对 Web 与移动产品进行分析、测试和缺陷跟踪，涵盖探索性测试与自动化测试，并结合敏捷团队的计划在 TFS 中梳理测试场景。项目包括 Rede Globo、4all、Auttar、Volvo 和 Tigre。\n\n工作的另一半是教学。我开设 Web、移动端和 API 测试自动化工作坊，并往返 Meta 各办公室，为开发、QA 和实习生团队做培训。工作时间之外，我继续为自己的客户开发软件。\n\n也是在 Meta，我因家庭原因在疫情之前重新开始远程工作。公司给予了全力支持，并提供自我管理与时间管理工作坊。加上此前多年在家做自由职业的经验，这奠定了我的工作方式：从那以后，我一直远程工作。",
       highlights: [
         "Web、移动端与 API 自动化测试",
         "面向开发、QA 与实习生团队的测试自动化工作坊",
         "作为讲师往返公司各办公室",
         "在敏捷计划中用 TFS 梳理测试场景",
+        "早在疫情之前就已远程工作，并接受自我管理与时间管理培训",
         "项目包括 Rede Globo、4all、Auttar、Volvo 和 Tigre",
       ],
     },
@@ -849,7 +852,7 @@ export const SETTINGS: Tri<SettingsI18n> = {
     intro:
       "Construo plataformas de missão crítica para bancos, saúde e tecnologia — arquitetura frontend enterprise, backends escaláveis e, desde 2020, produtos com IA e LLMs.",
     bio: [
-      "Pode me chamar de Herrmann — no papel, Gabriel Herrmann Grecchi. Nasci em São Paulo e comecei lá como freelancer, aos 15 anos. Em 2017 me mudei para Novo Hamburgo, no Rio Grande do Sul, e minhas primeiras oportunidades presenciais foram em Porto Alegre e São Leopoldo: suporte de informática no INSS e depois testes de software na Zero-Defect e na Meta, consultoria brasileira de TI. Em paralelo segui desenvolvendo, e testar me ensinou a duvidar do meu próprio código.",
+      "Pode me chamar de Herrmann — no papel, Gabriel Herrmann Grecchi. Nasci em São Paulo e comecei lá como freelancer, aos 15 anos. Em 2017 me mudei para Novo Hamburgo, no Rio Grande do Sul, e a partir de 2018 vieram as primeiras oportunidades presenciais, em Porto Alegre e São Leopoldo: suporte de informática no INSS e depois testes de software na Zero-Defect e na Meta, consultoria brasileira de TI. Em paralelo segui desenvolvendo, e testar me ensinou a duvidar do meu próprio código. Ainda na Meta, antes da pandemia, voltei a trabalhar remoto e nunca mais parei.",
       "Fullstack desde 2014, mobile desde 2017, Web3 e IA desde 2020. A maior parte do meu trabalho foi em plataformas de missão crítica em bancos e finanças, saúde e farmacêutico, e SaaS — produtos com milhões de usuários, segurança rigorosa e nenhuma margem para indisponibilidade — além de apps de consumo para varejo, restaurantes e academias.",
       "Minha especialidade é engenharia frontend em escala enterprise: arquitetura Angular, Micro Frontends, design systems, performance e acessibilidade. Sou igualmente confortável no backend com Python, C#/.NET, Node.js e integrações em Kotlin, e lidero times como Tech Lead quando o projeto pede.",
       "Hoje meu foco é engenharia de IA — LLMs, RAG, padrões agênticos, evals e fine-tuning — pela minha própria consultoria, a Herrmann IT Consultoria. Em 2020 fundei o Projeto Dev, um projeto social que ajuda pessoas a conseguirem o primeiro emprego em tecnologia.",
@@ -889,7 +892,7 @@ export const SETTINGS: Tri<SettingsI18n> = {
     intro:
       "Construyo plataformas de misión crítica para banca, salud y tecnología — arquitectura frontend empresarial, backends escalables y, desde 2020, productos con IA y LLMs.",
     bio: [
-      "Puedes llamarme Herrmann — en los papeles, Gabriel Herrmann Grecchi. Nací en São Paulo y empecé allí como freelance, a los 15 años. En 2017 me mudé a Novo Hamburgo, en el sur de Brasil, y mis primeros trabajos presenciales fueron en Porto Alegre y São Leopoldo: soporte informático en el INSS y luego pruebas de software en Zero-Defect y en Meta, consultora brasileña de TI. En paralelo seguí desarrollando, y probar software me enseñó a dudar de mi propio código.",
+      "Puedes llamarme Herrmann — en los papeles, Gabriel Herrmann Grecchi. Nací en São Paulo y empecé allí como freelance, a los 15 años. En 2017 me mudé a Novo Hamburgo, en el sur de Brasil, y desde 2018 llegaron mis primeros trabajos presenciales, en Porto Alegre y São Leopoldo: soporte informático en el INSS y luego pruebas de software en Zero-Defect y en Meta, consultora brasileña de TI. En paralelo seguí desarrollando, y probar software me enseñó a dudar de mi propio código. Todavía en Meta, antes de la pandemia, volví al trabajo remoto y nunca más paré.",
       "Fullstack desde 2014, móvil desde 2017, Web3 e IA desde 2020. La mayor parte de mi trabajo ha sido en plataformas de misión crítica en banca y finanzas, salud y farmacéutica, y SaaS — productos con millones de usuarios, seguridad estricta y ningún margen para caídas — además de apps de consumo para retail, restaurantes y gimnasios.",
       "Mi especialidad es la ingeniería frontend a escala empresarial: arquitectura Angular, Micro Frontends, design systems, rendimiento y accesibilidad. Me desenvuelvo igual de bien en el backend con Python, C#/.NET, Node.js e integraciones en Kotlin, y lidero equipos como Tech Lead cuando el proyecto lo requiere.",
       "Hoy me enfoco en ingeniería de IA — LLMs, RAG, patrones agénticos, evals y fine-tuning — a través de mi propia consultora, Herrmann IT Consultoria. En 2020 fundé Projeto Dev, un proyecto social que ayuda a personas a conseguir su primer empleo en tecnología.",
@@ -928,7 +931,7 @@ export const SETTINGS: Tri<SettingsI18n> = {
     roles: ["首席 AI 工程师", "前端专家", "全栈工程师", "技术负责人"],
     intro: "我为银行、医疗和科技行业打造关键业务平台——企业级前端架构、可扩展的后端，以及自 2020 年起的 AI 与大语言模型产品。",
     bio: [
-      "叫我 Herrmann 就好——正式全名是 Gabriel Herrmann Grecchi。我出生在圣保罗，15 岁在那里开始做自由职业。2017 年我搬到巴西南部的新汉堡，最初的线下工作在阿雷格里港和圣莱奥波尔杜：先在 INSS 做 IT 支持，随后在 Zero-Defect 和巴西 IT 咨询公司 Meta 做软件测试。与此同时我一直在开发，而测试教会了我怀疑自己的代码。",
+      "叫我 Herrmann 就好——正式全名是 Gabriel Herrmann Grecchi。我出生在圣保罗，15 岁在那里开始做自由职业。2017 年我搬到巴西南部的新汉堡，2018 年起在阿雷格里港和圣莱奥波尔杜有了最初的线下工作：先在 INSS 做 IT 支持，随后在 Zero-Defect 和巴西 IT 咨询公司 Meta 做软件测试。与此同时我一直在开发，而测试教会了我怀疑自己的代码。还在 Meta 时，早在疫情之前，我就重新开始远程工作，从此再未中断。",
       "我从 2014 年开始做全栈开发，2017 年开始做移动端，2020 年起涉足 Web3 与 AI。我的大部分工作集中在银行与金融、医疗与制药以及 SaaS 领域的关键业务平台——拥有数百万用户、安全要求严格、不允许宕机的产品——此外还有面向零售、餐饮和健身行业的消费级应用。",
       "我的专长是企业级规模的前端工程：Angular 架构、微前端、设计系统、性能与无障碍。我在后端同样得心应手，熟悉 Python、C#/.NET、Node.js 以及 Kotlin 集成；项目需要时，我也会以技术负责人的身份带领团队。",
       "如今我专注于 AI 工程——大语言模型、RAG、智能体模式、评测与微调——通过我自己的咨询公司 Herrmann IT Consultoria 开展工作。2020 年，我创立了 Projeto Dev，一个帮助人们获得第一份科技工作的公益项目。",

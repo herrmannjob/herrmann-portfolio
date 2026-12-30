@@ -13,6 +13,7 @@ const placeholder = {
       distance: "",
       jobs: [],
       parallel: "",
+      remote: "",
       merged: "",
       appsTitle: "",
       rangeTitle: "",
